@@ -1,0 +1,236 @@
+{
+  "id": 90776,
+  "slug": "hello-charlotte-ep2-requiem-aeternam-deo",
+  "name": "Hello Charlotte EP2: Requiem Aeternam Deo",
+  "name_original": "Hello Charlotte EP2: Requiem Aeternam Deo",
+  "description": "<p>Hello Charlotte EP2: Requiem Aeternam Deo<br />\nWelcome back, dear Puppeteer.<br />\nIt&#39;s been a long time.<br />\nExplore the House, go to School, SOCIALIZE, make friends with gods, play with magcats and have fun! ...all until the Trial comes.<br />\nHello Charlotte EP2 is a visual novelesque RPG with sci-fi elements and dark humor, written and drawn by etherane. Requiem Aeternam Deo follows the events of EP1: Junk Food, Gods and Teddy Bears.<br />\nExtra content includes an ART PACK containing 200mb worth of CGs and development art for both EP1 and EP2 and a minimalist music album!<br />\nNB! To run HC on mac, you can try this WineBottler how-to.<br />\nWARNING! May contain explicit graphic content and partial nudity.<br />\nLanguages: English, Русский, 한국어, Español, Polski, 中文.</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2016-09-22",
+  "tba": false,
+  "updated": "2023-12-08T04:44:59",
+  "background_image": "https://media.rawg.io/media/screenshots/8dc/8dc894b2c2ac2c9a896f53cc894b2519.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/42d/42d9ea5ccf9c043b2a22c389281483ab.jpg",
+  "website": "",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 7,
+      "percent": 77.78
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 1,
+      "percent": 11.11
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 11.11
+    }
+  ],
+  "reactions": {
+    "1": 1
+  },
+  "added": 28,
+  "added_by_status": {
+    "yet": 4,
+    "owned": 4,
+    "beaten": 17,
+    "toplay": 3
+  },
+  "playtime": 0,
+  "screenshots_count": 5,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 1,
+  "ratings_count": 8,
+  "suggestions_count": 189,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 9,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2016-09-22",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 82607,
+      "url": "",
+      "store": {
+        "id": 9,
+        "name": "itch.io",
+        "slug": "itch",
+        "domain": "itch.io",
+        "games_count": 654166,
+        "image_background": "https://media.rawg.io/media/screenshots/2b4/2b47c5edfeea2970eeb44d1f8cbd562d.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 9091,
+      "name": "etherane",
+      "slug": "etherane",
+      "games_count": 10,
+      "image_background": "https://media.rawg.io/media/screenshots/482/482774682e9bcc82716c869c19750906.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 5,
+      "name": "RPG",
+      "slug": "role-playing-games-rpg",
+      "games_count": 61065,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 83165,
+      "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Puzzle",
+      "slug": "puzzle",
+      "games_count": 97358,
+      "image_background": "https://media.rawg.io/media/games/cfe/cfe114c081281960bd79ace5209c0a4a.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 118,
+      "name": "Story Rich",
+      "slug": "story-rich",
+      "language": "eng",
+      "games_count": 26337,
+      "image_background": "https://media.rawg.io/media/games/490/49016e06ae2103881ff6373248843069.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Sci-fi",
+      "slug": "sci-fi",
+      "language": "eng",
+      "games_count": 21626,
+      "image_background": "https://media.rawg.io/media/games/7fa/7fa0b586293c5861ee32490e953a4996.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Horror",
+      "slug": "horror",
+      "language": "eng",
+      "games_count": 48344,
+      "image_background": "https://media.rawg.io/media/games/476/476178ef18ab0534771d099f51cdc694.jpg"
+    },
+    {
+      "id": 189,
+      "name": "Female Protagonist",
+      "slug": "female-protagonist",
+      "language": "eng",
+      "games_count": 15050,
+      "image_background": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg"
+    },
+    {
+      "id": 122,
+      "name": "Pixel Graphics",
+      "slug": "pixel-graphics",
+      "language": "eng",
+      "games_count": 98442,
+      "image_background": "https://media.rawg.io/media/games/5c2/5c2b78d4ee2647849d0bfb5d772345c8.jpg"
+    },
+    {
+      "id": 218,
+      "name": "Multiple Endings",
+      "slug": "multiple-endings",
+      "language": "eng",
+      "games_count": 11115,
+      "image_background": "https://media.rawg.io/media/games/7e7/7e79e3296a7f64e7535c9e5bb5aa4b53.jpg"
+    },
+    {
+      "id": 46,
+      "name": "Surreal",
+      "slug": "surreal",
+      "language": "eng",
+      "games_count": 6416,
+      "image_background": "https://media.rawg.io/media/games/6ac/6ac602e70c837ababdf025e997391d9c.jpg"
+    },
+    {
+      "id": 148,
+      "name": "Dark Humor",
+      "slug": "dark-humor",
+      "language": "eng",
+      "games_count": 3641,
+      "image_background": "https://media.rawg.io/media/games/d79/d794c9198ec994cc12ede5ebd4672623.jpg"
+    },
+    {
+      "id": 112,
+      "name": "Minimalist",
+      "slug": "minimalist",
+      "language": "eng",
+      "games_count": 17063,
+      "image_background": "https://media.rawg.io/media/games/5f2/5f25cf08217b40b9d8f02f95db1fdc1d.jpg"
+    },
+    {
+      "id": 662,
+      "name": "RPG Maker",
+      "slug": "rpg-maker",
+      "language": "eng",
+      "games_count": 8764,
+      "image_background": "https://media.rawg.io/media/games/01a/01a74b440fba4dce445cc2ff11b99220.jpg"
+    }
+  ],
+  "publishers": [],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Hello Charlotte EP2: Requiem Aeternam Deo\nWelcome back, dear Puppeteer.\nIt's been a long time.\nExplore the House, go to School, SOCIALIZE, make friends with gods, play with magcats and have fun! ...all until the Trial comes.\nHello Charlotte EP2 is a visual novelesque RPG with sci-fi elements and dark humor, written and drawn by etherane. Requiem Aeternam Deo follows the events of EP1: Junk Food, Gods and Teddy Bears.\nExtra content includes an ART PACK containing 200mb worth of CGs and development art for both EP1 and EP2 and a minimalist music album!\nNB! To run HC on mac, you can try this WineBottler how-to.\nWARNING! May contain explicit graphic content and partial nudity.\nLanguages: English, Русский, 한국어, Español, Polski, 中文."
+}

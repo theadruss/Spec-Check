@@ -1,0 +1,455 @@
+{
+  "id": 305984,
+  "slug": "rush-rally-3",
+  "name": "Rush Rally 3",
+  "name_original": "Rush Rally 3",
+  "description": "<h3>Experience the Rush</h3>60 FPS racing (120fps on supported devices) at night or day in the rain or snow! Over 100 new and unique stages each with different surface types including snow, gravel, tarmac and dirt! Race with one of the best car dynamics models to date, including real time vehicle deformation and damage, built from over 15 years of experience. <br/><br/>Race with your favourite controller, all fully configurable including full force feedback wheel support!<br/><br/><br/><h3>World Rally Racing</h3>Take on the Career mode, race a Single Rally over many countries or grind metal to metal with other cars in Rally Cross.<br/><br/><br/><h3>Live Events</h3>Compete in weekly events against other players all over the world on a unique selection of tracks!<br/><br/><br/><h3>Build your Garage</h3>Upgrade, tune and customise a garage of over 20 different cars. Use the livery editor to completely change the look of your vehicles. Buy new wheels and upgrades to make each car truly unique.<br/><br/><br/><h3>Compete with Friends, Multiplayer and Offline</h3>Real-time cross platform multiplayer, Social Leaderboards and Ghost Racing allow you to race any player at any time. See how you compare with the world's best.",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2019-03-27",
+  "tba": false,
+  "updated": "2023-12-04T03:22:31",
+  "background_image": "https://media.rawg.io/media/screenshots/0bb/0bb76fa3aab5359e2564132587b0c0b9.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/c73/c73d3416217b28978ab520b1d3239628_ty1qASB.jpg",
+  "website": "http://www.rush-rally.com",
+  "rating": 4.56,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 55.56
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 4,
+      "percent": 44.44
+    }
+  ],
+  "reactions": {},
+  "added": 38,
+  "added_by_status": {
+    "yet": 2,
+    "owned": 24,
+    "beaten": 1,
+    "toplay": 9,
+    "dropped": 1,
+    "playing": 1
+  },
+  "playtime": 1,
+  "screenshots_count": 10,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 19,
+  "parent_achievements_count": 19,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 9,
+  "suggestions_count": 398,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 9,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "iOS",
+        "slug": "ios"
+      }
+    },
+    {
+      "platform": {
+        "id": 8,
+        "name": "Android",
+        "slug": "android"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2022-11-24",
+      "requirements": {
+        "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 7 64 Bit or newer\nProcessor: Intel Core i3 4130T (2.9GHz) / AMD FX 6300 (3.5 GHz)\nMemory: 2 GB RAM\nGraphics: Nvidia GeForce GTX 770 (1GB) / AMD Radeon HD 7870 (1GB)\nDirectX: Version 11\nStorage: 300 MB available space",
+        "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10 64-bit\nProcessor: Intel i5 – 8600K (3.6 GHz) / AMD Ryzen 5 1600X (3.6 GHz)\nMemory: 2 GB RAM\nGraphics: Nvidia GeForce GTX 970 (2GB) / AMD\nDirectX: Version 11\nStorage: 300 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 21,
+        "name": "Android",
+        "slug": "android",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 52472,
+        "image_background": "https://media.rawg.io/media/games/a91/a911f0a91991469e398fa70091507a5b.jpg"
+      },
+      "released_at": null,
+      "requirements": {
+        "minimum": "4.4 and up"
+      }
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "iOS",
+        "slug": "ios",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 77409,
+        "image_background": "https://media.rawg.io/media/games/f99/f9979698c43fd84c3ab69280576dd3af.jpg"
+      },
+      "released_at": "2019-03-27",
+      "requirements": {
+        "minimum": "iPhone 5s, iPad Air, iPad Air Cellular, iPad Mini Retina, iPad Mini Retina Cellular, iPhone 6, iPhone 6 Plus, iPad Air 2, iPad Air 2 Cellular, iPad Mini 3, iPad Mini 3 Cellular, iPod Touch Sixth Gen, iPhone 6s, iPhone 6s Plus, iPad Mini 4, iPad Mini 4 Cellular, iPad Pro, iPad Pro Cellular, iPad Pro 9.7, iPad Pro 9.7 Cellular, iPhone SE, iPhone 7, iPhone 7 Plus, iPad 6 1 1, iPad 6 1 2, iPad 7 1, iPad 7 2, iPad 7 3, iPad 7 4, iPhone 8, iPhone 8 Plus, iPhone X, iPad 7 5, iPad 7 6, iPhone X S, iPhone X S Max, iPhone X R, iPad 8 1 2, iPad 8 3 4, iPad 8 5 6, iPad 8 7 8, iPad Mini 5, iPad Mini 5 Cellular, iPad Air 3, iPad Air 3 Cellular, iPod Touch Seventh Gen"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 882711,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118897,
+        "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+      }
+    },
+    {
+      "id": 307304,
+      "url": "",
+      "store": {
+        "id": 4,
+        "name": "App Store",
+        "slug": "apple-appstore",
+        "domain": "apps.apple.com",
+        "games_count": 75585,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    },
+    {
+      "id": 322323,
+      "url": "",
+      "store": {
+        "id": 8,
+        "name": "Google Play",
+        "slug": "google-play",
+        "domain": "play.google.com",
+        "games_count": 17115,
+        "image_background": "https://media.rawg.io/media/games/e04/e04963f3ac4c4fa83a1dc0b9231e50db.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 23589,
+      "name": "Brownmonster",
+      "slug": "brownmonster-limited",
+      "games_count": 3,
+      "image_background": "https://media.rawg.io/media/screenshots/0bb/0bb76fa3aab5359e2564132587b0c0b9.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 14,
+      "name": "Simulation",
+      "slug": "simulation",
+      "games_count": 75699,
+      "image_background": "https://media.rawg.io/media/games/78d/78dfae12fb8c5b16cd78648553071e0a.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Sports",
+      "slug": "sports",
+      "games_count": 22476,
+      "image_background": "https://media.rawg.io/media/screenshots/1be/1be2141edae05d4ba9858182b081e604.jpg"
+    },
+    {
+      "id": 1,
+      "name": "Racing",
+      "slug": "racing",
+      "games_count": 25649,
+      "image_background": "https://media.rawg.io/media/games/82e/82eeea65ebb047cc7f366faf2fb062b6.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 83165,
+      "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246718,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49408,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Multiplayer",
+      "slug": "multiplayer",
+      "language": "eng",
+      "games_count": 41869,
+      "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+    },
+    {
+      "id": 40836,
+      "name": "Full controller support",
+      "slug": "full-controller-support",
+      "language": "eng",
+      "games_count": 23151,
+      "image_background": "https://media.rawg.io/media/games/490/49016e06ae2103881ff6373248843069.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24410,
+      "image_background": "https://media.rawg.io/media/games/5c0/5c0dd63002cb23f804aab327d40ef119.jpg"
+    },
+    {
+      "id": 72,
+      "name": "Local Multiplayer",
+      "slug": "local-multiplayer",
+      "language": "eng",
+      "games_count": 13897,
+      "image_background": "https://media.rawg.io/media/games/f86/f869253c68b38fa789f58cc5be2cb996.jpg"
+    },
+    {
+      "id": 157,
+      "name": "PvP",
+      "slug": "pvp",
+      "language": "eng",
+      "games_count": 11631,
+      "image_background": "https://media.rawg.io/media/games/6fc/6fcf4cd3b17c288821388e6085bb0fc9.jpg"
+    },
+    {
+      "id": 40832,
+      "name": "Cross-Platform Multiplayer",
+      "slug": "cross-platform-multiplayer",
+      "language": "eng",
+      "games_count": 3070,
+      "image_background": "https://media.rawg.io/media/games/6d9/6d92d50affeebf2eb3894d178eb1117e.jpg"
+    },
+    {
+      "id": 571,
+      "name": "3D",
+      "slug": "3d",
+      "language": "eng",
+      "games_count": 92242,
+      "image_background": "https://media.rawg.io/media/games/baf/baf9905270314e07e6850cffdb51df41.jpg"
+    },
+    {
+      "id": 77,
+      "name": "Realistic",
+      "slug": "realistic",
+      "language": "eng",
+      "games_count": 8645,
+      "image_background": "https://media.rawg.io/media/screenshots/ca8/ca840f2a8ebfc74aac1688367dc1f903.jpg"
+    },
+    {
+      "id": 114,
+      "name": "Physics",
+      "slug": "physics",
+      "language": "eng",
+      "games_count": 21240,
+      "image_background": "https://media.rawg.io/media/games/6fd/6fd971ffa72faa1758960d25ef6196bc.jpg"
+    },
+    {
+      "id": 45878,
+      "name": "Online PvP",
+      "slug": "online-pvp",
+      "language": "eng",
+      "games_count": 6133,
+      "image_background": "https://media.rawg.io/media/games/742/7424c1f7d0a8da9ae29cd866f985698b.jpg"
+    },
+    {
+      "id": 130,
+      "name": "Driving",
+      "slug": "driving",
+      "language": "eng",
+      "games_count": 5554,
+      "image_background": "https://media.rawg.io/media/games/13a/13a528ac9cf48bbb6be5d35fe029336d.jpg"
+    },
+    {
+      "id": 5816,
+      "name": "console",
+      "slug": "console",
+      "language": "eng",
+      "games_count": 1390,
+      "image_background": "https://media.rawg.io/media/games/df2/df2b1c6b36ca94b50ce81b9f5e6c4eb7.jpg"
+    },
+    {
+      "id": 744,
+      "name": "friends",
+      "slug": "friends",
+      "language": "eng",
+      "games_count": 15182,
+      "image_background": "https://media.rawg.io/media/games/431/4317e294e88e4c9d77327693b15f499a.jpg"
+    },
+    {
+      "id": 1407,
+      "name": "race",
+      "slug": "race",
+      "language": "eng",
+      "games_count": 6797,
+      "image_background": "https://media.rawg.io/media/games/d0c/d0cfde21933c9075e793d6cc0c49c91d.jpg"
+    },
+    {
+      "id": 2590,
+      "name": "fun",
+      "slug": "fun",
+      "language": "eng",
+      "games_count": 29221,
+      "image_background": "https://media.rawg.io/media/games/075/0753492cda7ee3c9bd4a3ca673fd0c8c.jpg"
+    },
+    {
+      "id": 1652,
+      "name": "night",
+      "slug": "night",
+      "language": "eng",
+      "games_count": 4494,
+      "image_background": "https://media.rawg.io/media/games/907/9072a603448c13e1223b53dcc8019cca.jpg"
+    },
+    {
+      "id": 1632,
+      "name": "cars",
+      "slug": "cars",
+      "language": "eng",
+      "games_count": 5834,
+      "image_background": "https://media.rawg.io/media/games/e4b/e4b42b75dfeaf7921946055bd6708861.jpg"
+    },
+    {
+      "id": 6465,
+      "name": "unique",
+      "slug": "unique",
+      "language": "eng",
+      "games_count": 2642,
+      "image_background": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg"
+    },
+    {
+      "id": 1497,
+      "name": "car",
+      "slug": "car",
+      "language": "eng",
+      "games_count": 7465,
+      "image_background": "https://media.rawg.io/media/games/e96/e96d3582bf1bd6dbe6edae5319dcdb83.jpg"
+    },
+    {
+      "id": 1527,
+      "name": "rain",
+      "slug": "rain",
+      "language": "eng",
+      "games_count": 867,
+      "image_background": "https://media.rawg.io/media/screenshots/cfd/cfdb9a0e45283ed634cadb6c5da9372a.jpg"
+    },
+    {
+      "id": 49951,
+      "name": "Automobile Sim",
+      "slug": "automobile-sim",
+      "language": "eng",
+      "games_count": 1081,
+      "image_background": "https://media.rawg.io/media/games/9c7/9c7dd09596246993169b356d7c1facf0.jpg"
+    },
+    {
+      "id": 249,
+      "name": "Asynchronous Multiplayer",
+      "slug": "asynchronous-multiplayer",
+      "language": "eng",
+      "games_count": 444,
+      "image_background": "https://media.rawg.io/media/games/139/139bd653d9980c906497b1411b7a912f.jpg"
+    },
+    {
+      "id": 46113,
+      "name": "LAN PvP",
+      "slug": "lan-pvp",
+      "language": "eng",
+      "games_count": 855,
+      "image_background": "https://media.rawg.io/media/games/3dc/3dcbd0d88127ee0fda5c8238552a1ff8.jpg"
+    },
+    {
+      "id": 2209,
+      "name": "ghost",
+      "slug": "ghost",
+      "language": "eng",
+      "games_count": 1362,
+      "image_background": "https://media.rawg.io/media/games/3fb/3fb75e17d466ccb5f14aa6f49d24feb2.jpg"
+    },
+    {
+      "id": 1787,
+      "name": "mobile",
+      "slug": "mobile",
+      "language": "eng",
+      "games_count": 4592,
+      "image_background": "https://media.rawg.io/media/games/ba8/ba84e7677e6367f0dee820567387980d.jpg"
+    },
+    {
+      "id": 1788,
+      "name": "metal",
+      "slug": "metal",
+      "language": "eng",
+      "games_count": 896,
+      "image_background": "https://media.rawg.io/media/screenshots/ae1/ae1f1236f55246a8659e9116efd1f2a9.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 26127,
+      "name": "Brownmonster",
+      "slug": "brownmonster-limited",
+      "games_count": 3,
+      "image_background": "https://media.rawg.io/media/screenshots/331/331aea22e8609bb64736f2062292a507_FGgeUGh.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Experience the Rush60 FPS racing (120fps on supported devices) at night or day in the rain or snow! Over 100 new and unique stages each with different surface types including snow, gravel, tarmac and dirt! Race with one of the best car dynamics models to date, including real time vehicle deformation and damage, built from over 15 years of experience.\nRace with your favourite controller, all fully configurable including full force feedback wheel support!\nWorld Rally RacingTake on the Career mode, race a Single Rally over many countries or grind metal to metal with other cars in Rally Cross.\nLive EventsCompete in weekly events against other players all over the world on a unique selection of tracks!\nBuild your GarageUpgrade, tune and customise a garage of over 20 different cars. Use the livery editor to completely change the look of your vehicles. Buy new wheels and upgrades to make each car truly unique.\nCompete with Friends, Multiplayer and OfflineReal-time cross platform multiplayer, Social Leaderboards and Ghost Racing allow you to race any player at any time. See how you compare with the world's best."
+}

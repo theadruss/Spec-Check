@@ -1,0 +1,257 @@
+{
+  "id": 836592,
+  "slug": "red-matter-2",
+  "name": "Red Matter 2",
+  "name_original": "Red Matter 2",
+  "description": "The PC version of the game features:<br/><ul><li>High-resolution textures<br/></li><li>Highest polycount mesh is always visible. No mesh lodding.<br/></li><li>Dynamic shadows<br/></li><li>Indirect Shadows<br/></li><li>Valve Index Controllers: If the game detects Valve Index Controllers being used, you will see a custom-made controller in-game.</li></ul>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2022-08-18",
+  "tba": false,
+  "updated": "2024-07-09T20:22:29",
+  "background_image": "https://media.rawg.io/media/screenshots/9ec/9ec21d4df840d70c1621372f2450e3ca.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/3d1/3d1cf2b83eba00e1c1426957aea7bea4.jpg",
+  "website": "https://redmatter2.com/",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 4,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 33.33
+    }
+  ],
+  "reactions": null,
+  "added": 55,
+  "added_by_status": {
+    "yet": 4,
+    "owned": 38,
+    "beaten": 5,
+    "toplay": 7,
+    "playing": 1
+  },
+  "playtime": 2,
+  "screenshots_count": 9,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 24,
+  "parent_achievements_count": 24,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 448,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555607,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      },
+      "released_at": "2022-08-18",
+      "requirements": {
+        "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel i5-4590 / AMD Ryzen 5 1500X or greater\nMemory: 8 GB RAM\nGraphics: NVIDIA GTX 1060 or equivalent\nDirectX: Version 12\nStorage: 8 GB available space",
+        "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10\nProcessor: Intel i5-4590 / AMD Ryzen 5 1500X or greater\nGraphics: NVIDIA GTX 1080 or equivalent\nDirectX: Version 12\nStorage: 8 GB available space"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 833700,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118504,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 105109,
+      "name": "Vertical Robot",
+      "slug": "vertical-robot",
+      "games_count": 2,
+      "image_background": "https://media.rawg.io/media/screenshots/9ec/9ec21d4df840d70c1621372f2450e3ca.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189623,
+      "image_background": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149746,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 82888,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246342,
+      "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24264,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Atmospheric",
+      "slug": "atmospheric",
+      "language": "eng",
+      "games_count": 38567,
+      "image_background": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg"
+    },
+    {
+      "id": 118,
+      "name": "Story Rich",
+      "slug": "story-rich",
+      "language": "eng",
+      "games_count": 26261,
+      "image_background": "https://media.rawg.io/media/games/be0/be01c3d7d8795a45615da139322ca080.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Sci-fi",
+      "slug": "sci-fi",
+      "language": "eng",
+      "games_count": 21581,
+      "image_background": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
+    },
+    {
+      "id": 69,
+      "name": "Action-Adventure",
+      "slug": "action-adventure",
+      "language": "eng",
+      "games_count": 20252,
+      "image_background": "https://media.rawg.io/media/games/2ad/2ad87a4a69b1104f02435c14c5196095.jpg"
+    },
+    {
+      "id": 74,
+      "name": "Retro",
+      "slug": "retro",
+      "language": "eng",
+      "games_count": 44087,
+      "image_background": "https://media.rawg.io/media/games/9a1/9a18c226cf379272c698f26d2b79b3da.jpg"
+    },
+    {
+      "id": 117,
+      "name": "Mystery",
+      "slug": "mystery",
+      "language": "eng",
+      "games_count": 15917,
+      "image_background": "https://media.rawg.io/media/games/852/8522935d8ab27b610a254b52de0da212.jpg"
+    },
+    {
+      "id": 114,
+      "name": "Physics",
+      "slug": "physics",
+      "language": "eng",
+      "games_count": 21197,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 1465,
+      "name": "combat",
+      "slug": "combat",
+      "language": "eng",
+      "games_count": 15688,
+      "image_background": "https://media.rawg.io/media/games/260/26023c855f1769a93411d6a7ea084632.jpeg"
+    },
+    {
+      "id": 33,
+      "name": "VR",
+      "slug": "vr",
+      "language": "eng",
+      "games_count": 12884,
+      "image_background": "https://media.rawg.io/media/screenshots/f24/f24122a8e3d30ec3e99472e3e826d0cb.jpg"
+    },
+    {
+      "id": 305,
+      "name": "Linear",
+      "slug": "linear",
+      "language": "eng",
+      "games_count": 9132,
+      "image_background": "https://media.rawg.io/media/games/569/569ea25d2b56bd05c7fa309ddabe81ff.jpg"
+    },
+    {
+      "id": 239,
+      "name": "6DOF",
+      "slug": "6dof",
+      "language": "eng",
+      "games_count": 913,
+      "image_background": "https://media.rawg.io/media/screenshots/7ee/7ee1830b8df51b83204fc02ed752b3cf.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 29076,
+      "name": "Vertical Robot",
+      "slug": "vertical-robot",
+      "games_count": 2,
+      "image_background": "https://media.rawg.io/media/screenshots/9ec/9ec21d4df840d70c1621372f2450e3ca.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Red Matter 2 is an adventure that takes place during a dystopian Cold War whose events unfold after Red Matter. It is the story of how people trapped in a reality created by their rulers, rebel against their destiny and fight to do the right thing.\nBeing subjected to a mental simulation in an enemy base, you are awakened by an infiltrated agent who has been sent to rescue you. Just as you are about to escape you intercept a distress signal belonging to an old friend. Determined to come to his rescue, you embark on the journey of a lifetime to the far reaches of the solar system to find him. That adventure will make you question your entire reality, not only because you will once again encounter the Red Matter more unleashed than ever, but also because Volgravia holds more secrets than you could have ever imagined.About VR Gameplay:Explore a fully interactive world designed to enhance the feeling of immersion in virtual reality. Solve environmental, physics and logic puzzles with the help of your tools as you enjoy the beautiful, fully physicalized environments, using your jetpack to propel you and move without limits as you explore platforming sections. Use your hacking tool to access terminals, obtain information and clear your path. But don't be too confident, and be ready to fight when you least expect it. Volgravia took great care to protect the secrets you are about to discover…About the PC version:\nThe PC version of the game features:\nHigh-resolution textures\nHighest polycount mesh is always visible. No mesh lodding.\nDynamic shadows\nIndirect Shadows\nValve Index Controllers: If the game detects Valve Index Controllers being used, you will see a custom-made controller in-game."
+}

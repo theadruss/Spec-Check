@@ -1,0 +1,420 @@
+{
+  "id": 960412,
+  "slug": "lil-guardsman",
+  "name": "Lil' Guardsman",
+  "name_original": "Lil' Guardsman",
+  "description": "In this deduction adventure, you play as Lil - an unlikely 12-year-old hero - covering your dad's shift at the guard shed and are tasked with deciding the fate of over 100 unique characters.<br/><br/>You will question humans, elves, goblins, cyclopes, and other fantasy creatures using your powers of deduction to determine who to admit or deny based on how they respond to your questions and your trusty tools. Sending visitors to jail, inadvertently zapping them to smithereens, or letting them go on their merry way are all part of the job. But be careful: who you let through the castle gates will determine the kingdom's fate.<br/><br/><br/><br/>See the Sprawl and its fantastical &amp; quirky citizens through a royal wedding to one of two kingdoms vying for an alliance, and a subsequent siege by whoever you've angered in the process. Your decisions can determine the fate of the city and its people!<br/><br/><br/><br/><br/><br/>Interrogate 100+ fully voiced characters in just the right way to earn a perfect score.<br/><br/><br/><br/><br/><br/>Spend your hard earned gold wisely on powering up your guardsman toolkit, and strategically deploy these to admit or deny the right people or...goblins?<br/><br/><br/><br/><br/><br/>Use your trusty Chronometer3000 to go back and get a higher score... but be careful not to break space and time in the process.<br/><br/>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2024-01-23",
+  "tba": false,
+  "updated": "2025-05-03T20:48:02",
+  "background_image": "https://media.rawg.io/media/screenshots/bd2/bd2269675a8e09060677c6583ae5012a.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/8e6/8e6e807ab1733b72ab8465fe90626499.jpg",
+  "website": "",
+  "rating": 4.57,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 4,
+      "percent": 57.14
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 3,
+      "percent": 42.86
+    }
+  ],
+  "reactions": null,
+  "added": 49,
+  "added_by_status": {
+    "yet": 3,
+    "owned": 16,
+    "beaten": 8,
+    "toplay": 20,
+    "dropped": 2
+  },
+  "playtime": 6,
+  "screenshots_count": 10,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 28,
+  "parent_achievements_count": 28,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 7,
+  "suggestions_count": 499,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "Apple Macintosh",
+        "slug": "mac"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 5,
+        "name": "macOS",
+        "slug": "macos",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 107305,
+        "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+      },
+      "released_at": "2024-01-23",
+      "requirements": {
+        "minimum": "Minimum:\nOS: Mac OS X 10.15\nProcessor: Intel i5 Quad-Core, 2.7 GHz\nMemory: 8 GB RAM\nGraphics: GTX 660 / RX 460\nStorage: 4 GB available space",
+        "recommended": "Recommended:\nOS: Mac OS X 11.6\nProcessor: M1\nMemory: 8 GB RAM\nGraphics: M1\nStorage: 4 GB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555607,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      },
+      "released_at": "2024-01-23",
+      "requirements": {
+        "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: 64-bit Windows 10, 11\nProcessor: 3.0 GHz Quad Core CPU\nMemory: 8 GB RAM\nGraphics: GeForce GTX 660 or Radeon RX 460\nDirectX: Version 11\nStorage: 4 GB available space",
+        "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: 64-bit Windows 10, 11\nProcessor: 3.0 GHz Quad Core CPU\nMemory: 16 GB RAM\nGraphics: GeForce GTX 1080 Ti or Radeon RX Vega 64\nDirectX: Version 12\nStorage: 4 GB available space"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 975966,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118504,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    },
+    {
+      "id": 959253,
+      "url": "",
+      "store": {
+        "id": 5,
+        "name": "GOG",
+        "slug": "gog",
+        "domain": "gog.com",
+        "games_count": 6942,
+        "image_background": "https://media.rawg.io/media/games/8a0/8a02f84a5916ede2f923b88d5f8217ba.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 440874,
+      "name": "Hilltop Studios",
+      "slug": "hilltop-studios",
+      "games_count": 1,
+      "image_background": "https://media.rawg.io/media/screenshots/bd2/bd2269675a8e09060677c6583ae5012a.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149746,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Casual",
+      "slug": "casual",
+      "games_count": 65384,
+      "image_background": "https://media.rawg.io/media/screenshots/054/054bf49d9e736edfda5aa8e9015faf9b.jpeg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 82888,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246342,
+      "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49175,
+      "image_background": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg"
+    },
+    {
+      "id": 40836,
+      "name": "Full controller support",
+      "slug": "full-controller-support",
+      "language": "eng",
+      "games_count": 23050,
+      "image_background": "https://media.rawg.io/media/games/da1/da1b267764d77221f07a4386b6548e5a.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24264,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 118,
+      "name": "Story Rich",
+      "slug": "story-rich",
+      "language": "eng",
+      "games_count": 26261,
+      "image_background": "https://media.rawg.io/media/games/be0/be01c3d7d8795a45615da139322ca080.jpg"
+    },
+    {
+      "id": 45,
+      "name": "2D",
+      "slug": "2d",
+      "language": "eng",
+      "games_count": 205714,
+      "image_background": "https://media.rawg.io/media/games/d1a/d1a1202a378607b6c635c8f18ace95dd.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Funny",
+      "slug": "funny",
+      "language": "eng",
+      "games_count": 28162,
+      "image_background": "https://media.rawg.io/media/games/6c5/6c55e22185876626881b76c11922b073.jpg"
+    },
+    {
+      "id": 189,
+      "name": "Female Protagonist",
+      "slug": "female-protagonist",
+      "language": "eng",
+      "games_count": 15010,
+      "image_background": "https://media.rawg.io/media/games/476/476178ef18ab0534771d099f51cdc694.jpg"
+    },
+    {
+      "id": 123,
+      "name": "Comedy",
+      "slug": "comedy",
+      "language": "eng",
+      "games_count": 14433,
+      "image_background": "https://media.rawg.io/media/games/10d/10d19e52e5e8415d16a4d344fe711874.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Space",
+      "slug": "space",
+      "language": "eng",
+      "games_count": 44000,
+      "image_background": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg"
+    },
+    {
+      "id": 141,
+      "name": "Point & Click",
+      "slug": "point-click",
+      "language": "eng",
+      "games_count": 15109,
+      "image_background": "https://media.rawg.io/media/games/c2e/c2e6ad5c838d551aeff376f1f3d9d65e.jpg"
+    },
+    {
+      "id": 107,
+      "name": "Family Friendly",
+      "slug": "family-friendly",
+      "language": "eng",
+      "games_count": 10167,
+      "image_background": "https://media.rawg.io/media/games/444/4440f674e2bcb257e249a9ab595d8ab6.jpg"
+    },
+    {
+      "id": 88,
+      "name": "Cute",
+      "slug": "cute",
+      "language": "eng",
+      "games_count": 38742,
+      "image_background": "https://media.rawg.io/media/games/51c/51c430f1795c79b78f863a9f22dc422d.jpg"
+    },
+    {
+      "id": 145,
+      "name": "Choices Matter",
+      "slug": "choices-matter",
+      "language": "eng",
+      "games_count": 7850,
+      "image_background": "https://media.rawg.io/media/games/260/26023c855f1769a93411d6a7ea084632.jpeg"
+    },
+    {
+      "id": 165,
+      "name": "Colorful",
+      "slug": "colorful",
+      "language": "eng",
+      "games_count": 27848,
+      "image_background": "https://media.rawg.io/media/games/b2c/b2c9c6115114c8f7d461b5430e8a7d4a.jpg"
+    },
+    {
+      "id": 218,
+      "name": "Multiple Endings",
+      "slug": "multiple-endings",
+      "language": "eng",
+      "games_count": 11075,
+      "image_background": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg"
+    },
+    {
+      "id": 40937,
+      "name": "Steam Trading Cards",
+      "slug": "steam-trading-cards-2",
+      "language": "eng",
+      "games_count": 810,
+      "image_background": "https://media.rawg.io/media/games/64e/64e2a77f37ddc48d102127234af99886.jpg"
+    },
+    {
+      "id": 305,
+      "name": "Linear",
+      "slug": "linear",
+      "language": "eng",
+      "games_count": 9132,
+      "image_background": "https://media.rawg.io/media/games/569/569ea25d2b56bd05c7fa309ddabe81ff.jpg"
+    },
+    {
+      "id": 258,
+      "name": "Hand-drawn",
+      "slug": "hand-drawn",
+      "language": "eng",
+      "games_count": 8913,
+      "image_background": "https://media.rawg.io/media/screenshots/fb9/fb912e77c4295b0c47af632cd1b48522.jpeg"
+    },
+    {
+      "id": 2030,
+      "name": "city",
+      "slug": "city",
+      "language": "eng",
+      "games_count": 9276,
+      "image_background": "https://media.rawg.io/media/games/852/8522935d8ab27b610a254b52de0da212.jpg"
+    },
+    {
+      "id": 59643,
+      "name": "Протагонистка",
+      "slug": "protagonistka",
+      "language": "eng",
+      "games_count": 7489,
+      "image_background": "https://media.rawg.io/media/games/0ea/0ea86d90ac2e5591b31c516c2dc72e07.jpg"
+    },
+    {
+      "id": 287,
+      "name": "Political",
+      "slug": "political",
+      "language": "eng",
+      "games_count": 732,
+      "image_background": "https://media.rawg.io/media/games/4e4/4e42fc297c028630262a4abcc7769576.jpg"
+    },
+    {
+      "id": 1309,
+      "name": "hero",
+      "slug": "hero",
+      "language": "eng",
+      "games_count": 4860,
+      "image_background": "https://media.rawg.io/media/games/e58/e58c97f607ceafe069b80a769d021ae2.jpg"
+    },
+    {
+      "id": 342,
+      "name": "Conversation",
+      "slug": "conversation",
+      "language": "eng",
+      "games_count": 2891,
+      "image_background": "https://media.rawg.io/media/screenshots/8af/8af41c8288bd582c18644801064541fc.jpg"
+    },
+    {
+      "id": 3584,
+      "name": "characters",
+      "slug": "characters",
+      "language": "eng",
+      "games_count": 1300,
+      "image_background": "https://media.rawg.io/media/screenshots/e3a/e3a6291e3bebe2c39da28b4c3e56a045.jpg"
+    },
+    {
+      "id": 1617,
+      "name": "gold",
+      "slug": "gold",
+      "language": "eng",
+      "games_count": 864,
+      "image_background": "https://media.rawg.io/media/games/eb6/eb65582e5eade59096e2d74d59c09d9a.jpg"
+    },
+    {
+      "id": 675,
+      "name": "creatures",
+      "slug": "creatures",
+      "language": "eng",
+      "games_count": 256,
+      "image_background": "https://media.rawg.io/media/screenshots/83a/83aa9d7938b0f53e39483b15b2abf024.jpg"
+    },
+    {
+      "id": 2506,
+      "name": "goblins",
+      "slug": "goblins",
+      "language": "eng",
+      "games_count": 128,
+      "image_background": "https://media.rawg.io/media/screenshots/494/4944cbced02fdffefe3e510f085f41df.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 460,
+      "name": "tinyBuild",
+      "slug": "tinybuild",
+      "games_count": 123,
+      "image_background": "https://media.rawg.io/media/screenshots/a96/a96ccd1d451aef96be6ca1f1fe12134c.jpg"
+    },
+    {
+      "id": 772,
+      "name": "Versus Evil",
+      "slug": "versus-evil",
+      "games_count": 47,
+      "image_background": "https://media.rawg.io/media/games/d06/d06001ce323845065e5a4e0429e0cf7b.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "In this deduction adventure, you play as Lil - an unlikely 12-year-old hero - covering your dad's shift at the guard shed and are tasked with deciding the fate of over 100 unique characters.\nYou will question humans, elves, goblins, cyclopes, and other fantasy creatures using your powers of deduction to determine who to admit or deny based on how they respond to your questions and your trusty tools. Sending visitors to jail, inadvertently zapping them to smithereens, or letting them go on their merry way are all part of the job. But be careful: who you let through the castle gates will determine the kingdom's fate.\nSee the Sprawl and its fantastical & quirky citizens through a royal wedding to one of two kingdoms vying for an alliance, and a subsequent siege by whoever you've angered in the process. Your decisions can determine the fate of the city and its people!\nInterrogate 100+ fully voiced characters in just the right way to earn a perfect score.\nSpend your hard earned gold wisely on powering up your guardsman toolkit, and strategically deploy these to admit or deny the right people or...goblins?\nUse your trusty Chronometer3000 to go back and get a higher score... but be careful not to break space and time in the process."
+}

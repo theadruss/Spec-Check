@@ -1,0 +1,364 @@
+{
+  "id": 1929,
+  "slug": "the-enchanted-cave-2",
+  "name": "The Enchanted Cave 2",
+  "name_original": "The Enchanted Cave 2",
+  "description": "Delve into a strange cave with a seemingly endless supply of treasure, strategically choosing your battles to gather as much treasure as possible! Find rare artifacts and traverse the skill tree to become your choice of a mage, warrior, alchemist, or a mix of skills. Craft potions or enchant your equipment with ingredients, and discover secret areas! But be careful because the cave has oddly become quite dangerous lately with more explorers going missing every day…<br/><br/><strong>Gameplay</strong><br/>The Enchanted Cave 2 is an RPG/roguelike with a heavy focus on risk vs reward. Strategically choosing your battles, building your character, enchanting your equipment and knowing when to escape the cave are crucial to succeed.Key Features<ul><li>100 randomly-generated floors of loot, monsters, and minibosses<br/></li><li>Over 300 items, equipment, spells, and crafting ingredients<br/></li><li>Mid-cave shops to buy, sell, and enchant equipment<br/></li><li>Secret areas hidden in the walls<br/></li><li>A thriving town of tourists and eager explorers to talk and trade their equipment<br/></li><li>Sprawling skill tree featuring 3 unique play-styles, or any combination!<br/></li><li>4 playable characters<br/></li><li>A beautiful soundtrack by Grant Kirkhope<br/></li><li>Museum for the hardcore collectors<br/></li><li>New Game+ mode to infinity</li></ul><br/>For differences between the premium and lite flash version see here:<br/>http://steamcommunity.com/app/368610/discussions/0/615085406676386006/",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2015-05-04",
+  "tba": false,
+  "updated": "2019-08-28T22:15:50",
+  "background_image": "https://media.rawg.io/media/screenshots/947/947c1c7d78a14a72a6bc9c9670f2a58e.jpeg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/354/354fa6ca35613fa79ac960edbef80515.jpeg",
+  "website": "http://dustinauxier.com",
+  "rating": 4.57,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 71.43
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 1,
+      "percent": 14.29
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 14.29
+    }
+  ],
+  "reactions": null,
+  "added": 86,
+  "added_by_status": {
+    "yet": 2,
+    "owned": 70,
+    "beaten": 5,
+    "toplay": 8,
+    "dropped": 1
+  },
+  "playtime": 4,
+  "screenshots_count": 10,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 23,
+  "parent_achievements_count": 23,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 29,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 7,
+  "suggestions_count": 304,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "iOS",
+        "slug": "ios"
+      }
+    },
+    {
+      "platform": {
+        "id": 8,
+        "name": "Android",
+        "slug": "android"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "Apple Macintosh",
+        "slug": "mac"
+      }
+    },
+    {
+      "platform": {
+        "id": 6,
+        "name": "Linux",
+        "slug": "linux"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2015-06-03",
+      "requirements": {
+        "minimum": "Minimum:\nOS: Windows XP or later\nMemory: 1 GB RAM\nStorage: 80 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 6,
+        "name": "Linux",
+        "slug": "linux",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 79813,
+        "image_background": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg"
+      },
+      "released_at": "2015-06-03",
+      "requirements": {
+        "minimum": "Minimum:\nMemory: 1 GB RAM\nStorage: 80 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 21,
+        "name": "Android",
+        "slug": "android",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 52472,
+        "image_background": "https://media.rawg.io/media/games/a91/a911f0a91991469e398fa70091507a5b.jpg"
+      },
+      "released_at": "2015-05-04",
+      "requirements": {
+        "minimum": "Varies with device"
+      }
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "iOS",
+        "slug": "ios",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 77409,
+        "image_background": "https://media.rawg.io/media/games/f99/f9979698c43fd84c3ab69280576dd3af.jpg"
+      },
+      "released_at": "2015-05-04",
+      "requirements": {
+        "minimum": "iPad 2 Wifi, iPad 2 3G, iPhone 4S, iPad Third Gen, iPad Third Gen 4G, iPhone 5, iPod Touch Fifth Gen, iPad Fourth Gen, iPad Fourth Gen 4G, iPad Mini, iPad Mini 4G, iPhone 5c, iPhone 5s, iPad Air, iPad Air Cellular, iPad Mini Retina, iPad Mini Retina Cellular, iPhone 6, iPhone 6 Plus, iPad Air 2, iPad Air 2 Cellular, iPad Mini 3, iPad Mini 3 Cellular, iPod Touch Sixth Gen, iPhone 6s, iPhone 6s Plus, iPad Mini 4, iPad Mini 4 Cellular, iPad Pro, iPad Pro Cellular, iPad Pro 9.7, iPad Pro 9.7 Cellular, iPhone SE, iPhone 7, iPhone 7 Plus, iPad 6 1 1, iPad 6 1 2, iPad 7 1, iPad 7 2, iPad 7 3, iPad 7 4, iPhone 8, iPhone 8 Plus, iPhone X, iPad 7 5, iPad 7 6, iPhone X S, iPhone X S Max, iPhone X R, iPad 8 1 2, iPad 8 3 4, iPad 8 5 6, iPad 8 7 8, iPad Mini 5, iPad Mini 5 Cellular, iPad Air 3, iPad Air 3 Cellular, iPod Touch Seventh Gen"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "macOS",
+        "slug": "macos",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 107371,
+        "image_background": "https://media.rawg.io/media/games/b7b/b7b8381707152afc7d91f5d95de70e39.jpg"
+      },
+      "released_at": "2015-08-21",
+      "requirements": {
+        "minimum": "Minimum:\nOS: OSX Mountain Lion (10.8) or later\nMemory: 1 GB RAM\nStorage: 80 MB available space"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 16320,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118897,
+        "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+      }
+    },
+    {
+      "id": 40540,
+      "url": "",
+      "store": {
+        "id": 8,
+        "name": "Google Play",
+        "slug": "google-play",
+        "domain": "play.google.com",
+        "games_count": 17115,
+        "image_background": "https://media.rawg.io/media/games/e04/e04963f3ac4c4fa83a1dc0b9231e50db.jpg"
+      }
+    },
+    {
+      "id": 1996,
+      "url": "",
+      "store": {
+        "id": 4,
+        "name": "App Store",
+        "slug": "apple-appstore",
+        "domain": "apps.apple.com",
+        "games_count": 75585,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 948,
+      "name": "Dustin Auxier",
+      "slug": "dustin-auxier",
+      "games_count": 6,
+      "image_background": "https://media.rawg.io/media/screenshots/139/1399bf54f8a0425f9507ceed37a1b57b.jpg"
+    },
+    {
+      "id": 8158,
+      "name": "dustinaux",
+      "slug": "dustinaux",
+      "games_count": 3,
+      "image_background": "https://media.rawg.io/media/screenshots/947/947c1c7d78a14a72a6bc9c9670f2a58e.jpeg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 5,
+      "name": "RPG",
+      "slug": "role-playing-games-rpg",
+      "games_count": 61065,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 83165,
+      "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246718,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49408,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24410,
+      "image_background": "https://media.rawg.io/media/games/5c0/5c0dd63002cb23f804aab327d40ef119.jpg"
+    },
+    {
+      "id": 7808,
+      "name": "steam-trading-cards",
+      "slug": "steam-trading-cards",
+      "language": "eng",
+      "games_count": 7568,
+      "image_background": "https://media.rawg.io/media/games/b8c/b8c243eaa0fbac8115e0cdccac3f91dc.jpg"
+    },
+    {
+      "id": 24,
+      "name": "RPG",
+      "slug": "rpg",
+      "language": "eng",
+      "games_count": 25767,
+      "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+    },
+    {
+      "id": 45,
+      "name": "2D",
+      "slug": "2d",
+      "language": "eng",
+      "games_count": 205876,
+      "image_background": "https://media.rawg.io/media/games/8ca/8ca40b562a755d6a0e30d48e6c74b178.jpg"
+    },
+    {
+      "id": 122,
+      "name": "Pixel Graphics",
+      "slug": "pixel-graphics",
+      "language": "eng",
+      "games_count": 98442,
+      "image_background": "https://media.rawg.io/media/games/5c2/5c2b78d4ee2647849d0bfb5d772345c8.jpg"
+    },
+    {
+      "id": 639,
+      "name": "Roguelike",
+      "slug": "roguelike",
+      "language": "eng",
+      "games_count": 14710,
+      "image_background": "https://media.rawg.io/media/screenshots/2fc/2fc6994425146f9dba3133400b414e29.jpg"
+    },
+    {
+      "id": 48,
+      "name": "Dungeon Crawler",
+      "slug": "dungeon-crawler",
+      "language": "eng",
+      "games_count": 7836,
+      "image_background": "https://media.rawg.io/media/games/3be/3be0e624424d3453005019799a760af2.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 860,
+      "name": "Dustin Auxier",
+      "slug": "dustin-auxier",
+      "games_count": 3,
+      "image_background": "https://media.rawg.io/media/screenshots/71d/71dc6e0c65e616e326236d66d3056490.jpg"
+    },
+    {
+      "id": 6776,
+      "name": "dustinaux",
+      "slug": "dustinaux",
+      "games_count": 3,
+      "image_background": "https://media.rawg.io/media/screenshots/f65/f656575f73e553821c21c897d3d65416.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 3,
+    "name": "Teen",
+    "slug": "teen"
+  },
+  "clip": null,
+  "description_raw": "Delve into a strange cave with a seemingly endless supply of treasure, strategically choosing your battles to gather as much treasure as possible! Find rare artifacts and traverse the skill tree to become your choice of a mage, warrior, alchemist, or a mix of skills. Craft potions or enchant your equipment with ingredients, and discover secret areas! But be careful because the cave has oddly become quite dangerous lately with more explorers going missing every day…\nGameplay\nThe Enchanted Cave 2 is an RPG/roguelike with a heavy focus on risk vs reward. Strategically choosing your battles, building your character, enchanting your equipment and knowing when to escape the cave are crucial to succeed.Key Features100 randomly-generated floors of loot, monsters, and minibosses\nOver 300 items, equipment, spells, and crafting ingredients\nMid-cave shops to buy, sell, and enchant equipment\nSecret areas hidden in the walls\nA thriving town of tourists and eager explorers to talk and trade their equipment\nSprawling skill tree featuring 3 unique play-styles, or any combination!\n4 playable characters\nA beautiful soundtrack by Grant Kirkhope\nMuseum for the hardcore collectors\nNew Game+ mode to infinity\nFor differences between the premium and lite flash version see here:\nhttp://steamcommunity.com/app/368610/discussions/0/615085406676386006/"
+}

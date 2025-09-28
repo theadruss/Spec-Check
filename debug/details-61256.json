@@ -1,0 +1,273 @@
+{
+  "id": 61256,
+  "slug": "superfighters-deluxe",
+  "name": "Superfighters Deluxe",
+  "name_original": "Superfighters Deluxe",
+  "description": "Superfighters Deluxe is a unique action game that combines brawling, shooting and platforming in dynamic sandboxy 2D levels. Lots of weapons and fun gameplay systems interlock to create absurd action movie chaos.<br/><br/><ul><li>A unique mix of brawling, shooting and platforming: Jump, climb and dive to get around a sandboxy level, find a gun, get disarmed by a thrown chair, and kick your enemy into a vat of acid instead.<br/></li><li>Embrace the chaos: Superfighters Deluxe is dynamic and endlessly replayable. Become more creative as you master the game's many systems.<br/></li><li>Can be enjoyed in offline singleplayer, online multiplayer, or shared-screen local multiplayer.<br/></li><li>A plethora of weapons ranging from broken bottles and flare guns to bazookas and flamethrowers.<br/></li><li>3 game modes:<br/><ul><li>The classic Versus mode has 2 to 8 players battling to the death in short rounds. This mode has over 20 official maps and can be played with teams or free-for-all.<br/></li><li>Campaign Mode tells stories from the dark, pulpy and mysterious world of Superfighters Deluxe. Campaigns work in singleplayer as well as co-op with up to 4 players. The release version contains only the first campaign, with plans to release future campaigns as free downloadable content.<br/></li><li>Survival has 1 to 4 players holding out against a horde of enemies, trying to rack up a high score.</li></ul></li><li>Cosmetic character customization - choose your skin and gender, and mix and match various clothes and accessories to set your fighter apart.<br/></li><li>Powerful, built-in Map Editor lets you create your own levels, scripts, and whole campaigns!<br/></li><li>UI localization support - anyone can create a language pack with the included utility.</li></ul>The game is designed to be played with a keyboard, but gamepads are also supported (and recommended for local multiplayer).",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": null,
+  "tba": false,
+  "updated": "2024-01-05T02:18:21",
+  "background_image": "https://media.rawg.io/media/screenshots/ac0/ac0a4b0f219be9b61373563d67523a7b.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/2d5/2d5ad16f312218ed3d1a27805c1f849e.jpg",
+  "website": "https://superfightersdeluxe.com",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 4,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 33.33
+    }
+  ],
+  "reactions": {},
+  "added": 58,
+  "added_by_status": {
+    "owned": 48,
+    "beaten": 5,
+    "toplay": 4,
+    "dropped": 1
+  },
+  "playtime": 3,
+  "screenshots_count": 8,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 7,
+  "suggestions_count": 347,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": null,
+      "requirements": {
+        "minimum": "Minimum:\nOS: Windows Vista Service Pack 2\nProcessor: Intel Dual Core 2.2+ GHz (or equivalent)\nMemory: 2 GB RAM\nGraphics: 512 MB graphics card supporting DirectX 9.0c Shader Model 2.0\nDirectX: Version 9.0c\nNetwork: Broadband Internet connection\nStorage: 1 GB available space\nAdditional Notes: Internet connection required to play online.",
+        "recommended": "Recommended:\nOS: Windows 10\nProcessor: Intel iCore 5 2.4 GHz+\nMemory: 2 GB RAM\nDirectX: Version 9.0c\nNetwork: Broadband Internet connection\nStorage: 1 GB available space\nAdditional Notes: Internet connection required to play online."
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 52080,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118897,
+        "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 30021,
+      "name": "MythoLogic Interactive",
+      "slug": "mythologic-interactive",
+      "games_count": 1,
+      "image_background": "https://media.rawg.io/media/screenshots/ac0/ac0a4b0f219be9b61373563d67523a7b.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189780,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 83165,
+      "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246718,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Multiplayer",
+      "slug": "multiplayer",
+      "language": "eng",
+      "games_count": 41869,
+      "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Co-op",
+      "slug": "co-op",
+      "language": "eng",
+      "games_count": 13959,
+      "image_background": "https://media.rawg.io/media/games/c6b/c6bfece1daf8d06bc0a60632ac78e5bf.jpg"
+    },
+    {
+      "id": 411,
+      "name": "cooperative",
+      "slug": "cooperative",
+      "language": "eng",
+      "games_count": 6349,
+      "image_background": "https://media.rawg.io/media/games/530/5302dd22a190e664531236ca724e8726.jpg"
+    },
+    {
+      "id": 45,
+      "name": "2D",
+      "slug": "2d",
+      "language": "eng",
+      "games_count": 205876,
+      "image_background": "https://media.rawg.io/media/games/8ca/8ca40b562a755d6a0e30d48e6c74b178.jpg"
+    },
+    {
+      "id": 40845,
+      "name": "Partial Controller Support",
+      "slug": "partial-controller-support",
+      "language": "eng",
+      "games_count": 13690,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Online Co-Op",
+      "slug": "online-co-op",
+      "language": "eng",
+      "games_count": 7352,
+      "image_background": "https://media.rawg.io/media/games/d2c/d2c74dacd89fd817c2deb625b01adb1a.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Gore",
+      "slug": "gore",
+      "language": "eng",
+      "games_count": 6493,
+      "image_background": "https://media.rawg.io/media/games/4e0/4e0e7b6d6906a131307c94266e5c9a1c.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Violent",
+      "slug": "violent",
+      "language": "eng",
+      "games_count": 7662,
+      "image_background": "https://media.rawg.io/media/games/998/9980c4296f311d8bcc5b451ca51e4fe1.jpg"
+    },
+    {
+      "id": 397,
+      "name": "Online multiplayer",
+      "slug": "online-multiplayer",
+      "language": "eng",
+      "games_count": 3804,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 198,
+      "name": "Split Screen",
+      "slug": "split-screen",
+      "language": "eng",
+      "games_count": 7852,
+      "image_background": "https://media.rawg.io/media/games/07a/07a74470a2618fd71945db0619602baf.jpg"
+    },
+    {
+      "id": 75,
+      "name": "Local Co-Op",
+      "slug": "local-co-op",
+      "language": "eng",
+      "games_count": 5978,
+      "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+    },
+    {
+      "id": 122,
+      "name": "Pixel Graphics",
+      "slug": "pixel-graphics",
+      "language": "eng",
+      "games_count": 98442,
+      "image_background": "https://media.rawg.io/media/games/5c2/5c2b78d4ee2647849d0bfb5d772345c8.jpg"
+    },
+    {
+      "id": 72,
+      "name": "Local Multiplayer",
+      "slug": "local-multiplayer",
+      "language": "eng",
+      "games_count": 13897,
+      "image_background": "https://media.rawg.io/media/games/f86/f869253c68b38fa789f58cc5be2cb996.jpg"
+    },
+    {
+      "id": 40838,
+      "name": "Includes level editor",
+      "slug": "includes-level-editor",
+      "language": "eng",
+      "games_count": 2159,
+      "image_background": "https://media.rawg.io/media/games/2a2/2a2f9a0035544500e59a171c7038ec3a.jpg"
+    },
+    {
+      "id": 203,
+      "name": "Beat 'em up",
+      "slug": "beat-em-up",
+      "language": "eng",
+      "games_count": 3498,
+      "image_background": "https://media.rawg.io/media/games/0fd/0fd84d36596a83ef2e5a35f63a072218.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 22268,
+      "name": "MythoLogic Interactive",
+      "slug": "mythologic-interactive",
+      "games_count": 2,
+      "image_background": "https://media.rawg.io/media/screenshots/0a3/0a3b346080125b1fdf19aeaa6682befc.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Superfighters Deluxe is a unique action game that combines brawling, shooting and platforming in dynamic sandboxy 2D levels. Lots of weapons and fun gameplay systems interlock to create absurd action movie chaos.\nA unique mix of brawling, shooting and platforming: Jump, climb and dive to get around a sandboxy level, find a gun, get disarmed by a thrown chair, and kick your enemy into a vat of acid instead.\nEmbrace the chaos: Superfighters Deluxe is dynamic and endlessly replayable. Become more creative as you master the game's many systems.\nCan be enjoyed in offline singleplayer, online multiplayer, or shared-screen local multiplayer.\nA plethora of weapons ranging from broken bottles and flare guns to bazookas and flamethrowers.\n3 game modes:\nThe classic Versus mode has 2 to 8 players battling to the death in short rounds. This mode has over 20 official maps and can be played with teams or free-for-all.\nCampaign Mode tells stories from the dark, pulpy and mysterious world of Superfighters Deluxe. Campaigns work in singleplayer as well as co-op with up to 4 players. The release version contains only the first campaign, with plans to release future campaigns as free downloadable content.\nSurvival has 1 to 4 players holding out against a horde of enemies, trying to rack up a high score.Cosmetic character customization - choose your skin and gender, and mix and match various clothes and accessories to set your fighter apart.\nPowerful, built-in Map Editor lets you create your own levels, scripts, and whole campaigns!\nUI localization support - anyone can create a language pack with the included utility.The game is designed to be played with a keyboard, but gamepads are also supported (and recommended for local multiplayer)."
+}

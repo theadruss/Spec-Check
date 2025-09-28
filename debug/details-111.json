@@ -1,0 +1,593 @@
+{
+  "id": 111,
+  "slug": "forgotten-memories",
+  "name": "Forgotten Memories: Remastered Edition",
+  "name_original": "Forgotten Memories: Remastered Edition",
+  "description": "<p>Finalist in the CVA videogames awards 2015. Nominations: Best Audio, Best Original Music, Best Indie Game and Best iOS Game!<br />\n&quot;The most exciting horror game of 2015.&quot; - AppSpy<br />\n&quot;The developers have managed to craft a genuinely unsettling game with a moody atmosphere and masterfully engineered scares.&quot; - AppSpy<br />\n&quot;Forgotten Memories is an atmospheric tale of horror&quot; - 148Apps<br />\n&quot;It&#39;s a well put-together tribute to survival horror games of yesteryear.&quot; - PocketGamerUK<br />\n&quot;The game is easily recommendable for those looking for that Silent Hill feel.&quot; - Destructoid<br />\nAppStore customer rating: 9.5 out of 10!<br />\nTAKE A DEEP BREATH AND GET READY FOR THE HORROR OF FORGOTTEN MEMORIES.<br />\nDiscover a true gaming and narrative experience on your iOS device.<br />\nIn Forgotten Memories: Alternate Realities, you will play Rose Hawkins, a strong independent woman looking for Eden, a missing child. Rose wakes up wounded in a strange place she doesn&#39;t recognize. While looking for the young girl, she will find herself locked in a never ending tragedy; frozen in time. Rose will need to confront her deepest fears to unveil the mystery behind her terrifying investigation.<br />\n+ OLD SCHOOL SURVIVAL HORROR+<br />\nForgotten Memories is a third person Psychological Survival Horror game combining exploration, reflection, puzzles, action and survival where the gameplay is focused on fear mechanics.<br />\nA true spiritual successor of the greatest horrific games from the 90&#39;s. Forgotten Memories is a classic survival horror game.<br />\n+ A GREAT PLAYER EXPERIENCE+<br />\nForgotten Memories combines deep psychological story, beautifully rendered environments, and smooth gameplay action into a fantastic horror experience you will never forget.<br />\nEnjoy incredible voice acting with, among others, Guy Cihi and David Schaufele (James Sunderland and Eddie Dombrowski from Silent Hill 2).<br />\nMaster the game with accurate touch systems.<br />\n+ FEATURES OVERVIEW+<br />\n• Classic survival horror mechanics<br />\n• A deep narrative and climatic psychological horror experience<br />\n• High-end and smooth 3D graphics (Metal, HDRL; Dynamic Lighting / Shadows; Multiple post-processes)<br />\n• Challenging gameplay (Limited save points; few med kits; restricted ammo; unpredictable environments; adaptive enemies)<br />\n• Highly replayable; Unlockables; Game Center achievements, challenges and leaderboard; In game ranking stats system.<br />\n• Accurate touch controls<br />\n• No in-app purchases. We don&#39;t sell any weapons, ammunitions, or anything that will impact the game experience. You will be on your own ;)<br />\nSupported Hardware :<br />\niPhone 4s and higher, iPod touch 5th gen, iPad 2, iPadMini or Higher.<br />\nFor a better experience we recommend iPhone5s, iPadAir or iPadMini2 and up (any A7/A8 based devices).<br />\nFuture updates:<br />\nWe are aggressively updating and improving the game every week. Major version will contain multi-language support, new improvements/additions to the combat/AI system, new areas to explore and environments to interact with among other things.<br />\nImportant:<br />\nMFI controller support is partial. Menu navigation with MFI will come in the first major update.<br />\nMinimum supported devices: iPodTouch6, iPhone5, iPad3, iPadMini2 and newer. We not longer support devices with 512MBs of ram!</p>",
+  "metacritic": 72,
+  "metacritic_platforms": [
+    {
+      "metascore": 72,
+      "url": "https://www.metacritic.com/game/ios/forgotten-memories-alternate-realities",
+      "platform": {
+        "platform": 3,
+        "name": "iOS",
+        "slug": "ios"
+      }
+    }
+  ],
+  "released": "2015-04-23",
+  "tba": false,
+  "updated": "2024-12-20T10:29:45",
+  "background_image": "https://media.rawg.io/media/games/dac/dac553a6463e91299de69366bf6485f9.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/a11/a1170cc74492bc0549afed73e8f602bd.jpg",
+  "website": "https://www.forgottenmemories.com/",
+  "rating": 4.71,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 71.43
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 28.57
+    }
+  ],
+  "reactions": {
+    "2": 1,
+    "3": 1,
+    "11": 1,
+    "12": 1
+  },
+  "added": 21,
+  "added_by_status": {
+    "owned": 2,
+    "beaten": 9,
+    "toplay": 8,
+    "dropped": 1,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 25,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 1,
+  "ratings_count": 6,
+  "suggestions_count": 489,
+  "alternative_names": [
+    "Forgotten Memories: Alternate Realities",
+    "Forgotten Memories: Definitive Edition"
+  ],
+  "metacritic_url": "https://www.metacritic.com/game/ios/forgotten-memories-alternate-realities",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "iOS",
+        "slug": "ios"
+      }
+    },
+    {
+      "platform": {
+        "id": 8,
+        "name": "Android",
+        "slug": "android"
+      }
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2024-12-19",
+      "requirements": {
+        "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS: Windows 10+\nProcessor: Intel Core 2 Duo Q6867\nMemory: 2 GB RAM\nGraphics: DirectX 9/OpenGL 4.1 capable GPU\nDirectX: Version 9.0\nStorage: 300 MB available space",
+        "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nOS: Windows 10+\nProcessor: 2+ GHz Processor\nMemory: 4 GB RAM\nGraphics: DirectX 9/OpenGL 4.1 capable GPU\nDirectX: Version 9.0\nStorage: 300 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 21,
+        "name": "Android",
+        "slug": "android",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 52472,
+        "image_background": "https://media.rawg.io/media/games/a91/a911f0a91991469e398fa70091507a5b.jpg"
+      },
+      "released_at": "2015-04-23",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "iOS",
+        "slug": "ios",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 77409,
+        "image_background": "https://media.rawg.io/media/games/f99/f9979698c43fd84c3ab69280576dd3af.jpg"
+      },
+      "released_at": "2015-04-23",
+      "requirements": {
+        "minimum": "iPhone 4, iPad 2 Wifi, iPad 2 3G, iPhone 4S, iPad Third Gen, iPad Third Gen 4G, iPhone 5, iPod Touch Fifth Gen, iPad Fourth Gen, iPad Fourth Gen 4G, iPad Mini, iPad Mini 4G, iPhone 5c, iPhone 5s, iPad Air, iPad Air Cellular, iPad Mini Retina, iPad Mini Retina Cellular, iPhone 6, iPhone 6 Plus, iPad Air 2, iPad Air 2 Cellular, iPad Mini 3, iPad Mini 3 Cellular, iPod Touch Sixth Gen, iPhone 6s, iPhone 6s Plus, iPad Mini 4, iPad Mini 4 Cellular, iPad Pro, iPad Pro Cellular, iPad Pro 9.7, iPad Pro 9.7 Cellular, iPhone SE, iPhone 7, iPhone 7 Plus, iPad 6 1 1, iPad 6 1 2"
+      }
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo Switch",
+        "slug": "nintendo-switch",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 5701,
+        "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+      },
+      "released_at": "2015-04-23",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 996364,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118897,
+        "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+      }
+    },
+    {
+      "id": 992602,
+      "url": "",
+      "store": {
+        "id": 6,
+        "name": "Nintendo Store",
+        "slug": "nintendo",
+        "domain": "nintendo.com",
+        "games_count": 9140,
+        "image_background": "https://media.rawg.io/media/games/7c4/7c448374df84b607f67ce9182a3a3ca7.jpg"
+      }
+    },
+    {
+      "id": 111,
+      "url": "",
+      "store": {
+        "id": 4,
+        "name": "App Store",
+        "slug": "apple-appstore",
+        "domain": "apps.apple.com",
+        "games_count": 75585,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    },
+    {
+      "id": 392856,
+      "url": "",
+      "store": {
+        "id": 8,
+        "name": "Google Play",
+        "slug": "google-play",
+        "domain": "play.google.com",
+        "games_count": 17115,
+        "image_background": "https://media.rawg.io/media/games/e04/e04963f3ac4c4fa83a1dc0b9231e50db.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 75,
+      "name": "Psychose Interactive",
+      "slug": "psychose-interactive-inc",
+      "games_count": 1,
+      "image_background": "https://media.rawg.io/media/games/dac/dac553a6463e91299de69366bf6485f9.jpg"
+    },
+    {
+      "id": 455969,
+      "name": "Pie Games",
+      "slug": "pie-games",
+      "games_count": 2,
+      "image_background": "https://media.rawg.io/media/games/dac/dac553a6463e91299de69366bf6485f9.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189780,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Simulation",
+      "slug": "simulation",
+      "games_count": 75699,
+      "image_background": "https://media.rawg.io/media/games/78d/78dfae12fb8c5b16cd78648553071e0a.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 83165,
+      "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246718,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 118,
+      "name": "Story Rich",
+      "slug": "story-rich",
+      "language": "eng",
+      "games_count": 26337,
+      "image_background": "https://media.rawg.io/media/games/490/49016e06ae2103881ff6373248843069.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Horror",
+      "slug": "horror",
+      "language": "eng",
+      "games_count": 48344,
+      "image_background": "https://media.rawg.io/media/games/476/476178ef18ab0534771d099f51cdc694.jpg"
+    },
+    {
+      "id": 64,
+      "name": "Fantasy",
+      "slug": "fantasy",
+      "language": "eng",
+      "games_count": 32185,
+      "image_background": "https://media.rawg.io/media/games/04a/04a7e7e185fb51493bdcbe1693a8b3dc.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Exploration",
+      "slug": "exploration",
+      "language": "eng",
+      "games_count": 28263,
+      "image_background": "https://media.rawg.io/media/games/b7d/b7d3f1715fa8381a4e780173a197a615.jpg"
+    },
+    {
+      "id": 1,
+      "name": "Survival",
+      "slug": "survival",
+      "language": "eng",
+      "games_count": 10514,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 115,
+      "name": "Controller",
+      "slug": "controller",
+      "language": "eng",
+      "games_count": 14528,
+      "image_background": "https://media.rawg.io/media/games/e04/e04963f3ac4c4fa83a1dc0b9231e50db.jpg"
+    },
+    {
+      "id": 11669,
+      "name": "stats",
+      "slug": "stats",
+      "language": "eng",
+      "games_count": 5834,
+      "image_background": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+    },
+    {
+      "id": 44,
+      "name": "Nudity",
+      "slug": "nudity",
+      "language": "eng",
+      "games_count": 8468,
+      "image_background": "https://media.rawg.io/media/games/e2d/e2d3f396b16dded0f841c17c9799a882.jpg"
+    },
+    {
+      "id": 88,
+      "name": "Cute",
+      "slug": "cute",
+      "language": "eng",
+      "games_count": 38834,
+      "image_background": "https://media.rawg.io/media/games/ffe/ffed87105b14f5beff72ff44a7793fd5.jpg"
+    },
+    {
+      "id": 117,
+      "name": "Mystery",
+      "slug": "mystery",
+      "language": "eng",
+      "games_count": 15959,
+      "image_background": "https://media.rawg.io/media/games/174/1743b3dd185bda4a7be349347d4064df.jpg"
+    },
+    {
+      "id": 145,
+      "name": "Choices Matter",
+      "slug": "choices-matter",
+      "language": "eng",
+      "games_count": 7890,
+      "image_background": "https://media.rawg.io/media/games/d8f/d8f3b28fc747ed6f92943cdd33fb91b5.jpeg"
+    },
+    {
+      "id": 1465,
+      "name": "combat",
+      "slug": "combat",
+      "language": "eng",
+      "games_count": 15758,
+      "image_background": "https://media.rawg.io/media/games/568/5689c58278e807c1574ceefb8dec026b.jpg"
+    },
+    {
+      "id": 50,
+      "name": "Sexual Content",
+      "slug": "sexual-content",
+      "language": "eng",
+      "games_count": 8362,
+      "image_background": "https://media.rawg.io/media/games/bee/bee483efadcf9d7e657e52184316a34e.jpg"
+    },
+    {
+      "id": 218,
+      "name": "Multiple Endings",
+      "slug": "multiple-endings",
+      "language": "eng",
+      "games_count": 11115,
+      "image_background": "https://media.rawg.io/media/games/7e7/7e79e3296a7f64e7535c9e5bb5aa4b53.jpg"
+    },
+    {
+      "id": 406,
+      "name": "Story",
+      "slug": "story",
+      "language": "eng",
+      "games_count": 11523,
+      "image_background": "https://media.rawg.io/media/games/708/7080e6c87e0825cb02888bf3c44b3889.jpg"
+    },
+    {
+      "id": 90,
+      "name": "Visual Novel",
+      "slug": "visual-novel",
+      "language": "eng",
+      "games_count": 9466,
+      "image_background": "https://media.rawg.io/media/games/c60/c60be8ddf91ede65c65b13eff2e06c37.jpg"
+    },
+    {
+      "id": 138,
+      "name": "Relaxing",
+      "slug": "relaxing",
+      "language": "eng",
+      "games_count": 20769,
+      "image_background": "https://media.rawg.io/media/screenshots/db5/db5ab0d41a2a57274902d32ea8e6f1ec.jpg"
+    },
+    {
+      "id": 136,
+      "name": "Music",
+      "slug": "music",
+      "language": "eng",
+      "games_count": 26238,
+      "image_background": "https://media.rawg.io/media/screenshots/dcc/dcce37f6d000c846c7aa23ccebf53a73.jpg"
+    },
+    {
+      "id": 334,
+      "name": "achievements",
+      "slug": "achievements",
+      "language": "eng",
+      "games_count": 4927,
+      "image_background": "https://media.rawg.io/media/games/639/639ce7d7fecbb9f0717e9fbc1180f8f8.jpg"
+    },
+    {
+      "id": 166,
+      "name": "Stylized",
+      "slug": "stylized",
+      "language": "eng",
+      "games_count": 9627,
+      "image_background": "https://media.rawg.io/media/screenshots/20e/20ec6440ede691638c42684fd6551156.jpg"
+    },
+    {
+      "id": 1867,
+      "name": "puzzles",
+      "slug": "puzzles",
+      "language": "eng",
+      "games_count": 8871,
+      "image_background": "https://media.rawg.io/media/screenshots/2ff/2ffe731b3388bd795f94c38e9afed60f.jpg"
+    },
+    {
+      "id": 164,
+      "name": "Cartoony",
+      "slug": "cartoony",
+      "language": "eng",
+      "games_count": 8218,
+      "image_background": "https://media.rawg.io/media/games/be0/be084b850302abe81675bc4ffc08a0d0.jpg"
+    },
+    {
+      "id": 222,
+      "name": "Choose Your Own Adventure",
+      "slug": "choose-your-own-adventure",
+      "language": "eng",
+      "games_count": 4883,
+      "image_background": "https://media.rawg.io/media/games/278/2784fe67065c5095411f0d4c85205143.jpg"
+    },
+    {
+      "id": 112,
+      "name": "Minimalist",
+      "slug": "minimalist",
+      "language": "eng",
+      "games_count": 17063,
+      "image_background": "https://media.rawg.io/media/games/5f2/5f25cf08217b40b9d8f02f95db1fdc1d.jpg"
+    },
+    {
+      "id": 91686,
+      "name": "Family Sharing",
+      "slug": "family-sharing",
+      "language": "eng",
+      "games_count": 25126,
+      "image_background": "https://media.rawg.io/media/screenshots/e94/e9403b3e50ac044b44f39f91dce23b85.jpg"
+    },
+    {
+      "id": 42473,
+      "name": "Immersive Sim",
+      "slug": "immersive-sim-2",
+      "language": "eng",
+      "games_count": 4706,
+      "image_background": "https://media.rawg.io/media/games/415/41563ce6cb061a210160687a4e5d39f6.jpg"
+    },
+    {
+      "id": 774,
+      "name": "nature",
+      "slug": "nature",
+      "language": "eng",
+      "games_count": 7131,
+      "image_background": "https://media.rawg.io/media/games/d22/d22ea1bfb636fbf1a9c235cc304312a8.jpg"
+    },
+    {
+      "id": 326,
+      "name": "Investigation",
+      "slug": "investigation",
+      "language": "eng",
+      "games_count": 3237,
+      "image_background": "https://media.rawg.io/media/games/18e/18e422ec82ea060e0641cb419faca210.jpg"
+    },
+    {
+      "id": 2326,
+      "name": "explore",
+      "slug": "explore",
+      "language": "eng",
+      "games_count": 3358,
+      "image_background": "https://media.rawg.io/media/games/f87/f87de0e93f02007fd044e4bf04d453d8.jpg"
+    },
+    {
+      "id": 312,
+      "name": "NSFW",
+      "slug": "nsfw",
+      "language": "eng",
+      "games_count": 4705,
+      "image_background": "https://media.rawg.io/media/screenshots/d7a/d7a839a667ded013ddb140437ca9b768.jpg"
+    },
+    {
+      "id": 3068,
+      "name": "future",
+      "slug": "future",
+      "language": "eng",
+      "games_count": 3142,
+      "image_background": "https://media.rawg.io/media/games/74a/74a324529a14915adfc887d257f16f86.jpg"
+    },
+    {
+      "id": 712,
+      "name": "school",
+      "slug": "school",
+      "language": "eng",
+      "games_count": 4580,
+      "image_background": "https://media.rawg.io/media/games/c16/c160077f8977cb22f14e56408c1560ef.jpg"
+    },
+    {
+      "id": 2865,
+      "name": "girl",
+      "slug": "girl",
+      "language": "eng",
+      "games_count": 2070,
+      "image_background": "https://media.rawg.io/media/games/23a/23acbd56da0c30bca0227967a5720c96.jpg"
+    },
+    {
+      "id": 666,
+      "name": "cooking",
+      "slug": "cooking",
+      "language": "eng",
+      "games_count": 1928,
+      "image_background": "https://media.rawg.io/media/screenshots/9ab/9ab269a8afafacb256b40485d516fb2a.jpg"
+    },
+    {
+      "id": 1788,
+      "name": "metal",
+      "slug": "metal",
+      "language": "eng",
+      "games_count": 896,
+      "image_background": "https://media.rawg.io/media/screenshots/ae1/ae1f1236f55246a8659e9116efd1f2a9.jpg"
+    },
+    {
+      "id": 66655,
+      "name": "Кулинария",
+      "slug": "kulinariia",
+      "language": "eng",
+      "games_count": 805,
+      "image_background": "https://media.rawg.io/media/screenshots/a83/a839825c70cf3b7ea0239994b40a01a3.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 44,
+      "name": "Psychose Interactive",
+      "slug": "psychose-interactive-inc",
+      "games_count": 1,
+      "image_background": "https://media.rawg.io/media/games/dac/dac553a6463e91299de69366bf6485f9.jpg"
+    },
+    {
+      "id": 78869,
+      "name": "Pie Games",
+      "slug": "pie-games",
+      "games_count": 2,
+      "image_background": "https://media.rawg.io/media/games/dac/dac553a6463e91299de69366bf6485f9.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 4,
+    "name": "Mature",
+    "slug": "mature"
+  },
+  "clip": null,
+  "description_raw": "Finalist in the CVA videogames awards 2015. Nominations: Best Audio, Best Original Music, Best Indie Game and Best iOS Game!\n\"The most exciting horror game of 2015.\" - AppSpy\n\"The developers have managed to craft a genuinely unsettling game with a moody atmosphere and masterfully engineered scares.\" - AppSpy\n\"Forgotten Memories is an atmospheric tale of horror\" - 148Apps\n\"It's a well put-together tribute to survival horror games of yesteryear.\" - PocketGamerUK\n\"The game is easily recommendable for those looking for that Silent Hill feel.\" - Destructoid\nAppStore customer rating: 9.5 out of 10!\nTAKE A DEEP BREATH AND GET READY FOR THE HORROR OF FORGOTTEN MEMORIES.\nDiscover a true gaming and narrative experience on your iOS device.\nIn Forgotten Memories: Alternate Realities, you will play Rose Hawkins, a strong independent woman looking for Eden, a missing child. Rose wakes up wounded in a strange place she doesn't recognize. While looking for the young girl, she will find herself locked in a never ending tragedy; frozen in time. Rose will need to confront her deepest fears to unveil the mystery behind her terrifying investigation.\n+ OLD SCHOOL SURVIVAL HORROR+\nForgotten Memories is a third person Psychological Survival Horror game combining exploration, reflection, puzzles, action and survival where the gameplay is focused on fear mechanics.\nA true spiritual successor of the greatest horrific games from the 90's. Forgotten Memories is a classic survival horror game.\n+ A GREAT PLAYER EXPERIENCE+\nForgotten Memories combines deep psychological story, beautifully rendered environments, and smooth gameplay action into a fantastic horror experience you will never forget.\nEnjoy incredible voice acting with, among others, Guy Cihi and David Schaufele (James Sunderland and Eddie Dombrowski from Silent Hill 2).\nMaster the game with accurate touch systems.\n+ FEATURES OVERVIEW+\n• Classic survival horror mechanics\n• A deep narrative and climatic psychological horror experience\n• High-end and smooth 3D graphics (Metal, HDRL; Dynamic Lighting / Shadows; Multiple post-processes)\n• Challenging gameplay (Limited save points; few med kits; restricted ammo; unpredictable environments; adaptive enemies)\n• Highly replayable; Unlockables; Game Center achievements, challenges and leaderboard; In game ranking stats system.\n• Accurate touch controls\n• No in-app purchases. We don't sell any weapons, ammunitions, or anything that will impact the game experience. You will be on your own ;)\nSupported Hardware :\niPhone 4s and higher, iPod touch 5th gen, iPad 2, iPadMini or Higher.\nFor a better experience we recommend iPhone5s, iPadAir or iPadMini2 and up (any A7/A8 based devices).\nFuture updates:\nWe are aggressively updating and improving the game every week. Major version will contain multi-language support, new improvements/additions to the combat/AI system, new areas to explore and environments to interact with among other things.\nImportant:\nMFI controller support is partial. Menu navigation with MFI will come in the first major update.\nMinimum supported devices: iPodTouch6, iPhone5, iPad3, iPadMini2 and newer. We not longer support devices with 512MBs of ram!"
+}

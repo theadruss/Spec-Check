@@ -1,0 +1,422 @@
+{
+  "id": 717427,
+  "slug": "athanasy",
+  "name": "Athanasy",
+  "name_original": "Athanasy",
+  "description": "<p>Visual novel, biopunk, ADV, sci-fi, horror, bio-horror, body-horror, adventure<br />\nIt doesn&#39;t have a name. The locals simply call it the City. Lilies do not bloom here and the sun does not shine. There is no fresh breeze blowing here and you can&#39;t hear the birds singing.<br />\nJosiah Kaviani, a young mathematician and statistician, starts his journey in this underground maze of cramped streets. He is talented and intelligent, but he has one terrible drawback – he is unbearably alone.<br />\nBut soon, Josiah will have a fateful encounter that will turn his whole life and make him break the shell he used to live in. A meeting with someone  or, perhaps, something that is hidden in such depths that even the horrific City cannot reach them. Something so secret that the very knowledge of it can be deadly. Something truly monstrous.<br />\nA well-written world that you’ve never met before.<br />\nA dark and frightening science fiction story based on real study.<br />\nComplex, adult characters, each with their own motives, aspirations, and skeletons in the closet.<br />\nA variety of difficult choices that might lead the story to an unexpected end at any time.<br />\nA full range of endings – from bad to awful.<br />\nAn atmospheric soundtrack specially written for the game – it is blood music.<br />\nSpecial art gallery where the player can check their progress.<br />\nSome of the author&#39;s ideas were censored as to be found too dark and cruel...<br />\n...but most of them remained.<br />\n5-10 hours</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2022-04-13",
+  "tba": false,
+  "updated": "2024-05-20T18:19:04",
+  "background_image": "https://media.rawg.io/media/games/1ec/1ec196fc63bc5ea94a8b7da52daa9f5f.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/dff/dffa9381efe31b62a8a4f155bd8babbf.jpg",
+  "website": "",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 4,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 33.33
+    }
+  ],
+  "reactions": {},
+  "added": 59,
+  "added_by_status": {
+    "yet": 5,
+    "owned": 37,
+    "beaten": 7,
+    "toplay": 8,
+    "dropped": 1,
+    "playing": 1
+  },
+  "playtime": 7,
+  "screenshots_count": 5,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 11,
+  "parent_achievements_count": 11,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 326,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "Apple Macintosh",
+        "slug": "mac"
+      }
+    },
+    {
+      "platform": {
+        "id": 6,
+        "name": "Linux",
+        "slug": "linux"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 5,
+        "name": "macOS",
+        "slug": "macos",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 107305,
+        "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+      },
+      "released_at": "2022-04-13",
+      "requirements": {
+        "minimum": "Minimum:\nProcessor: 2.0 GHz\nMemory: 2 GB RAM\nGraphics: with 512 MB VRAM\nStorage: 810 MB available space",
+        "recommended": "Recommended:\nProcessor: 2.8 GHz\nMemory: 8 GB RAM\nGraphics: with 2GB VRAM\nStorage: 810 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555607,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      },
+      "released_at": "2022-04-13",
+      "requirements": {
+        "minimum": "Minimum:\nOS: Microsoft Windows 7\nProcessor: Intel Pentium IV or higher\nMemory: 2 GB RAM\nGraphics: with 512 MB VRAM compatible with DirectX 9\nDirectX: Version 9.0\nStorage: 810 MB available space\nSound Card: DirectX Compatible",
+        "recommended": "Recommended:\nOS: Microsoft Windows 7, 8, 10\nProcessor: Intel Pentium V\nMemory: 8 GB RAM\nGraphics: with 4GB VRAM compatible with DirectX 11\nDirectX: Version 11\nStorage: 810 MB available space\nSound Card: DirectX Compatible"
+      }
+    },
+    {
+      "platform": {
+        "id": 6,
+        "name": "Linux",
+        "slug": "linux",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 79771,
+        "image_background": "https://media.rawg.io/media/games/198/1988a337305e008b41d7f536ce9b73f6.jpg"
+      },
+      "released_at": "2022-04-13",
+      "requirements": {
+        "minimum": "Minimum:\nOS: 10\nProcessor: 2.0 GHz\nMemory: 2 GB RAM\nGraphics: with 512 MB VRAM\nStorage: 810 MB available space",
+        "recommended": "Recommended:\nOS: 11, 12\nProcessor: 2.4 GHz\nMemory: 8 GB RAM\nGraphics: with 2GB VRAM\nStorage: 810 MB available space"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 765711,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118504,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    },
+    {
+      "id": 714096,
+      "url": "",
+      "store": {
+        "id": 9,
+        "name": "itch.io",
+        "slug": "itch",
+        "domain": "itch.io",
+        "games_count": 654166,
+        "image_background": "https://media.rawg.io/media/screenshots/2b4/2b47c5edfeea2970eeb44d1f8cbd562d.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 321662,
+      "name": "WIRION",
+      "slug": "wirion",
+      "games_count": 2,
+      "image_background": "https://media.rawg.io/media/games/1ec/1ec196fc63bc5ea94a8b7da52daa9f5f.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 40,
+      "name": "Casual",
+      "slug": "casual",
+      "games_count": 65384,
+      "image_background": "https://media.rawg.io/media/screenshots/054/054bf49d9e736edfda5aa8e9015faf9b.jpeg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 82888,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246342,
+      "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49175,
+      "image_background": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24264,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Atmospheric",
+      "slug": "atmospheric",
+      "language": "eng",
+      "games_count": 38567,
+      "image_background": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg"
+    },
+    {
+      "id": 118,
+      "name": "Story Rich",
+      "slug": "story-rich",
+      "language": "eng",
+      "games_count": 26261,
+      "image_background": "https://media.rawg.io/media/games/be0/be01c3d7d8795a45615da139322ca080.jpg"
+    },
+    {
+      "id": 45,
+      "name": "2D",
+      "slug": "2d",
+      "language": "eng",
+      "games_count": 205714,
+      "image_background": "https://media.rawg.io/media/games/d1a/d1a1202a378607b6c635c8f18ace95dd.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Sci-fi",
+      "slug": "sci-fi",
+      "language": "eng",
+      "games_count": 21581,
+      "image_background": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
+    },
+    {
+      "id": 40845,
+      "name": "Partial Controller Support",
+      "slug": "partial-controller-support",
+      "language": "eng",
+      "games_count": 13650,
+      "image_background": "https://media.rawg.io/media/games/2ad/2ad87a4a69b1104f02435c14c5196095.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Horror",
+      "slug": "horror",
+      "language": "eng",
+      "games_count": 48281,
+      "image_background": "https://media.rawg.io/media/games/da1/da1b267764d77221f07a4386b6548e5a.jpg"
+    },
+    {
+      "id": 43,
+      "name": "Post-apocalyptic",
+      "slug": "post-apocalyptic",
+      "language": "eng",
+      "games_count": 4769,
+      "image_background": "https://media.rawg.io/media/games/18c/18ca24ed4b700668c36b11ebc35f3d23.jpg"
+    },
+    {
+      "id": 145,
+      "name": "Choices Matter",
+      "slug": "choices-matter",
+      "language": "eng",
+      "games_count": 7850,
+      "image_background": "https://media.rawg.io/media/games/260/26023c855f1769a93411d6a7ea084632.jpeg"
+    },
+    {
+      "id": 226,
+      "name": "Cyberpunk",
+      "slug": "cyberpunk",
+      "language": "eng",
+      "games_count": 5125,
+      "image_background": "https://media.rawg.io/media/games/bcd/bcd9896b7c3b9fa80e5dcb67c961e2be.jpg"
+    },
+    {
+      "id": 218,
+      "name": "Multiple Endings",
+      "slug": "multiple-endings",
+      "language": "eng",
+      "games_count": 11075,
+      "image_background": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg"
+    },
+    {
+      "id": 119,
+      "name": "Dystopian",
+      "slug": "dystopian",
+      "language": "eng",
+      "games_count": 2619,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 90,
+      "name": "Visual Novel",
+      "slug": "visual-novel",
+      "language": "eng",
+      "games_count": 9415,
+      "image_background": "https://media.rawg.io/media/games/67a/67aef58e8ead90609f7adbd20d72a033.jpg"
+    },
+    {
+      "id": 142,
+      "name": "Detective",
+      "slug": "detective",
+      "language": "eng",
+      "games_count": 3931,
+      "image_background": "https://media.rawg.io/media/games/a9a/a9a4e45ad8e653df2295e8410b7e96fd.jpg"
+    },
+    {
+      "id": 46,
+      "name": "Surreal",
+      "slug": "surreal",
+      "language": "eng",
+      "games_count": 6399,
+      "image_background": "https://media.rawg.io/media/games/f41/f41531613687833e943fd1d3d8811327.jpg"
+    },
+    {
+      "id": 258,
+      "name": "Hand-drawn",
+      "slug": "hand-drawn",
+      "language": "eng",
+      "games_count": 8913,
+      "image_background": "https://media.rawg.io/media/screenshots/fb9/fb912e77c4295b0c47af632cd1b48522.jpeg"
+    },
+    {
+      "id": 200,
+      "name": "Narration",
+      "slug": "narration",
+      "language": "eng",
+      "games_count": 2855,
+      "image_background": "https://media.rawg.io/media/games/34e/34eb79862b32835924d999d575e08202.jpg"
+    },
+    {
+      "id": 205,
+      "name": "Lore-Rich",
+      "slug": "lore-rich",
+      "language": "eng",
+      "games_count": 2076,
+      "image_background": "https://media.rawg.io/media/games/e1f/e1ffbeb1bac25b19749ad285ca29e158.jpg"
+    },
+    {
+      "id": 47,
+      "name": "Lovecraftian",
+      "slug": "lovecraftian",
+      "language": "eng",
+      "games_count": 903,
+      "image_background": "https://media.rawg.io/media/screenshots/3ca/3ca548ad61d376aec77acbb03c774a98.jpeg"
+    },
+    {
+      "id": 309,
+      "name": "Dynamic Narration",
+      "slug": "dynamic-narration",
+      "language": "eng",
+      "games_count": 624,
+      "image_background": "https://media.rawg.io/media/screenshots/4dd/4ddb74ac318d64e759fbf9dadfcf492b.jpg"
+    },
+    {
+      "id": 64326,
+      "name": "Постапокалипсис",
+      "slug": "postapokalipsis",
+      "language": "eng",
+      "games_count": 2395,
+      "image_background": "https://media.rawg.io/media/screenshots/de8/de8e5a1fbe2b2bdac5c460a32e50e9cf.jpg"
+    },
+    {
+      "id": 342,
+      "name": "Conversation",
+      "slug": "conversation",
+      "language": "eng",
+      "games_count": 2891,
+      "image_background": "https://media.rawg.io/media/screenshots/8af/8af41c8288bd582c18644801064541fc.jpg"
+    },
+    {
+      "id": 303,
+      "name": "Text-Based",
+      "slug": "text-based",
+      "language": "eng",
+      "games_count": 3399,
+      "image_background": "https://media.rawg.io/media/screenshots/a01/a01896fcc32b154299f187241adad518.jpg"
+    },
+    {
+      "id": 5329,
+      "name": "biopunk",
+      "slug": "biopunk",
+      "language": "eng",
+      "games_count": 12,
+      "image_background": "https://media.rawg.io/media/screenshots/363/363fda7057b5d119842ddfc888a70525.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 6823,
+      "name": "7DOTS",
+      "slug": "7dots",
+      "games_count": 13,
+      "image_background": "https://media.rawg.io/media/screenshots/079/0798c5e0814b512ca2a6012a92a0f9b3.jpg"
+    },
+    {
+      "id": 40038,
+      "name": "Phoenix_co",
+      "slug": "phoenix_co",
+      "games_count": 7,
+      "image_background": "https://media.rawg.io/media/screenshots/069/069b5393834b8322466c0e0efc1deb58.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Visual novel, biopunk, ADV, sci-fi, horror, bio-horror, body-horror, adventure\nIt doesn't have a name. The locals simply call it the City. Lilies do not bloom here and the sun does not shine. There is no fresh breeze blowing here and you can't hear the birds singing.\nJosiah Kaviani, a young mathematician and statistician, starts his journey in this underground maze of cramped streets. He is talented and intelligent, but he has one terrible drawback – he is unbearably alone.\nBut soon, Josiah will have a fateful encounter that will turn his whole life and make him break the shell he used to live in. A meeting with someone  or, perhaps, something that is hidden in such depths that even the horrific City cannot reach them. Something so secret that the very knowledge of it can be deadly. Something truly monstrous.\nA well-written world that you’ve never met before.\nA dark and frightening science fiction story based on real study.\nComplex, adult characters, each with their own motives, aspirations, and skeletons in the closet.\nA variety of difficult choices that might lead the story to an unexpected end at any time.\nA full range of endings – from bad to awful.\nAn atmospheric soundtrack specially written for the game – it is blood music.\nSpecial art gallery where the player can check their progress.\nSome of the author's ideas were censored as to be found too dark and cruel...\n...but most of them remained.\n5-10 hours"
+}

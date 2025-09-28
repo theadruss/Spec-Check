@@ -1,0 +1,144 @@
+{
+  "id": 730087,
+  "slug": "hellversus",
+  "name": "Hellversus",
+  "name_original": "Hellversus",
+  "description": "*NOTICE! This is unofficial Helltaker project.*\r\n<p>\"Hellversus\" is 2D fighting games based on \"Helltaker\" by Vanripper. </p>\n<p>This game is developed in compliance with the author's derivative work rules.<br/></p>\n<p>The very first demo is available here. If you're interested in this project, check out Patreon!</p>\n\r\n■Controls:\r\n<p>WASD or Arrow key: Move</p>\n<p>Z key : Light attack</p>\n<p>X key : Middle attack</p>\n<p>C key : Heavy attack</p>\n\r\n■Q＆A:\r\n<p>Any questions? Please check this link.\r\n</p>\n\r\n■Credits:\r\n<p><strong>Original game \"Helltaker\" by</strong> Łukasz Piskorz - @vanripperart\r\n</p>\n<p><strong>\"Hellversus\" by</strong> Kyo-hei - @shibagani48\r\n</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2022-01-30",
+  "tba": false,
+  "updated": "2025-09-09T08:32:41",
+  "background_image": "https://media.rawg.io/media/screenshots/1f7/1f72707d708142efe76220ee385f23b6.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/433/43378a11d0c12749e506951df833adc8.jpg",
+  "website": "",
+  "rating": 4.78,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 8,
+      "percent": 88.89
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 11.11
+    }
+  ],
+  "reactions": {
+    "1": 1
+  },
+  "added": 19,
+  "added_by_status": {
+    "yet": 1,
+    "owned": 12,
+    "toplay": 5,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 2,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 1,
+  "ratings_count": 8,
+  "suggestions_count": 103,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 9,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 14,
+        "name": "Web",
+        "slug": "web"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 171,
+        "name": "Web",
+        "slug": "web",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 260068,
+        "image_background": "https://media.rawg.io/media/screenshots/edd/edd31d4a79e7a25c1a58cb2700c40ba0.jpg"
+      },
+      "released_at": "2022-01-30",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 726910,
+      "url": "",
+      "store": {
+        "id": 9,
+        "name": "itch.io",
+        "slug": "itch",
+        "domain": "itch.io",
+        "games_count": 654166,
+        "image_background": "https://media.rawg.io/media/screenshots/2b4/2b47c5edfeea2970eeb44d1f8cbd562d.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 327755,
+      "name": "kyo-hei",
+      "slug": "kyo-hei",
+      "games_count": 1,
+      "image_background": "https://media.rawg.io/media/screenshots/1f7/1f72707d708142efe76220ee385f23b6.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189623,
+      "image_background": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Fighting",
+      "slug": "fighting",
+      "games_count": 11772,
+      "image_background": "https://media.rawg.io/media/games/aa3/aa36ba4b486a03ddfaef274fb4f5afd4.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 45,
+      "name": "2D",
+      "slug": "2d",
+      "language": "eng",
+      "games_count": 205714,
+      "image_background": "https://media.rawg.io/media/games/d1a/d1a1202a378607b6c635c8f18ace95dd.jpg"
+    }
+  ],
+  "publishers": [],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "*NOTICE! This is unofficial Helltaker project.*\n\"Hellversus\" is 2D fighting games based on \"Helltaker\" by Vanripper.\nThis game is developed in compliance with the author's derivative work rules.\nThe very first demo is available here. If you're interested in this project, check out Patreon!\n■Controls:\nWASD or Arrow key: Move\nZ key : Light attack\nX key : Middle attack\nC key : Heavy attack\n■Q＆A:\nAny questions? Please check this link.\n■Credits:\nOriginal game \"Helltaker\" by Łukasz Piskorz - @vanripperart\n\"Hellversus\" by Kyo-hei - @shibagani48"
+}

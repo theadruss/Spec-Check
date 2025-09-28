@@ -1,0 +1,263 @@
+{
+  "id": 536886,
+  "slug": "the-binding-of-isaac-repentance",
+  "name": "The Binding of Isaac: Repentance",
+  "name_original": "The Binding of Isaac: Repentance",
+  "description": "<p>Experience the modern classic, The Binding of Isaac, like you&#39;ve never seen it before. It&#39;s a game too big to be called a sequel: Repentance takes Isaac to new heights of roguelike dungeon adventure, as the brave boy descends into the basement for his greatest challenge yet! Isaac&#39;s new quest takes him to unknown places he&#39;s never been, filled with horrible new enemies and bosses, weapon combos you&#39;ve never synergized before and items he&#39;s never seen... unholy terrors from his wildest dreams and worst nightmares!</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2021-03-31",
+  "tba": false,
+  "updated": "2025-09-26T11:07:08",
+  "background_image": "https://media.rawg.io/media/screenshots/f76/f76b46caccc642a46fa7e9ef7406b38b.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/69d/69d2f44746384cf1360102fb550ede53.jpg",
+  "website": "",
+  "rating": 4.68,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 90,
+      "percent": 73.17
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 27,
+      "percent": 21.95
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 6,
+      "percent": 4.88
+    }
+  ],
+  "reactions": {
+    "1": 1,
+    "2": 1,
+    "8": 1,
+    "9": 1,
+    "11": 1
+  },
+  "added": 301,
+  "added_by_status": {
+    "yet": 15,
+    "owned": 61,
+    "beaten": 81,
+    "toplay": 46,
+    "dropped": 47,
+    "playing": 51
+  },
+  "playtime": 0,
+  "screenshots_count": 8,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 37,
+  "parent_achievements_count": 37,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 100,
+  "youtube_count": 0,
+  "reviews_text_count": 2,
+  "ratings_count": 121,
+  "suggestions_count": 232,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 1,
+  "additions_count": 0,
+  "game_series_count": 1,
+  "user_game": null,
+  "reviews_count": 123,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 2,
+        "name": "PlayStation",
+        "slug": "playstation"
+      }
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "Xbox",
+        "slug": "xbox"
+      }
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 187,
+        "name": "PlayStation 5",
+        "slug": "playstation5",
+        "image": null,
+        "year_end": null,
+        "year_start": 2020,
+        "games_count": 1336,
+        "image_background": "https://media.rawg.io/media/games/eb5/eb514db62d397c64288160d5bd8fd67a.jpg"
+      },
+      "released_at": "2021-03-31",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 18,
+        "name": "PlayStation 4",
+        "slug": "playstation4",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 6939,
+        "image_background": "https://media.rawg.io/media/games/d1a/d1a2e99ade53494c6330a0ed945fe823.jpg"
+      },
+      "released_at": "2021-03-31",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo Switch",
+        "slug": "nintendo-switch",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 5701,
+        "image_background": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg"
+      },
+      "released_at": "2021-03-31",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 186,
+        "name": "Xbox Series S/X",
+        "slug": "xbox-series-x",
+        "image": null,
+        "year_end": null,
+        "year_start": 2020,
+        "games_count": 1150,
+        "image_background": "https://media.rawg.io/media/games/f87/f87457e8347484033cb34cde6101d08d.jpg"
+      },
+      "released_at": "2021-03-31",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555797,
+        "image_background": "https://media.rawg.io/media/games/4a0/4a0a1316102366260e6f38fd2a9cfdce.jpg"
+      },
+      "released_at": "2021-03-31",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 1,
+        "name": "Xbox One",
+        "slug": "xbox-one",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 5706,
+        "image_background": "https://media.rawg.io/media/games/73e/73eecb8909e0c39fb246f457b5d6cbbe.jpg"
+      },
+      "released_at": "2021-03-31",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 529851,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118699,
+        "image_background": "https://media.rawg.io/media/games/4a0/4a0a1316102366260e6f38fd2a9cfdce.jpg"
+      }
+    },
+    {
+      "id": 579970,
+      "url": "",
+      "store": {
+        "id": 11,
+        "name": "Epic Games",
+        "slug": "epic-games",
+        "domain": "epicgames.com",
+        "games_count": 1418,
+        "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+      }
+    },
+    {
+      "id": 674667,
+      "url": "",
+      "store": {
+        "id": 2,
+        "name": "Xbox Store",
+        "slug": "xbox-store",
+        "domain": "microsoft.com",
+        "games_count": 4929,
+        "image_background": "https://media.rawg.io/media/games/f87/f87457e8347484033cb34cde6101d08d.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 498,
+      "name": "Nicalis",
+      "slug": "nicalis",
+      "games_count": 22,
+      "image_background": "https://media.rawg.io/media/screenshots/7e6/7e68904b3036af528f0d0627286264fe.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189700,
+      "image_background": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
+    }
+  ],
+  "tags": [],
+  "publishers": [
+    {
+      "id": 725,
+      "name": "Nicalis",
+      "slug": "nicalis",
+      "games_count": 45,
+      "image_background": "https://media.rawg.io/media/screenshots/5d4/5d4309714a23f3d3495c4fe3fb9bbac9.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Experience the modern classic, The Binding of Isaac, like you've never seen it before. It's a game too big to be called a sequel: Repentance takes Isaac to new heights of roguelike dungeon adventure, as the brave boy descends into the basement for his greatest challenge yet! Isaac's new quest takes him to unknown places he's never been, filled with horrible new enemies and bosses, weapon combos you've never synergized before and items he's never seen... unholy terrors from his wildest dreams and worst nightmares!"
+}

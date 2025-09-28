@@ -1,0 +1,232 @@
+{
+  "id": 241048,
+  "slug": "godzilla-save-the-earth",
+  "name": "Godzilla Save the Earth",
+  "name_original": "Godzilla Save the Earth",
+  "description": "In the single-player game, G-Force scientists have cracked Godzilla's genetic code from samples obtained during the Vortaak invasion. Scientists have refined the code to grow super-enriched \"Godzilla-Matter\" -- a virtually indestructible substance with the exact physical properties as Godzilla's radioactive back spikes. The Vortaak learn of the Godzilla Matter and strike Monster Island in an attempt to steal G-Cells and seize control of Earth's monsters. As Godzilla, the player awakens and fights to stop the UFOs from stealing G-Cells, and to free his fellow monsters from captivity. Throughout the game's missions, Vorticia sends waves of monsters, UFOs, mind-controlled military and earth-threatening devices at Godzilla, who must fight to defeat the enemies and find the hidden G-Cells before the UFOs can steal them. The epic battle for Earth will range across the globe in more than a dozen massive, destructible city environments, including San Francisco, Los Angeles, Tokyo, Osaka and New York. Features a variety of online multiplayer options for up to four players where gamers can smash, bash and trash opposing monsters and cities in gargantuan online melees. Player will be able to go head-to-head, three- or four-player free-for-all, or team up for two-on-two combat. Godzilla will face off against more than 18 classic Toho movie monsters, each carefully designed to recreate the authentic film look and feel. Monsters include Godzilla 2000 and 90s, King Ghidorah, Gigan, Mothra, SpaceGodzilla, Biollante and many more.",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2004-11-02",
+  "tba": false,
+  "updated": "2025-01-30T01:33:01",
+  "background_image": "https://media.rawg.io/media/screenshots/6d2/6d2042ba244768157d8ac8cbc74e1ab8.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/587/587a2063a6ed725a5836a6b42526aaf0.jpg",
+  "website": "",
+  "rating": 4.71,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 6,
+      "percent": 85.71
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 14.29
+    }
+  ],
+  "reactions": {},
+  "added": 23,
+  "added_by_status": {
+    "yet": 2,
+    "owned": 3,
+    "beaten": 7,
+    "toplay": 7,
+    "dropped": 3,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 5,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 7,
+  "suggestions_count": 268,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 2,
+        "name": "PlayStation",
+        "slug": "playstation"
+      }
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "Xbox",
+        "slug": "xbox"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 15,
+        "name": "PlayStation 2",
+        "slug": "playstation2",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 2068,
+        "image_background": "https://media.rawg.io/media/games/615/615e9fc0a325e0d87b84dad029b8b7b9.jpg"
+      },
+      "released_at": "2004-11-02",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 80,
+        "name": "Xbox",
+        "slug": "xbox-old",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 744,
+        "image_background": "https://media.rawg.io/media/screenshots/ca0/ca06700d8184f451b99396c23b4ffbe4.jpg"
+      },
+      "released_at": "2004-11-02",
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [
+    {
+      "id": 14025,
+      "name": "Pipeworks Software",
+      "slug": "pipeworks-software",
+      "games_count": 19,
+      "image_background": "https://media.rawg.io/media/screenshots/73c/73ccda946da28b3cd6ccc273f65728b0.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189780,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Fighting",
+      "slug": "fighting",
+      "games_count": 11772,
+      "image_background": "https://media.rawg.io/media/games/aa3/aa36ba4b486a03ddfaef274fb4f5afd4.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 7,
+      "name": "Multiplayer",
+      "slug": "multiplayer",
+      "language": "eng",
+      "games_count": 41869,
+      "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+    },
+    {
+      "id": 1465,
+      "name": "combat",
+      "slug": "combat",
+      "language": "eng",
+      "games_count": 15758,
+      "image_background": "https://media.rawg.io/media/games/568/5689c58278e807c1574ceefb8dec026b.jpg"
+    },
+    {
+      "id": 981,
+      "name": "battle",
+      "slug": "battle",
+      "language": "eng",
+      "games_count": 10695,
+      "image_background": "https://media.rawg.io/media/games/075/0753492cda7ee3c9bd4a3ca673fd0c8c.jpg"
+    },
+    {
+      "id": 2030,
+      "name": "city",
+      "slug": "city",
+      "language": "eng",
+      "games_count": 9276,
+      "image_background": "https://media.rawg.io/media/games/431/4317e294e88e4c9d77327693b15f499a.jpg"
+    },
+    {
+      "id": 1529,
+      "name": "fight",
+      "slug": "fight",
+      "language": "eng",
+      "games_count": 7918,
+      "image_background": "https://media.rawg.io/media/games/c70/c7070c9ee7e1d4493feb446dd7a10309.jpg"
+    },
+    {
+      "id": 997,
+      "name": "island",
+      "slug": "island",
+      "language": "eng",
+      "games_count": 2649,
+      "image_background": "https://media.rawg.io/media/games/bc3/bc3c433821089108642a41a3057f92c5.jpg"
+    },
+    {
+      "id": 624,
+      "name": "Monsters",
+      "slug": "monsters",
+      "language": "eng",
+      "games_count": 9642,
+      "image_background": "https://media.rawg.io/media/screenshots/732/73215f681f68d6463b78e8ffd6c99927.jpg"
+    },
+    {
+      "id": 275,
+      "name": "Movie",
+      "slug": "movie",
+      "language": "eng",
+      "games_count": 1065,
+      "image_background": "https://media.rawg.io/media/games/6f9/6f932bffab5e38f540e10bb026621b08.jpg"
+    },
+    {
+      "id": 6033,
+      "name": "smash",
+      "slug": "smash",
+      "language": "eng",
+      "games_count": 1791,
+      "image_background": "https://media.rawg.io/media/games/9f3/9f3c513b301d8d7250a64dd7e73c62df.jpg"
+    },
+    {
+      "id": 1218,
+      "name": "trash",
+      "slug": "trash",
+      "language": "eng",
+      "games_count": 717,
+      "image_background": "https://media.rawg.io/media/screenshots/271/27194c189afed1ae8437b51af3b57f99.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 1779,
+      "name": "Atari",
+      "slug": "atari",
+      "games_count": 514,
+      "image_background": "https://media.rawg.io/media/screenshots/40c/40c8e6b2d6d98193500b09f30140b564.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "In the single-player game, G-Force scientists have cracked Godzilla's genetic code from samples obtained during the Vortaak invasion. Scientists have refined the code to grow super-enriched \"Godzilla-Matter\" -- a virtually indestructible substance with the exact physical properties as Godzilla's radioactive back spikes. The Vortaak learn of the Godzilla Matter and strike Monster Island in an attempt to steal G-Cells and seize control of Earth's monsters. As Godzilla, the player awakens and fights to stop the UFOs from stealing G-Cells, and to free his fellow monsters from captivity. Throughout the game's missions, Vorticia sends waves of monsters, UFOs, mind-controlled military and earth-threatening devices at Godzilla, who must fight to defeat the enemies and find the hidden G-Cells before the UFOs can steal them. The epic battle for Earth will range across the globe in more than a dozen massive, destructible city environments, including San Francisco, Los Angeles, Tokyo, Osaka and New York. Features a variety of online multiplayer options for up to four players where gamers can smash, bash and trash opposing monsters and cities in gargantuan online melees. Player will be able to go head-to-head, three- or four-player free-for-all, or team up for two-on-two combat. Godzilla will face off against more than 18 classic Toho movie monsters, each carefully designed to recreate the authentic film look and feel. Monsters include Godzilla 2000 and 90s, King Ghidorah, Gigan, Mothra, SpaceGodzilla, Biollante and many more."
+}

@@ -1,0 +1,123 @@
+{
+  "id": 358964,
+  "slug": "project-m",
+  "name": "Project M",
+  "name_original": "Project M",
+  "description": "<p>Project M is an action game. Most rawgers rated the game as \"Exceptional\". <br>Project M is available on Wii. </p>\n\n<p></p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": null,
+  "tba": true,
+  "updated": "2025-06-11T17:02:54",
+  "background_image": "https://media.rawg.io/media/screenshots/676/6760c336cd1e6933c06ab7c6a4ba6cb4.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/2c3/2c397930f09a9b9f85a225d83875df0d.jpg",
+  "website": "",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 4,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 33.33
+    }
+  ],
+  "reactions": {},
+  "added": 9,
+  "added_by_status": {
+    "yet": 1,
+    "owned": 2,
+    "beaten": 1,
+    "dropped": 4,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 5,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 215,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 11,
+        "name": "Wii",
+        "slug": "wii",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 2208,
+        "image_background": "https://media.rawg.io/media/screenshots/157/1571cdfb52888191eabaf53c2b897240.jpg"
+      },
+      "released_at": null,
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189765,
+      "image_background": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 37796,
+      "name": "exclusive",
+      "slug": "exclusive",
+      "language": "eng",
+      "games_count": 4491,
+      "image_background": "https://media.rawg.io/media/games/364/3642d850efb217c58feab80b8affaa89.jpg"
+    },
+    {
+      "id": 37797,
+      "name": "true exclusive",
+      "slug": "true-exclusive",
+      "language": "eng",
+      "games_count": 3980,
+      "image_background": "https://media.rawg.io/media/games/276/2769b1982cd132a60c69dc5d574445fa.jpg"
+    }
+  ],
+  "publishers": [],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": ""
+}

@@ -1,0 +1,212 @@
+{
+  "id": 41975,
+  "slug": "victoria-2-heart-of-darkness",
+  "name": "Victoria 2: Heart of Darkness",
+  "name_original": "Victoria 2: Heart of Darkness",
+  "description": "NOTICE: Requires both the base game Victoria II and Victoria II A House Divided in order to play. ABOUT THE GAME  Victoria II: Heart of Darkness is the second expansion for the grand strategy and political simulator Victoria II.  This expansion focuses on the Scramble for Africa. Compete with other colonial powers and experience international crises which require Great Power mediation if the world is to avoid war in this experience crafted by Paradox Development Studio.KEY FEATURES\t\t\t\t\t\t\t\t\t\t\t\t\t   Experience a brand new colonization system: Use your navy to expand your empire, compete against other colonial powers and struggle to maintain   your overseas control. Colonial conflicts can spiral out of control and become international crises. They will have to be decided by diplomatic   negotiations or risk costly wars       Battle your enemies in the new naval combat system: Together with the new colonization system, your navies are more important than ever.   A new system of gun ranges brings more depth and strategy to warfare on the high seas. Powerful new battleships also join the other classes of ships   to bridge the gap to Dreadnoughts   \t      Prepare for International Crises: Around the world international crises continually call on the Great Powers to mediate and compromise, with war always   being the last resort. As one of the lesser powers, use your influence to stir up local flash points so you can use fleet footed diplomacy to get the Great   Powers to right the wrongs that have been committed against your nation!        Follow the global events with the new newspaper system: Attain a greater sense of immersion by receiving local and global reports on world events.   Over 60 newspapers, both historic and otherwise, periodically present you with the latest news reports of war, major events, royal gossip and other  matters of interestSYSTEM REQUIREMENTS    Operating system: XP/Vista/Windows7/Windows8  Processor: Intel® Pentium® IV 2.4 GHz or AMD 3500+  Memory: 2 Gb RAM  Hard disk space: 2 GB Available HDD Space  Video: NVIDIA® GeForce 8800 or ATI Radeon® X1900  Resolution at least: 1024*768  Sound: Direct X-compatible sound card  DirectX®: DirectX 9  Controller support: 3-button mouse, keyboard and speakers  Special multiplayer requirements: Internet Connection for multiplayer  Requires base game Victoria II and A House Divided Expansion",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2013-04-16",
+  "tba": false,
+  "updated": "2023-03-08T20:15:10",
+  "background_image": "https://media.rawg.io/media/screenshots/7db/7dbca3813c42134d5499cbc1831d9168.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/33b/33b45e1be19f46c58da0add40a0c702c.jpg",
+  "website": "http://www.victoria2.com/",
+  "rating": 4.71,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 6,
+      "percent": 85.71
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 14.29
+    }
+  ],
+  "reactions": {},
+  "added": 13,
+  "added_by_status": {
+    "yet": 1,
+    "owned": 5,
+    "beaten": 2,
+    "toplay": 3,
+    "dropped": 1,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 32,
+  "movies_count": 0,
+  "creators_count": 6,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 1,
+  "ratings_count": 6,
+  "suggestions_count": 734,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 1,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2013-04-16",
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [
+    {
+      "id": 4024,
+      "name": "Paradox Development Studio",
+      "slug": "paradox-development-studio",
+      "games_count": 65,
+      "image_background": "https://media.rawg.io/media/screenshots/588/588a104396d2fd2e8d6213738fc22baf.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 10,
+      "name": "Strategy",
+      "slug": "strategy",
+      "games_count": 61536,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 7,
+      "name": "Multiplayer",
+      "slug": "multiplayer",
+      "language": "eng",
+      "games_count": 41869,
+      "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Space",
+      "slug": "space",
+      "language": "eng",
+      "games_count": 44020,
+      "image_background": "https://media.rawg.io/media/games/5f4/5f4780690dbf04900cbac5f05b9305f3.jpg"
+    },
+    {
+      "id": 70,
+      "name": "War",
+      "slug": "war",
+      "language": "eng",
+      "games_count": 9982,
+      "image_background": "https://media.rawg.io/media/games/410/41033a495ce8f7fd4b0934bdb975f12a.jpg"
+    },
+    {
+      "id": 1465,
+      "name": "combat",
+      "slug": "combat",
+      "language": "eng",
+      "games_count": 15758,
+      "image_background": "https://media.rawg.io/media/games/568/5689c58278e807c1574ceefb8dec026b.jpg"
+    },
+    {
+      "id": 981,
+      "name": "battle",
+      "slug": "battle",
+      "language": "eng",
+      "games_count": 10695,
+      "image_background": "https://media.rawg.io/media/games/075/0753492cda7ee3c9bd4a3ca673fd0c8c.jpg"
+    },
+    {
+      "id": 894,
+      "name": "Classes",
+      "slug": "classes",
+      "language": "eng",
+      "games_count": 1027,
+      "image_background": "https://media.rawg.io/media/games/4da/4da63441cb94d7adb4d954871b65db30.jpg"
+    },
+    {
+      "id": 3728,
+      "name": "memory",
+      "slug": "memory",
+      "language": "eng",
+      "games_count": 3239,
+      "image_background": "https://media.rawg.io/media/screenshots/5d7/5d7caf092879132f2a366e477b35afc7.jpg"
+    },
+    {
+      "id": 2075,
+      "name": "sound",
+      "slug": "sound",
+      "language": "eng",
+      "games_count": 10371,
+      "image_background": "https://media.rawg.io/media/screenshots/cf9/cf9cc18a870b40d7d3238818153b288f.jpg"
+    },
+    {
+      "id": 844,
+      "name": "simulator",
+      "slug": "simulator",
+      "language": "eng",
+      "games_count": 7354,
+      "image_background": "https://media.rawg.io/media/screenshots/3e0/3e023b305189727f9a6cc2da65613c6b.jpg"
+    },
+    {
+      "id": 2546,
+      "name": "ships",
+      "slug": "ships",
+      "language": "eng",
+      "games_count": 1570,
+      "image_background": "https://media.rawg.io/media/screenshots/6e9/6e998e7948054270676c3e50422ecec1.jpg"
+    },
+    {
+      "id": 1127,
+      "name": "keyboard",
+      "slug": "keyboard",
+      "language": "eng",
+      "games_count": 2887,
+      "image_background": "https://media.rawg.io/media/screenshots/1e0/1e0afb5403938ec4a9b9767e614a4aaf.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 3656,
+      "name": "Paradox Interactive",
+      "slug": "paradox-interactive",
+      "games_count": 304,
+      "image_background": "https://media.rawg.io/media/games/ce6/ce6c9b58be2ca76688a768cffcb043d1.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "NOTICE: Requires both the base game Victoria II and Victoria II A House Divided in order to play. ABOUT THE GAME  Victoria II: Heart of Darkness is the second expansion for the grand strategy and political simulator Victoria II.  This expansion focuses on the Scramble for Africa. Compete with other colonial powers and experience international crises which require Great Power mediation if the world is to avoid war in this experience crafted by Paradox Development Studio.KEY FEATURES\t\t\t\t\t\t\t\t\t\t\t\t\t   Experience a brand new colonization system: Use your navy to expand your empire, compete against other colonial powers and struggle to maintain   your overseas control. Colonial conflicts can spiral out of control and become international crises. They will have to be decided by diplomatic   negotiations or risk costly wars       Battle your enemies in the new naval combat system: Together with the new colonization system, your navies are more important than ever.   A new system of gun ranges brings more depth and strategy to warfare on the high seas. Powerful new battleships also join the other classes of ships   to bridge the gap to Dreadnoughts   \t      Prepare for International Crises: Around the world international crises continually call on the Great Powers to mediate and compromise, with war always   being the last resort. As one of the lesser powers, use your influence to stir up local flash points so you can use fleet footed diplomacy to get the Great   Powers to right the wrongs that have been committed against your nation!        Follow the global events with the new newspaper system: Attain a greater sense of immersion by receiving local and global reports on world events.   Over 60 newspapers, both historic and otherwise, periodically present you with the latest news reports of war, major events, royal gossip and other  matters of interestSYSTEM REQUIREMENTS    Operating system: XP/Vista/Windows7/Windows8  Processor: Intel® Pentium® IV 2.4 GHz or AMD 3500+  Memory: 2 Gb RAM  Hard disk space: 2 GB Available HDD Space  Video: NVIDIA® GeForce 8800 or ATI Radeon® X1900  Resolution at least: 1024*768  Sound: Direct X-compatible sound card  DirectX®: DirectX 9  Controller support: 3-button mouse, keyboard and speakers  Special multiplayer requirements: Internet Connection for multiplayer  Requires base game Victoria II and A House Divided Expansion"
+}

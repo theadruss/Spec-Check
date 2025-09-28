@@ -1,0 +1,296 @@
+{
+  "id": 5821,
+  "slug": "attack-the-light-steven-universe-light-rpg",
+  "name": "Attack the Light - Steven Universe Light RPG",
+  "name_original": "Attack the Light - Steven Universe Light RPG",
+  "description": "**Destructoid’s Best Mobile Game of 2015 Nominee**<br/><br/>**Paste Magazine 10 Best Mobile Games of 2015**<br/><br/>**Popular Mechanics 10 Best RPG Games of 2015**<br/><br/>“A premium game with no in-app purchases of any sort, Attack the Light is a must-have for fans of both the show and turn-based role-playing games alike.” - Kotaku<br/><br/>“…a fantastic RPG that anyone can enjoy.” – Touch Arcade [5 out of 5 stars]<br/><br/>“Steven Universe: Attack the Light! shows a small role-playing game can be just as fulfilling as an 80-hour epic.&amp;quot; - Desctructoid 9 out of 10<br/><br/>Team up as Garnet, Pearl, Amethyst, and Steven to stop a powerful Gem weapon in Attack the Light!<br/> <br/>CRYSTAL GEM POWER<br/>Fire off Garnet’s Rocket Gauntlets, summon Holo-Pearl, and put the hurt on your enemies with Purple Puma. All four Gems have unique attacks and upgrades.<br/><br/>MAGICAL ADVENTURES<br/>Explore caves, fight bad guys, collect super secret treasure, and level up! Load up Steven’s backpack with all kinds of magical items to help you on your quest.<br/><br/>EASY TO PLAY RPG<br/>Intuitive tap and swipe controls make it easy to dish out devastating damage. Every new power has a new mechanic to master. <br/><br/>GEM FUSION<br/>Unleash the three-Gem fusion, Alexandrite! She’s a stone-cold Betty with mondo firepower. Don’t just attack the Light, obliterate it with Fusion power! <br/><br/>STORY BY REBECCA SUGAR<br/>Attack the Light has an all-new storyline from “Steven Universe” creator Rebecca Sugar. Plus, the game features original voiceover from Steven Universe cast members! <br/><br/>DIAMOND MODE<br/>Put your skills to the test with a new hardcore difficultly. Diamond Mode has beefier bad guys, and NO hints. Are you up to the challenge?<br/><br/>Four heroes teaming up for a magical adventure. Sounds like the best RPG ever! Time to ATTACK THE LIGHT!<br/><br/>*****<br/><br/>This game is available in the following languages: Arabic, Chinese, English, French, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish<br/><br/>If you&amp;#39;re having any problems with this app, feel free to contact us at advanced.platforms@turner.com. Tell us about the issues you&amp;#39;re running into as well as what device and OS version you&amp;#39;re using. <br/><br/>*****<br/><br/>IMPORTANT CONSIDERATIONS: <br/>This app may contain ads that feature other products, services, shows or offers from Cartoon Network and our partners.<br/><br/>PRIVACY INFORMATION: <br/>Your privacy is important to us at Cartoon Network, a division of Turner Broadcasting System, Inc. This game collects and uses information as described in Cartoon Network’s Privacy Policy linked below. This information may be used, for example, to respond to user requests; enable users to take advantage of certain features and services; personalize content; serve advertising; perform network communications; manage and improve our products and services; and perform other internal operations of Cartoon Network web sites or online services. Our privacy practices are guided by data privacy laws in the United States. For users residing in the EU or other countries outside the U.S., please note that this app may use persistent identifiers for game management purposes. By downloading this application, you accept our Privacy Policy and End User License Agreement, and you give permission for such uses for all users of your device. The Privacy Policy and End User License Agreement are in addition to any terms, conditions or policies imposed by your wireless carrier and Apple, Inc. Cartoon Network and its affiliates are not responsible for any collection, use, or disclosure of your personal information by Apple or your wireless carrier. <br/><br/>Terms of Use: http://www.cartoonnetwork.com/legal/termsofuse.html <br/>Privacy Policy: http://www.cartoonnetwork.com/legal/privacy/mobile.html",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2015-04-02",
+  "tba": false,
+  "updated": "2023-12-08T06:49:13",
+  "background_image": "https://media.rawg.io/media/screenshots/3f1/3f1ea984103bae6ab909404bd50fc689.jpeg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/419/419959a46a0ed18dd5295d328b1264b3.jpeg",
+  "website": "http://www.cartoonnetwork.com/apps/steven-universe/attack-the-light/",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 6,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 3,
+      "percent": 33.33
+    }
+  ],
+  "reactions": {
+    "11": 1
+  },
+  "added": 21,
+  "added_by_status": {
+    "yet": 3,
+    "owned": 9,
+    "beaten": 6,
+    "toplay": 1,
+    "dropped": 2
+  },
+  "playtime": 0,
+  "screenshots_count": 10,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 1,
+  "ratings_count": 8,
+  "suggestions_count": 147,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 9,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "iOS",
+        "slug": "ios"
+      }
+    },
+    {
+      "platform": {
+        "id": 8,
+        "name": "Android",
+        "slug": "android"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 21,
+        "name": "Android",
+        "slug": "android",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 52472,
+        "image_background": "https://media.rawg.io/media/games/a91/a911f0a91991469e398fa70091507a5b.jpg"
+      },
+      "released_at": null,
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "iOS",
+        "slug": "ios",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 77409,
+        "image_background": "https://media.rawg.io/media/games/f99/f9979698c43fd84c3ab69280576dd3af.jpg"
+      },
+      "released_at": "2015-04-02",
+      "requirements": {
+        "minimum": "iPhone 4, iPad 2 Wifi, iPad 2 3G, iPhone 4S, iPad Third Gen, iPad Third Gen 4G, iPhone 5, iPod Touch Fifth Gen, iPad Fourth Gen, iPad Fourth Gen 4G, iPad Mini, iPad Mini 4G, iPhone 5c, iPhone 5s, iPad Air, iPad Air Cellular, iPad Mini Retina, iPad Mini Retina Cellular, iPhone 6, iPhone 6 Plus, iPad Air 2, iPad Air 2 Cellular, iPad Mini 3, iPad Mini 3 Cellular, iPod Touch Sixth Gen, iPhone 6s, iPhone 6s Plus, iPad Mini 4, iPad Mini 4 Cellular, iPad Pro, iPad Pro Cellular, iPad Pro 9.7, iPad Pro 9.7 Cellular, iPhone SE, iPhone 7, iPhone 7 Plus, iPad 6 1 1, iPad 6 1 2, iPad 7 1, iPad 7 2, iPad 7 3, iPad 7 4, iPhone 8, iPhone 8 Plus, iPhone X, iPad 7 5, iPad 7 6, iPhone X S, iPhone X S Max, iPhone X R, iPad 8 1 2, iPad 8 3 4, iPad 8 5 6, iPad 8 7 8, iPad Mini 5, iPad Mini 5 Cellular, iPad Air 3, iPad Air 3 Cellular, iPod Touch Seventh Gen"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 49878,
+      "url": "",
+      "store": {
+        "id": 8,
+        "name": "Google Play",
+        "slug": "google-play",
+        "domain": "play.google.com",
+        "games_count": 17115,
+        "image_background": "https://media.rawg.io/media/games/e04/e04963f3ac4c4fa83a1dc0b9231e50db.jpg"
+      }
+    },
+    {
+      "id": 6225,
+      "url": "",
+      "store": {
+        "id": 4,
+        "name": "App Store",
+        "slug": "apple-appstore",
+        "domain": "apps.apple.com",
+        "games_count": 75585,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 173,
+      "name": "Cartoon Network",
+      "slug": "cartoon-network",
+      "games_count": 60,
+      "image_background": "https://media.rawg.io/media/screenshots/521/5213e295f77adff0b0e5b61ceaae64e5.jpeg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 5,
+      "name": "RPG",
+      "slug": "role-playing-games-rpg",
+      "games_count": 61065,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 24,
+      "name": "RPG",
+      "slug": "rpg",
+      "language": "eng",
+      "games_count": 25767,
+      "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+    },
+    {
+      "id": 406,
+      "name": "Story",
+      "slug": "story",
+      "language": "eng",
+      "games_count": 11523,
+      "image_background": "https://media.rawg.io/media/games/708/7080e6c87e0825cb02888bf3c44b3889.jpg"
+    },
+    {
+      "id": 67,
+      "name": "Management",
+      "slug": "management",
+      "language": "eng",
+      "games_count": 9074,
+      "image_background": "https://media.rawg.io/media/games/aea/aea1581227fa10cbc006a6594845a01e.jpg"
+    },
+    {
+      "id": 179,
+      "name": "Cartoon",
+      "slug": "cartoon",
+      "language": "eng",
+      "games_count": 7469,
+      "image_background": "https://media.rawg.io/media/games/8ca/8ca40b562a755d6a0e30d48e6c74b178.jpg"
+    },
+    {
+      "id": 581,
+      "name": "Epic",
+      "slug": "epic",
+      "language": "eng",
+      "games_count": 4132,
+      "image_background": "https://media.rawg.io/media/games/bd2/bd2cc7714e0b9b1adad1ba1b2400d436.jpg"
+    },
+    {
+      "id": 1529,
+      "name": "fight",
+      "slug": "fight",
+      "language": "eng",
+      "games_count": 7918,
+      "image_background": "https://media.rawg.io/media/games/c70/c7070c9ee7e1d4493feb446dd7a10309.jpg"
+    },
+    {
+      "id": 1863,
+      "name": "challenge",
+      "slug": "challenge",
+      "language": "eng",
+      "games_count": 12770,
+      "image_background": "https://media.rawg.io/media/screenshots/b00/b00b7cc04dd09531b631ea4575696276.jpg"
+    },
+    {
+      "id": 1626,
+      "name": "collection",
+      "slug": "collection",
+      "language": "eng",
+      "games_count": 3700,
+      "image_background": "https://media.rawg.io/media/games/24d/24d7163164c078e49f4c7e45e55fdf9e.jpg"
+    },
+    {
+      "id": 3626,
+      "name": "treasure",
+      "slug": "treasure",
+      "language": "eng",
+      "games_count": 1880,
+      "image_background": "https://media.rawg.io/media/games/d47/d479582ed0a46496ad34f65c7099d7e5.jpg"
+    },
+    {
+      "id": 2689,
+      "name": "rocket",
+      "slug": "rocket",
+      "language": "eng",
+      "games_count": 1696,
+      "image_background": "https://media.rawg.io/media/screenshots/294/294f3bd5a2aa79df10e10d6f3c6ed4a7.jpg"
+    },
+    {
+      "id": 1994,
+      "name": "tap",
+      "slug": "tap",
+      "language": "eng",
+      "games_count": 7837,
+      "image_background": "https://media.rawg.io/media/screenshots/40d/40db5db1a0ef232be674300867eea710.jpg"
+    },
+    {
+      "id": 1787,
+      "name": "mobile",
+      "slug": "mobile",
+      "language": "eng",
+      "games_count": 4592,
+      "image_background": "https://media.rawg.io/media/games/ba8/ba84e7677e6367f0dee820567387980d.jpg"
+    },
+    {
+      "id": 888,
+      "name": "hardcore",
+      "slug": "hardcore",
+      "language": "eng",
+      "games_count": 938,
+      "image_background": "https://media.rawg.io/media/screenshots/669/66955c80619bcd32f406834dbdb90b22.jpg"
+    },
+    {
+      "id": 1063,
+      "name": "html",
+      "slug": "html",
+      "language": "eng",
+      "games_count": 2201,
+      "image_background": "https://media.rawg.io/media/screenshots/3b1/3b1072c132f67d4cff259adf66ea0380.jpeg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 35526,
+      "name": "Turner Broadcasting System",
+      "slug": "turner-broadcasting-system",
+      "games_count": 69,
+      "image_background": "https://media.rawg.io/media/screenshots/1bb/1bba276fce3b80c717a6e6b1eb3e8da2.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 2,
+    "name": "Everyone 10+",
+    "slug": "everyone-10-plus"
+  },
+  "clip": null,
+  "description_raw": "**Destructoid’s Best Mobile Game of 2015 Nominee**\n**Paste Magazine 10 Best Mobile Games of 2015**\n**Popular Mechanics 10 Best RPG Games of 2015**\n“A premium game with no in-app purchases of any sort, Attack the Light is a must-have for fans of both the show and turn-based role-playing games alike.” - Kotaku\n“…a fantastic RPG that anyone can enjoy.” – Touch Arcade [5 out of 5 stars]\n“Steven Universe: Attack the Light! shows a small role-playing game can be just as fulfilling as an 80-hour epic.\" - Desctructoid 9 out of 10\nTeam up as Garnet, Pearl, Amethyst, and Steven to stop a powerful Gem weapon in Attack the Light!\n\nCRYSTAL GEM POWER\nFire off Garnet’s Rocket Gauntlets, summon Holo-Pearl, and put the hurt on your enemies with Purple Puma. All four Gems have unique attacks and upgrades.\nMAGICAL ADVENTURES\nExplore caves, fight bad guys, collect super secret treasure, and level up! Load up Steven’s backpack with all kinds of magical items to help you on your quest.\nEASY TO PLAY RPG\nIntuitive tap and swipe controls make it easy to dish out devastating damage. Every new power has a new mechanic to master.\nGEM FUSION\nUnleash the three-Gem fusion, Alexandrite! She’s a stone-cold Betty with mondo firepower. Don’t just attack the Light, obliterate it with Fusion power!\nSTORY BY REBECCA SUGAR\nAttack the Light has an all-new storyline from “Steven Universe” creator Rebecca Sugar. Plus, the game features original voiceover from Steven Universe cast members!\nDIAMOND MODE\nPut your skills to the test with a new hardcore difficultly. Diamond Mode has beefier bad guys, and NO hints. Are you up to the challenge?\nFour heroes teaming up for a magical adventure. Sounds like the best RPG ever! Time to ATTACK THE LIGHT!\n*****\nThis game is available in the following languages: Arabic, Chinese, English, French, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish\nIf you're having any problems with this app, feel free to contact us at advanced.platforms@turner.com. Tell us about the issues you're running into as well as what device and OS version you're using.\n*****\nIMPORTANT CONSIDERATIONS:\nThis app may contain ads that feature other products, services, shows or offers from Cartoon Network and our partners.\nPRIVACY INFORMATION:\nYour privacy is important to us at Cartoon Network, a division of Turner Broadcasting System, Inc. This game collects and uses information as described in Cartoon Network’s Privacy Policy linked below. This information may be used, for example, to respond to user requests; enable users to take advantage of certain features and services; personalize content; serve advertising; perform network communications; manage and improve our products and services; and perform other internal operations of Cartoon Network web sites or online services. Our privacy practices are guided by data privacy laws in the United States. For users residing in the EU or other countries outside the U.S., please note that this app may use persistent identifiers for game management purposes. By downloading this application, you accept our Privacy Policy and End User License Agreement, and you give permission for such uses for all users of your device. The Privacy Policy and End User License Agreement are in addition to any terms, conditions or policies imposed by your wireless carrier and Apple, Inc. Cartoon Network and its affiliates are not responsible for any collection, use, or disclosure of your personal information by Apple or your wireless carrier.\nTerms of Use: http://www.cartoonnetwork.com/legal/termsofuse.html\nPrivacy Policy: http://www.cartoonnetwork.com/legal/privacy/mobile.html"
+}

@@ -1,0 +1,183 @@
+{
+  "id": 27612,
+  "slug": "harvest-moon-friends-of-mineral-town",
+  "name": "Harvest Moon: Friends of Mineral Town (Wii)",
+  "name_original": "Harvest Moon: Friends of Mineral Town (Wii)",
+  "description": "<p>As a child, you spent a memorable summer on a farm in the country and<br />\nexperience a whole new world of excitement. Years have passed, and now<br />\nthe long-neglected farm that holds fond memories is yours! It is up to<br />\nyou to successfully rejuvenate the farm and build a life for yourself.<br />\nThe best part is that you can do it any way you want! Plant and harvest<br />\ncrops, raise farm animals, marry the woman of your dreams, and start a<br />\nfamily! Take over the reins of life, and create your own pastoral<br />\nadventure!<br />\nThis classic game is part of the Virtual Console service, which brings you great games created for consoles such as NES™, Super NES™ and Game Boy™ Advance. We hope you&#39;ll enjoy the new features (including off-TV play) that have been added to this title. See more Virtual Console games for Wii U.</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2015-06-11",
+  "tba": false,
+  "updated": "2023-07-25T15:14:51",
+  "background_image": "https://media.rawg.io/media/screenshots/313/313176f391c9a0fd47b0afb2dc97b644.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/d78/d78dcb23a7cd6010ee75b869403e4a0f.jpg",
+  "website": "",
+  "rating": 4.71,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 71.43
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 28.57
+    }
+  ],
+  "reactions": null,
+  "added": 17,
+  "added_by_status": {
+    "yet": 2,
+    "owned": 1,
+    "beaten": 7,
+    "toplay": 1,
+    "dropped": 6
+  },
+  "playtime": 0,
+  "screenshots_count": 10,
+  "movies_count": 0,
+  "creators_count": 4,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 7,
+  "suggestions_count": 59,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 1,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 10,
+        "name": "Wii U",
+        "slug": "wii-u",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 1114,
+        "image_background": "https://media.rawg.io/media/games/1f1/1f1888e1308959dfd3be4c144a81d19c.jpg"
+      },
+      "released_at": "2015-06-11",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 32371,
+      "url": "",
+      "store": {
+        "id": 6,
+        "name": "Nintendo Store",
+        "slug": "nintendo",
+        "domain": "nintendo.com",
+        "games_count": 9140,
+        "image_background": "https://media.rawg.io/media/games/7c4/7c448374df84b607f67ce9182a3a3ca7.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 14224,
+      "name": "NATSUME",
+      "slug": "natsume",
+      "games_count": 101,
+      "image_background": "https://media.rawg.io/media/screenshots/30b/30b51bb724af8214fccb4087264263bc.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Simulation",
+      "slug": "simulation",
+      "games_count": 75699,
+      "image_background": "https://media.rawg.io/media/games/78d/78dfae12fb8c5b16cd78648553071e0a.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 5816,
+      "name": "console",
+      "slug": "console",
+      "language": "eng",
+      "games_count": 1390,
+      "image_background": "https://media.rawg.io/media/games/df2/df2b1c6b36ca94b50ce81b9f5e6c4eb7.jpg"
+    },
+    {
+      "id": 1411,
+      "name": "build",
+      "slug": "build",
+      "language": "eng",
+      "games_count": 5042,
+      "image_background": "https://media.rawg.io/media/games/ba7/ba7e84d59dbdb2fab5b2c1368e3bdfa5.jpg"
+    },
+    {
+      "id": 905,
+      "name": "Animals",
+      "slug": "animals",
+      "language": "eng",
+      "games_count": 7324,
+      "image_background": "https://media.rawg.io/media/games/367/36771189d7994afa1952276cd5e13ad0.jpg"
+    },
+    {
+      "id": 731,
+      "name": "NES",
+      "slug": "nes",
+      "language": "eng",
+      "games_count": 1336,
+      "image_background": "https://media.rawg.io/media/games/c6c/c6c1adc70a9204cd43a0fbff05f053d1.jpg"
+    },
+    {
+      "id": 1731,
+      "name": "farm",
+      "slug": "farm",
+      "language": "eng",
+      "games_count": 1661,
+      "image_background": "https://media.rawg.io/media/screenshots/51d/51dd944987e4efb74b4bfd9cf0999d40.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 10708,
+      "name": "Natsume",
+      "slug": "natsume",
+      "games_count": 125,
+      "image_background": "https://media.rawg.io/media/screenshots/2d6/2d631caad371040f69505b2c860a4daf.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "As a child, you spent a memorable summer on a farm in the country and\nexperience a whole new world of excitement. Years have passed, and now\nthe long-neglected farm that holds fond memories is yours! It is up to\nyou to successfully rejuvenate the farm and build a life for yourself.\nThe best part is that you can do it any way you want! Plant and harvest\ncrops, raise farm animals, marry the woman of your dreams, and start a\nfamily! Take over the reins of life, and create your own pastoral\nadventure!\nThis classic game is part of the Virtual Console service, which brings you great games created for consoles such as NES™, Super NES™ and Game Boy™ Advance. We hope you'll enjoy the new features (including off-TV play) that have been added to this title. See more Virtual Console games for Wii U."
+}

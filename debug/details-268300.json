@@ -1,0 +1,188 @@
+{
+  "id": 268300,
+  "slug": "shining-force-iii",
+  "name": "Shining Force III",
+  "name_original": "Shining Force III",
+  "description": "<p>Shining Force III (シャイニング・フォースIII Shainingu Fōsu III) is a fantasy turn-based tactics role-playing video game designed for the Sega Saturn by Camelot Software Planning. It is a continuation of the Shining series. Comprising three separate but overlapping storylines, the Japanese version of Shining Force III was released in three volumes, known as: Scenario 1 | &quot;God Warrior of the Kingdom&quot; Scenario 2 | &quot;Target: Child of God&quot;, and Scenario 3 | &quot;Bulzome Rising&quot;. For players who collected all three volumes, Camelot Soft also issued a Premium Disc featuring artwork, a character model viewer, and additional extras.</p>\n<p>In the United States and Europe, only Scenario 1 was released. The real ending to the game can only be viewed by completing all the games in the series.</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "1997-12-11",
+  "tba": false,
+  "updated": "2024-07-29T07:59:55",
+  "background_image": "https://media.rawg.io/media/games/cf6/cf6767a921a6c68dce305f7237846828.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/3c1/3c1e4c772b710db58faa55db4394289e.jpg",
+  "website": "",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 83.33
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 16.67
+    }
+  ],
+  "reactions": null,
+  "added": 32,
+  "added_by_status": {
+    "yet": 8,
+    "owned": 8,
+    "beaten": 2,
+    "toplay": 10,
+    "dropped": 4
+  },
+  "playtime": 0,
+  "screenshots_count": 5,
+  "movies_count": 0,
+  "creators_count": 4,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 251,
+  "alternative_names": [
+    "Shainingu Fōsu III",
+    "Shining Force III Scenario 2: Nerawareta Miko",
+    "Shining Force III: Scenario 1 - Outo no Kyoshin",
+    "Shining Force III: Scenario 3 - Hyouheki no Jashinguu",
+    "シャイニング・フォースIII"
+  ],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 8,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 11,
+        "name": "SEGA",
+        "slug": "sega"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 107,
+        "name": "SEGA Saturn",
+        "slug": "sega-saturn",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 375,
+        "image_background": "https://media.rawg.io/media/games/7ca/7ca0df41799243443a4e3887720fdf2a.jpg"
+      },
+      "released_at": "1997-12-11",
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [
+    {
+      "id": 26058,
+      "name": "Camelot Software Planning",
+      "slug": "camelot-software-planning",
+      "games_count": 20,
+      "image_background": "https://media.rawg.io/media/screenshots/997/997efd550e22346f60050926417e0c17.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 5,
+      "name": "RPG",
+      "slug": "role-playing-games-rpg",
+      "games_count": 61065,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Strategy",
+      "slug": "strategy",
+      "games_count": 61536,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 24,
+      "name": "RPG",
+      "slug": "rpg",
+      "language": "eng",
+      "games_count": 25767,
+      "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+    },
+    {
+      "id": 102,
+      "name": "Turn-Based",
+      "slug": "turn-based",
+      "language": "eng",
+      "games_count": 5564,
+      "image_background": "https://media.rawg.io/media/games/66e/66e90c9d7b9a17335b310ceb294e9365.jpg"
+    },
+    {
+      "id": 37796,
+      "name": "exclusive",
+      "slug": "exclusive",
+      "language": "eng",
+      "games_count": 4491,
+      "image_background": "https://media.rawg.io/media/games/364/3642d850efb217c58feab80b8affaa89.jpg"
+    },
+    {
+      "id": 37797,
+      "name": "true exclusive",
+      "slug": "true-exclusive",
+      "language": "eng",
+      "games_count": 3980,
+      "image_background": "https://media.rawg.io/media/games/276/2769b1982cd132a60c69dc5d574445fa.jpg"
+    },
+    {
+      "id": 28681,
+      "name": "turn-based-battle",
+      "slug": "turn-based-battle",
+      "language": "eng",
+      "games_count": 4,
+      "image_background": "https://media.rawg.io/media/screenshots/2ee/2ee65ab40d0a6b68fd2b6b040949e208.jpg"
+    },
+    {
+      "id": 36291,
+      "name": "shining-series",
+      "slug": "shining-series",
+      "language": "eng",
+      "games_count": 1,
+      "image_background": "https://media.rawg.io/media/screenshots/2ee/2ee65ab40d0a6b68fd2b6b040949e208.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 3408,
+      "name": "SEGA",
+      "slug": "sega-2",
+      "games_count": 1269,
+      "image_background": "https://media.rawg.io/media/screenshots/bf7/bf71c819eace914e6c42ae3ecb667308.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 3,
+    "name": "Teen",
+    "slug": "teen"
+  },
+  "clip": null,
+  "description_raw": "Shining Force III (シャイニング・フォースIII Shainingu Fōsu III) is a fantasy turn-based tactics role-playing video game designed for the Sega Saturn by Camelot Software Planning. It is a continuation of the Shining series. Comprising three separate but overlapping storylines, the Japanese version of Shining Force III was released in three volumes, known as: Scenario 1 | \"God Warrior of the Kingdom\" Scenario 2 | \"Target: Child of God\", and Scenario 3 | \"Bulzome Rising\". For players who collected all three volumes, Camelot Soft also issued a Premium Disc featuring artwork, a character model viewer, and additional extras.\n\nIn the United States and Europe, only Scenario 1 was released. The real ending to the game can only be viewed by completing all the games in the series."
+}

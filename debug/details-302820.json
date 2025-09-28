@@ -1,0 +1,146 @@
+{
+  "id": 302820,
+  "slug": "shinobido-way-of-the-ninja",
+  "name": "Shinobido: Way of the Ninja",
+  "name_original": "Shinobido: Way of the Ninja",
+  "description": "<p>The players take the role of Goh the Crow, an amnesiac ninja and the sole known survivor of the Asuka Clan, which was exterminated the night before. With no one to trust but the letters of a mysterious &quot;bystander&quot;, and three warlords vying for his loyalty, Goh must decide how should he act, how should he use the warlords and what should be his goals in the war-torn land of Utakata. Things will become increasingly difficult however as rival ninja clans descend to Utakata, and an enigmatic one-eyed ninja comes hunting for his blood...</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2005-11-10",
+  "tba": false,
+  "updated": "2024-04-07T23:33:07",
+  "background_image": "https://media.rawg.io/media/games/c8a/c8a62ff849b0264c16dc70333eaf6cc9.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/96d/96dbb4e8d4f6cb259d099f55ba308793.jpg",
+  "website": "",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 6,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 3,
+      "percent": 33.33
+    }
+  ],
+  "reactions": {},
+  "added": 37,
+  "added_by_status": {
+    "yet": 4,
+    "owned": 7,
+    "beaten": 8,
+    "toplay": 13,
+    "dropped": 4,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 6,
+  "movies_count": 0,
+  "creators_count": 6,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 9,
+  "suggestions_count": 277,
+  "alternative_names": [
+    " Shinobido Imashime"
+  ],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 2,
+  "user_game": null,
+  "reviews_count": 9,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 2,
+        "name": "PlayStation",
+        "slug": "playstation"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 15,
+        "name": "PlayStation 2",
+        "slug": "playstation2",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 2068,
+        "image_background": "https://media.rawg.io/media/games/615/615e9fc0a325e0d87b84dad029b8b7b9.jpg"
+      },
+      "released_at": "2005-11-10",
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [
+    {
+      "id": 10964,
+      "name": "Acquire",
+      "slug": "acquire",
+      "games_count": 43,
+      "image_background": "https://media.rawg.io/media/screenshots/791/79105d97cff5e161cc02c4c72be26eff.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189780,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 37796,
+      "name": "exclusive",
+      "slug": "exclusive",
+      "language": "eng",
+      "games_count": 4491,
+      "image_background": "https://media.rawg.io/media/games/364/3642d850efb217c58feab80b8affaa89.jpg"
+    },
+    {
+      "id": 37797,
+      "name": "true exclusive",
+      "slug": "true-exclusive",
+      "language": "eng",
+      "games_count": 3980,
+      "image_background": "https://media.rawg.io/media/games/276/2769b1982cd132a60c69dc5d574445fa.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 19541,
+      "name": "SCEE",
+      "slug": "scee",
+      "games_count": 55,
+      "image_background": "https://media.rawg.io/media/screenshots/ae6/ae6cb43353a08ad2538dd6efb15ea602.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 3,
+    "name": "Teen",
+    "slug": "teen"
+  },
+  "clip": null,
+  "description_raw": "The players take the role of Goh the Crow, an amnesiac ninja and the sole known survivor of the Asuka Clan, which was exterminated the night before. With no one to trust but the letters of a mysterious \"bystander\", and three warlords vying for his loyalty, Goh must decide how should he act, how should he use the warlords and what should be his goals in the war-torn land of Utakata. Things will become increasingly difficult however as rival ninja clans descend to Utakata, and an enigmatic one-eyed ninja comes hunting for his blood..."
+}

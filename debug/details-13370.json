@@ -1,0 +1,350 @@
+{
+  "id": 13370,
+  "slug": "red-rope-dont-fall-behind",
+  "name": "Red Rope: Don't Fall Behind",
+  "name_original": "Red Rope: Don't Fall Behind",
+  "description": "<strong>Red Rope: Don’t Fall Behind</strong> is an allegorical local co-op game: the two protagonists are the archetypal couple, united by a rope that represents their bond.<br/>Their link has a double meaning: it surely is a restriction, a promise, a limit to their liberty, but it is also an alliance, a pact, a synergy. <br/>Without their link, the rope, they wouldn’t be able to survive the insidious labyrinth in which they move, they would be defenceless facing the macabre presences that torment them, they would be indiscernible from the roaming shadows they themselves sacrifice to strengthen their bond.<br/>The labyrinth is a cosmological representation, a mandala, where every area, every enemy, every value and every geometry has an intentional symbolic placement.<br/>What the players have to face is an initiatory journey in search of the key that opens the exit door.<br/>An arduous and difficult challenge, a cathartic ritual, that only the most valiant players will be able to carry out, players with a special elective affinity.<strong>Key Features:</strong><br/><ul><li>Play with a friend or try alone. It won’t be easy either way.<br/></li><li>You are trapped in a labyrinth: more than 100 hand-designed levels full of tension, action and mystery separate you from the exit.<br/></li><li>The rope is the only weapon at your disposal.<br/></li><li>Battle dozens of unpredictable enemies, learn their moves and plan yours. No tactics means death.<br/></li><li>Solve puzzles: carefully observe and exploit the many mechanisms.<br/></li><li>Discover a world packed with symbols to decipher and bizarre inhabitants.<br/></li><li>Defeat 4 minibosses and 5 bosses on the path to triumph.<br/></li><li>Climb the global chart but beware: every action has consequences.<br/></li><li>The game continues beyond the screen: communication and complicity are paramount.<br/></li><li>At least 10 hours of gameplay. Or 100 if you are not up to the challenge.<br/></li><li>A true hardcore experience: only a few will succeed.</li></ul>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2016-07-21",
+  "tba": false,
+  "updated": "2024-07-06T00:06:56",
+  "background_image": "https://media.rawg.io/media/screenshots/d7a/d7a2868f795d3edfb0b8f7eb20963e67.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/3a1/3a14cbe1fc1dc361015737f2502e3d7b.jpg",
+  "website": "http://www.fromyonder.net",
+  "rating": 4.71,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 6,
+      "percent": 85.71
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 1,
+      "percent": 14.29
+    }
+  ],
+  "reactions": null,
+  "added": 57,
+  "added_by_status": {
+    "yet": 3,
+    "owned": 45,
+    "beaten": 2,
+    "toplay": 5,
+    "dropped": 2
+  },
+  "playtime": 4,
+  "screenshots_count": 7,
+  "movies_count": 1,
+  "creators_count": 0,
+  "achievements_count": 47,
+  "parent_achievements_count": 47,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 7,
+  "suggestions_count": 127,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 7,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "Apple Macintosh",
+        "slug": "mac"
+      }
+    },
+    {
+      "platform": {
+        "id": 6,
+        "name": "Linux",
+        "slug": "linux"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2016-07-21",
+      "requirements": {
+        "minimum": "Minimum:\nOS: Windows XP SP2\nProcessor: 2 GHz\nMemory: 2 GB RAM\nGraphics: 512 MB\nDirectX: Version 9.0c\nStorage: 600 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 6,
+        "name": "Linux",
+        "slug": "linux",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 79813,
+        "image_background": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg"
+      },
+      "released_at": "2016-07-21",
+      "requirements": {
+        "minimum": "Minimum:\nProcessor: 2 GHz\nMemory: 2 GB RAM\nGraphics: 512 MB\nStorage: 600 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "macOS",
+        "slug": "macos",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 107371,
+        "image_background": "https://media.rawg.io/media/games/b7b/b7b8381707152afc7d91f5d95de70e39.jpg"
+      },
+      "released_at": "2016-07-21",
+      "requirements": {
+        "minimum": "Minimum:\nOS: OS X 10.7\nProcessor: 2 GHz\nMemory: 2 GB RAM\nGraphics: 512 MB\nStorage: 600 MB available space"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 14706,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118897,
+        "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 7067,
+      "name": "Yonder",
+      "slug": "yonder",
+      "games_count": 5,
+      "image_background": "https://media.rawg.io/media/screenshots/615/615a9570eff5289c203df1184511749d.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189780,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 83165,
+      "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246718,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49408,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    },
+    {
+      "id": 40836,
+      "name": "Full controller support",
+      "slug": "full-controller-support",
+      "language": "eng",
+      "games_count": 23151,
+      "image_background": "https://media.rawg.io/media/games/490/49016e06ae2103881ff6373248843069.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24410,
+      "image_background": "https://media.rawg.io/media/games/5c0/5c0dd63002cb23f804aab327d40ef119.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Atmospheric",
+      "slug": "atmospheric",
+      "language": "eng",
+      "games_count": 38655,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 7808,
+      "name": "steam-trading-cards",
+      "slug": "steam-trading-cards",
+      "language": "eng",
+      "games_count": 7568,
+      "image_background": "https://media.rawg.io/media/games/b8c/b8c243eaa0fbac8115e0cdccac3f91dc.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Co-op",
+      "slug": "co-op",
+      "language": "eng",
+      "games_count": 13959,
+      "image_background": "https://media.rawg.io/media/games/c6b/c6bfece1daf8d06bc0a60632ac78e5bf.jpg"
+    },
+    {
+      "id": 411,
+      "name": "cooperative",
+      "slug": "cooperative",
+      "language": "eng",
+      "games_count": 6349,
+      "image_background": "https://media.rawg.io/media/games/530/5302dd22a190e664531236ca724e8726.jpg"
+    },
+    {
+      "id": 49,
+      "name": "Difficult",
+      "slug": "difficult",
+      "language": "eng",
+      "games_count": 14142,
+      "image_background": "https://media.rawg.io/media/games/d46/d46373f39458670305704ef089387520.jpg"
+    },
+    {
+      "id": 40850,
+      "name": "Steam Leaderboards",
+      "slug": "steam-leaderboards",
+      "language": "eng",
+      "games_count": 8216,
+      "image_background": "https://media.rawg.io/media/games/995/9951d9d55323d08967640f7b9ab3e342.jpg"
+    },
+    {
+      "id": 189,
+      "name": "Female Protagonist",
+      "slug": "female-protagonist",
+      "language": "eng",
+      "games_count": 15050,
+      "image_background": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg"
+    },
+    {
+      "id": 1,
+      "name": "Survival",
+      "slug": "survival",
+      "language": "eng",
+      "games_count": 10514,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 198,
+      "name": "Split Screen",
+      "slug": "split-screen",
+      "language": "eng",
+      "games_count": 7852,
+      "image_background": "https://media.rawg.io/media/games/07a/07a74470a2618fd71945db0619602baf.jpg"
+    },
+    {
+      "id": 75,
+      "name": "Local Co-Op",
+      "slug": "local-co-op",
+      "language": "eng",
+      "games_count": 5978,
+      "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+    },
+    {
+      "id": 122,
+      "name": "Pixel Graphics",
+      "slug": "pixel-graphics",
+      "language": "eng",
+      "games_count": 98442,
+      "image_background": "https://media.rawg.io/media/games/5c2/5c2b78d4ee2647849d0bfb5d772345c8.jpg"
+    },
+    {
+      "id": 63,
+      "name": "Zombies",
+      "slug": "zombies",
+      "language": "eng",
+      "games_count": 11072,
+      "image_background": "https://media.rawg.io/media/games/fd6/fd6a1eecd3ec0f875f1924f3656b7dd9.jpg"
+    },
+    {
+      "id": 114,
+      "name": "Physics",
+      "slug": "physics",
+      "language": "eng",
+      "games_count": 21240,
+      "image_background": "https://media.rawg.io/media/games/6fd/6fd971ffa72faa1758960d25ef6196bc.jpg"
+    },
+    {
+      "id": 166,
+      "name": "Stylized",
+      "slug": "stylized",
+      "language": "eng",
+      "games_count": 9627,
+      "image_background": "https://media.rawg.io/media/screenshots/20e/20ec6440ede691638c42684fd6551156.jpg"
+    },
+    {
+      "id": 205,
+      "name": "Lore-Rich",
+      "slug": "lore-rich",
+      "language": "eng",
+      "games_count": 2084,
+      "image_background": "https://media.rawg.io/media/games/bdc/bdcb4e528bdd91bc4b3ab75fedb31f7b.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 3283,
+      "name": "IndieGala",
+      "slug": "indiegala",
+      "games_count": 13,
+      "image_background": "https://media.rawg.io/media/screenshots/b2a/b2ad8b61735a63ba5a4ba1b6cf00f6b3.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Trading Cards\nAbout the Game\nRed Rope: Don’t Fall Behind is an allegorical local co-op game: the two protagonists are the archetypal couple, united by a rope that represents their bond.\nTheir link has a double meaning: it surely is a restriction, a promise, a limit to their liberty, but it is also an alliance, a pact, a synergy.\nWithout their link, the rope, they wouldn’t be able to survive the insidious labyrinth in which they move, they would be defenceless facing the macabre presences that torment them, they would be indiscernible from the roaming shadows they themselves sacrifice to strengthen their bond.\nThe labyrinth is a cosmological representation, a mandala, where every area, every enemy, every value and every geometry has an intentional symbolic placement.\nWhat the players have to face is an initiatory journey in search of the key that opens the exit door.\nAn arduous and difficult challenge, a cathartic ritual, that only the most valiant players will be able to carry out, players with a special elective affinity.Key Features:\nPlay with a friend or try alone. It won’t be easy either way.\nYou are trapped in a labyrinth: more than 100 hand-designed levels full of tension, action and mystery separate you from the exit.\nThe rope is the only weapon at your disposal.\nBattle dozens of unpredictable enemies, learn their moves and plan yours. No tactics means death.\nSolve puzzles: carefully observe and exploit the many mechanisms.\nDiscover a world packed with symbols to decipher and bizarre inhabitants.\nDefeat 4 minibosses and 5 bosses on the path to triumph.\nClimb the global chart but beware: every action has consequences.\nThe game continues beyond the screen: communication and complicity are paramount.\nAt least 10 hours of gameplay. Or 100 if you are not up to the challenge.\nA true hardcore experience: only a few will succeed."
+}

@@ -1,0 +1,427 @@
+{
+  "id": 968414,
+  "slug": "ark-survival-ascended",
+  "name": "ARK: Survival Ascended",
+  "name_original": "ARK: Survival Ascended",
+  "description": "Respawn into a new dinosaur survival experience beyond your wildest dreams… as ARK is reimagined from the ground-up into the next-generation of videogame technology with Unreal Engine 5! You awake on a mysterious island, your senses overwhelmed by the blinding sunlight and brilliant colors bouncing off every surface around you, the azure waters of a verdant Island lapping at your bare feet. A deep roar echoes from the misty jungle, jolting you into action, and you stand up – not afraid, but intrigued. Are you ready to form a tribe, tame and breed hundreds of species of dinosaurs and other primeval creatures, explore, craft, build, and fight your way to the top of the food-chain? Your new world awaits… step through the looking-glass and join it!<br/><br/><br/><strong>FEATURES</strong><br/><br/>ARK: Survival Ascended has completely recreated and redesigned the artwork and worlds of ARK to take advantage of the latest in videogame technology, Unreal Engine 5, using high-end graphics features such as fully dynamic Global Illumination (“Lumen”), so that light bounces realistically of off surfaces and provides realistic reflections, and advanced mesh streaming (“Nanite”) of hundreds of millions of triangles for extreme detail.<br/><br/><br/>Advanced new physics systems such as dynamic water so that every creature creates waves, ripples, splashes, and bubbles as they move through fluids, and fully interactive physical foliage where every blade of grass, bush, and tree reacts to characters, explosions, projectiles, and physics objects. Knock down a tree, and see it crash into other trees and disturb all the foliage on its way down to smacking into the grass below! Detect an enemy moving sneakily through the grass as it shifts and sways in response to their presence. Demolish a building and watch the pieces break apart realistically, interacting with the grass and water as they fall.<br/><br/><br/>ARK: Survival Ascended includes access to all of ARK’s worlds, including Scorched Earth, Aberration, Extinction, ARK Genesis Part 1, ARK Genesis Part 2, and more. The Island is released now, with the subsequent expansion worlds to be added at no additional cost on a regular basis.<br/><br/><br/>The definitive survival experience returns better than ever: design your Survivor, form a tribe, and tame, train, breed &amp; ride dinosaurs within a living ecosystem. Watch your food, water, temperature, and weather patterns. Slowly expand outwards as you harvest, build structures, farm crops, customize your visual designs, and proceed to explore to uncover the true nature of The Island and the worlds beyond. <br/><br/><br/>Thorough Quality of Life revamps in every area: redesigned User Interfaces, dynamic navigation for intelligent creature pathfinding, Wild Babies, Photo Mode, new Camera systems, new Map system, Tracking System, new Structures and Items, new Creatures, and much more.<br/><br/><br/>Cross-Platform Modding: Download &amp; play new custom content created by players, including new maps, creatures, items, and game modes, through a dedicated new Mod-bowser directly within the game! Enjoy an endless stream of new ARK content as the creativity and talent of the community is fully unleashed for the first time ever across gaming platforms!<br/><br/><br/>Cross-Platform Multiplayer: form your online tribe across different gaming platforms as you work together to survive and thrive on the ARK!<br/><br/><br/>Supports public online multiplayer for up to 70 players, private-session multiplayer for up to 8 players, and local split-screen for 2 players.",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2023-10-25",
+  "tba": false,
+  "updated": "2024-10-21T11:42:13",
+  "background_image": "https://media.rawg.io/media/screenshots/c12/c122154db00ae6e3701c1520aec516f6.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/d31/d31e5e2190dffd3afe8ec5fb4f7adda6.jpg",
+  "website": "http://www.playark.com",
+  "rating": 4.67,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 4,
+      "percent": 66.67
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 2,
+      "percent": 33.33
+    }
+  ],
+  "reactions": {},
+  "added": 71,
+  "added_by_status": {
+    "yet": 11,
+    "owned": 50,
+    "toplay": 3,
+    "dropped": 7
+  },
+  "playtime": 17,
+  "screenshots_count": 14,
+  "movies_count": 0,
+  "creators_count": 1,
+  "achievements_count": 32,
+  "parent_achievements_count": 32,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 263,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555607,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      },
+      "released_at": "2023-10-25",
+      "requirements": {
+        "minimum": "Minimum:\nOS: Windows 10/11 with updates\nProcessor: AMD Ryzen 5 2600X, Intel Core i7-6800K\nMemory: 16 GB RAM\nGraphics: AMD Radeon RX 5600 XT, NVIDIA GeForce 1080\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 70 GB available space\nAdditional Notes: SSD Required",
+        "recommended": "Recommended:\nOS: Windows 10/11 with updates\nProcessor: AMD Ryzen 5 3600X, Intel i5-10600K\nMemory: 32 GB RAM\nGraphics: AMD Radeon RX 6800, NVIDIA GeForce RTX 3080\nDirectX: Version 12\nNetwork: Broadband Internet connection\nStorage: 70 GB available space\nAdditional Notes: SSD Required"
+      }
+    }
+  ],
+  "stores": [
+    {
+      "id": 967937,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118504,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 3805,
+      "name": "Instinct Games",
+      "slug": "instinct-games",
+      "games_count": 4,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 3806,
+      "name": "Studio Wildcard",
+      "slug": "studio-wildcard",
+      "games_count": 4,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    },
+    {
+      "id": 31483,
+      "name": "Grove Street Games",
+      "slug": "grove-street-games",
+      "games_count": 8,
+      "image_background": "https://media.rawg.io/media/screenshots/9c9/9c9a02f9008c50f6e5881f2c86fe5d3f.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189623,
+      "image_background": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149746,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 5,
+      "name": "RPG",
+      "slug": "role-playing-games-rpg",
+      "games_count": 60986,
+      "image_background": "https://media.rawg.io/media/games/f99/f9979698c43fd84c3ab69280576dd3af.jpg"
+    },
+    {
+      "id": 59,
+      "name": "Massively Multiplayer",
+      "slug": "massively-multiplayer",
+      "games_count": 4170,
+      "image_background": "https://media.rawg.io/media/games/c3b/c3be1d5f55cb9324c97ccb7aaaf42ad4.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 82888,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246342,
+      "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49175,
+      "image_background": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Multiplayer",
+      "slug": "multiplayer",
+      "language": "eng",
+      "games_count": 41794,
+      "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+    },
+    {
+      "id": 40836,
+      "name": "Full controller support",
+      "slug": "full-controller-support",
+      "language": "eng",
+      "games_count": 23050,
+      "image_background": "https://media.rawg.io/media/games/da1/da1b267764d77221f07a4386b6548e5a.jpg"
+    },
+    {
+      "id": 24,
+      "name": "RPG",
+      "slug": "rpg",
+      "language": "eng",
+      "games_count": 25689,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Co-op",
+      "slug": "co-op",
+      "language": "eng",
+      "games_count": 13905,
+      "image_background": "https://media.rawg.io/media/games/4a0/4a0a1316102366260e6f38fd2a9cfdce.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Open World",
+      "slug": "open-world",
+      "language": "eng",
+      "games_count": 8978,
+      "image_background": "https://media.rawg.io/media/games/310/3106b0e012271c5ffb16497b070be739.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Sci-fi",
+      "slug": "sci-fi",
+      "language": "eng",
+      "games_count": 21581,
+      "image_background": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Online Co-Op",
+      "slug": "online-co-op",
+      "language": "eng",
+      "games_count": 7312,
+      "image_background": "https://media.rawg.io/media/games/c6b/c6bfece1daf8d06bc0a60632ac78e5bf.jpg"
+    },
+    {
+      "id": 64,
+      "name": "Fantasy",
+      "slug": "fantasy",
+      "language": "eng",
+      "games_count": 32125,
+      "image_background": "https://media.rawg.io/media/games/ee3/ee3e10193aafc3230ba1cae426967d10.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Sandbox",
+      "slug": "sandbox",
+      "language": "eng",
+      "games_count": 8237,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 1,
+      "name": "Survival",
+      "slug": "survival",
+      "language": "eng",
+      "games_count": 10488,
+      "image_background": "https://media.rawg.io/media/games/5c0/5c0dd63002cb23f804aab327d40ef119.jpg"
+    },
+    {
+      "id": 198,
+      "name": "Split Screen",
+      "slug": "split-screen",
+      "language": "eng",
+      "games_count": 7825,
+      "image_background": "https://media.rawg.io/media/games/3be/3be0e624424d3453005019799a760af2.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Early Access",
+      "slug": "early-access",
+      "language": "eng",
+      "games_count": 18838,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    },
+    {
+      "id": 157,
+      "name": "PvP",
+      "slug": "pvp",
+      "language": "eng",
+      "games_count": 11593,
+      "image_background": "https://media.rawg.io/media/games/34b/34b1f1850a1c06fd971bc6ab3ac0ce0e.jpg"
+    },
+    {
+      "id": 40832,
+      "name": "Cross-Platform Multiplayer",
+      "slug": "cross-platform-multiplayer",
+      "language": "eng",
+      "games_count": 3065,
+      "image_background": "https://media.rawg.io/media/games/d1a/d1a1202a378607b6c635c8f18ace95dd.jpg"
+    },
+    {
+      "id": 40838,
+      "name": "Includes level editor",
+      "slug": "includes-level-editor",
+      "language": "eng",
+      "games_count": 2157,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 121,
+      "name": "Character Customization",
+      "slug": "character-customization",
+      "language": "eng",
+      "games_count": 6345,
+      "image_background": "https://media.rawg.io/media/games/bce/bce62fbc7cf74bf6a1a37340993ec148.jpg"
+    },
+    {
+      "id": 125,
+      "name": "Crafting",
+      "slug": "crafting",
+      "language": "eng",
+      "games_count": 5305,
+      "image_background": "https://media.rawg.io/media/games/283/283e7e600366b0da7021883d27159b27.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Building",
+      "slug": "building",
+      "language": "eng",
+      "games_count": 7308,
+      "image_background": "https://media.rawg.io/media/games/1be/1be575aa6de86de328433a63fb534d9a.jpg"
+    },
+    {
+      "id": 45878,
+      "name": "Online PvP",
+      "slug": "online-pvp",
+      "language": "eng",
+      "games_count": 6107,
+      "image_background": "https://media.rawg.io/media/games/45b/45b57ed59de4b84effd8f6bc4b7bf515.jpg"
+    },
+    {
+      "id": 1656,
+      "name": "mmo",
+      "slug": "mmo",
+      "language": "eng",
+      "games_count": 2242,
+      "image_background": "https://media.rawg.io/media/games/2fd/2fd1b58116b10cc1f4442bee5593ca7c.jpg"
+    },
+    {
+      "id": 180,
+      "name": "Base Building",
+      "slug": "base-building",
+      "language": "eng",
+      "games_count": 2822,
+      "image_background": "https://media.rawg.io/media/games/61d/61dd8a874f97c7fa1f4c90d9c6318414.jpg"
+    },
+    {
+      "id": 171,
+      "name": "PvE",
+      "slug": "pve",
+      "language": "eng",
+      "games_count": 7491,
+      "image_background": "https://media.rawg.io/media/games/f76/f768aa9bd48a535f5853e79257e50488.jpg"
+    },
+    {
+      "id": 45201,
+      "name": "Remote Play Together",
+      "slug": "remote-play-together",
+      "language": "eng",
+      "games_count": 3829,
+      "image_background": "https://media.rawg.io/media/games/2a7/2a78d5a02588ba925d87d4c76c7f0802.jpg"
+    },
+    {
+      "id": 46112,
+      "name": "Shared/Split Screen Co-op",
+      "slug": "sharedsplit-screen-co-op",
+      "language": "eng",
+      "games_count": 2481,
+      "image_background": "https://media.rawg.io/media/games/377/3770f2c7020bcb6cc2072f073f27fb4c.jpg"
+    },
+    {
+      "id": 126,
+      "name": "Dinosaurs",
+      "slug": "dinosaurs",
+      "language": "eng",
+      "games_count": 1808,
+      "image_background": "https://media.rawg.io/media/screenshots/c01/c01c5d03b66381ebc97d30580627761e.jpg"
+    },
+    {
+      "id": 272,
+      "name": "Inventory Management",
+      "slug": "inventory-management",
+      "language": "eng",
+      "games_count": 1642,
+      "image_background": "https://media.rawg.io/media/screenshots/ec9/ec901b13386ef03af757e0f165e04b3c.jpg"
+    },
+    {
+      "id": 46115,
+      "name": "LAN Co-op",
+      "slug": "lan-co-op",
+      "language": "eng",
+      "games_count": 807,
+      "image_background": "https://media.rawg.io/media/screenshots/62a/62ae50892216607b20f4f81636751a09.jpg"
+    },
+    {
+      "id": 46113,
+      "name": "LAN PvP",
+      "slug": "lan-pvp",
+      "language": "eng",
+      "games_count": 852,
+      "image_background": "https://media.rawg.io/media/screenshots/c3f/c3fb2f61cfff4ae25272554627ca1935.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 3479,
+      "name": "Studio Wildcard",
+      "slug": "studio-wildcard",
+      "games_count": 4,
+      "image_background": "https://media.rawg.io/media/games/71f/71fe59815d840a84330e03b25719baaf.jpg"
+    },
+    {
+      "id": 5571,
+      "name": "Snail Games USA",
+      "slug": "snail-games-usa",
+      "games_count": 25,
+      "image_background": "https://media.rawg.io/media/screenshots/ce0/ce00cefaf5a2ecbc49380ced3fb5166d.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Respawn into a new dinosaur survival experience beyond your wildest dreams… as ARK is reimagined from the ground-up into the next-generation of videogame technology with Unreal Engine 5! You awake on a mysterious island, your senses overwhelmed by the blinding sunlight and brilliant colors bouncing off every surface around you, the azure waters of a verdant Island lapping at your bare feet. A deep roar echoes from the misty jungle, jolting you into action, and you stand up – not afraid, but intrigued. Are you ready to form a tribe, tame and breed hundreds of species of dinosaurs and other primeval creatures, explore, craft, build, and fight your way to the top of the food-chain? Your new world awaits… step through the looking-glass and join it!\nFEATURES\nARK: Survival Ascended has completely recreated and redesigned the artwork and worlds of ARK to take advantage of the latest in videogame technology, Unreal Engine 5, using high-end graphics features such as fully dynamic Global Illumination (“Lumen”), so that light bounces realistically of off surfaces and provides realistic reflections, and advanced mesh streaming (“Nanite”) of hundreds of millions of triangles for extreme detail.\nAdvanced new physics systems such as dynamic water so that every creature creates waves, ripples, splashes, and bubbles as they move through fluids, and fully interactive physical foliage where every blade of grass, bush, and tree reacts to characters, explosions, projectiles, and physics objects. Knock down a tree, and see it crash into other trees and disturb all the foliage on its way down to smacking into the grass below! Detect an enemy moving sneakily through the grass as it shifts and sways in response to their presence. Demolish a building and watch the pieces break apart realistically, interacting with the grass and water as they fall.\nARK: Survival Ascended includes access to all of ARK’s worlds, including Scorched Earth, Aberration, Extinction, ARK Genesis Part 1, ARK Genesis Part 2, and more. The Island is released now, with the subsequent expansion worlds to be added at no additional cost on a regular basis.\nThe definitive survival experience returns better than ever: design your Survivor, form a tribe, and tame, train, breed & ride dinosaurs within a living ecosystem. Watch your food, water, temperature, and weather patterns. Slowly expand outwards as you harvest, build structures, farm crops, customize your visual designs, and proceed to explore to uncover the true nature of The Island and the worlds beyond.\nThorough Quality of Life revamps in every area: redesigned User Interfaces, dynamic navigation for intelligent creature pathfinding, Wild Babies, Photo Mode, new Camera systems, new Map system, Tracking System, new Structures and Items, new Creatures, and much more.\nCross-Platform Modding: Download & play new custom content created by players, including new maps, creatures, items, and game modes, through a dedicated new Mod-bowser directly within the game! Enjoy an endless stream of new ARK content as the creativity and talent of the community is fully unleashed for the first time ever across gaming platforms!\nCross-Platform Multiplayer: form your online tribe across different gaming platforms as you work together to survive and thrive on the ARK!\nSupports public online multiplayer for up to 70 players, private-session multiplayer for up to 8 players, and local split-screen for 2 players."
+}

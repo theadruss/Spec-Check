@@ -1,0 +1,367 @@
+{
+  "id": 975381,
+  "slug": "no-case-should-remain-unsolved",
+  "name": "No Case Should Remain Unsolved",
+  "name_original": "No Case Should Remain Unsolved",
+  "description": "<h1>No_Case_Should_Remain_Unsolved is a detective game where players uncover and piece together memory fragments to solve a long-forgotten case. Follow former police detective Jeon Gyeong as she acquires clues and testimony relating to the case of a missing girl.</h1>\n<h1>No_Case_Should_Remain_UnsolvedFebruary 5, 2012. A little girl named Seowon is reported missing from a playground. Police launch an investigation and question witnesses and suspects, but Seowon&#39;s case is never solved.</h1>\n<p>Twelve years after Senior Inspector Jeon Gyeong&#39;s retirement, she is visited by a young police officer: a woman who pleads with her to reexamine Seowon&#39;s case.<br />\nBut with each uncovered memory, only one thing becomes clear: everyone in Seowon&#39;s vicinity was lying.<br />\nFeaturesExperience an imaginative reasoning system where players connect memories like pieces of a jigsaw puzzle.<br />\nUncover passcodes, keys, 54 conversations, and two hidden truths.<br />\nOver the course of a 2-3 hour playthrough, players will learn why Seowon&#39;s disappearance is the only case Jeon Gyeong has left unsolved.<br />\nAlso featuring an original soundtrack by Seongyi Yi, composer of Legal Dungeon and The Wake!</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2024-01-17",
+  "tba": false,
+  "updated": "2025-08-13T12:12:25",
+  "background_image": "https://media.rawg.io/media/screenshots/766/76669775675948b1eb3f3eb1c1dfc7dc.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/320/3200cd006801df245630042d7244780b.jpg",
+  "website": "https://somigames.com",
+  "rating": 4.83,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 83.33
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 1,
+      "percent": 16.67
+    }
+  ],
+  "reactions": {},
+  "added": 38,
+  "added_by_status": {
+    "yet": 4,
+    "owned": 22,
+    "beaten": 5,
+    "toplay": 6,
+    "dropped": 1
+  },
+  "playtime": 3,
+  "screenshots_count": 8,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 9,
+  "parent_achievements_count": 9,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 103,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 5,
+        "name": "Apple Macintosh",
+        "slug": "mac"
+      }
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 5,
+        "name": "macOS",
+        "slug": "macos",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 107305,
+        "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+      },
+      "released_at": "2024-01-17",
+      "requirements": {
+        "minimum": "Minimum:\nOS: Mac OS X 10.6",
+        "recommended": "Recommended:\n"
+      }
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555607,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      },
+      "released_at": "2024-01-17",
+      "requirements": {
+        "minimum": "Minimum:\nRequires a 64-bit processor and operating system\nOS *: Windows 7 64-bit\nProcessor: Requires a 64-bit processor and operating system\nStorage: 120 MB available space",
+        "recommended": "Recommended:\nRequires a 64-bit processor and operating system\nStorage: 120 MB available space"
+      }
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo Switch",
+        "slug": "nintendo-switch",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 5701,
+        "image_background": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg"
+      },
+      "released_at": "2024-01-17",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 975628,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118504,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 7549,
+      "name": "Somi",
+      "slug": "somi",
+      "games_count": 7,
+      "image_background": "https://media.rawg.io/media/screenshots/e3c/e3c097c0ddd609a4035ff56c4e42db00.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149746,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 82888,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246342,
+      "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+    },
+    {
+      "id": 40847,
+      "name": "Steam Achievements",
+      "slug": "steam-achievements",
+      "language": "eng",
+      "games_count": 49175,
+      "image_background": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg"
+    },
+    {
+      "id": 40849,
+      "name": "Steam Cloud",
+      "slug": "steam-cloud",
+      "language": "eng",
+      "games_count": 24264,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+    },
+    {
+      "id": 118,
+      "name": "Story Rich",
+      "slug": "story-rich",
+      "language": "eng",
+      "games_count": 26261,
+      "image_background": "https://media.rawg.io/media/games/be0/be01c3d7d8795a45615da139322ca080.jpg"
+    },
+    {
+      "id": 45,
+      "name": "2D",
+      "slug": "2d",
+      "language": "eng",
+      "games_count": 205714,
+      "image_background": "https://media.rawg.io/media/games/d1a/d1a1202a378607b6c635c8f18ace95dd.jpg"
+    },
+    {
+      "id": 189,
+      "name": "Female Protagonist",
+      "slug": "female-protagonist",
+      "language": "eng",
+      "games_count": 15010,
+      "image_background": "https://media.rawg.io/media/games/476/476178ef18ab0534771d099f51cdc694.jpg"
+    },
+    {
+      "id": 122,
+      "name": "Pixel Graphics",
+      "slug": "pixel-graphics",
+      "language": "eng",
+      "games_count": 98364,
+      "image_background": "https://media.rawg.io/media/games/bbf/bbf8d74ab64440ad76294cff2f4d9cfa.jpg"
+    },
+    {
+      "id": 134,
+      "name": "Anime",
+      "slug": "anime",
+      "language": "eng",
+      "games_count": 16434,
+      "image_background": "https://media.rawg.io/media/games/b2c/b2c9c6115114c8f7d461b5430e8a7d4a.jpg"
+    },
+    {
+      "id": 141,
+      "name": "Point & Click",
+      "slug": "point-click",
+      "language": "eng",
+      "games_count": 15109,
+      "image_background": "https://media.rawg.io/media/games/c2e/c2e6ad5c838d551aeff376f1f3d9d65e.jpg"
+    },
+    {
+      "id": 88,
+      "name": "Cute",
+      "slug": "cute",
+      "language": "eng",
+      "games_count": 38742,
+      "image_background": "https://media.rawg.io/media/games/51c/51c430f1795c79b78f863a9f22dc422d.jpg"
+    },
+    {
+      "id": 77,
+      "name": "Realistic",
+      "slug": "realistic",
+      "language": "eng",
+      "games_count": 8600,
+      "image_background": "https://media.rawg.io/media/games/b22/b227810b1a1bcbe9cf3dda22534c686e.jpg"
+    },
+    {
+      "id": 218,
+      "name": "Multiple Endings",
+      "slug": "multiple-endings",
+      "language": "eng",
+      "games_count": 11075,
+      "image_background": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg"
+    },
+    {
+      "id": 90,
+      "name": "Visual Novel",
+      "slug": "visual-novel",
+      "language": "eng",
+      "games_count": 9415,
+      "image_background": "https://media.rawg.io/media/games/67a/67aef58e8ead90609f7adbd20d72a033.jpg"
+    },
+    {
+      "id": 142,
+      "name": "Detective",
+      "slug": "detective",
+      "language": "eng",
+      "games_count": 3931,
+      "image_background": "https://media.rawg.io/media/games/a9a/a9a4e45ad8e653df2295e8410b7e96fd.jpg"
+    },
+    {
+      "id": 209,
+      "name": "Drama",
+      "slug": "drama",
+      "language": "eng",
+      "games_count": 5674,
+      "image_background": "https://media.rawg.io/media/games/0be/0bea0a08a4d954337305391b778a7f37.jpg"
+    },
+    {
+      "id": 572,
+      "name": "Emotional",
+      "slug": "emotional",
+      "language": "eng",
+      "games_count": 4240,
+      "image_background": "https://media.rawg.io/media/games/0af/0af85e8edddfa55368e47c539914a220.jpg"
+    },
+    {
+      "id": 222,
+      "name": "Choose Your Own Adventure",
+      "slug": "choose-your-own-adventure",
+      "language": "eng",
+      "games_count": 4862,
+      "image_background": "https://media.rawg.io/media/games/61e/61ec0844a59c04cb0b2d2545e464e026.jpg"
+    },
+    {
+      "id": 288,
+      "name": "Interactive Fiction",
+      "slug": "interactive-fiction",
+      "language": "eng",
+      "games_count": 4688,
+      "image_background": "https://media.rawg.io/media/games/a52/a52908e971191d326caba0bf9857b856.jpg"
+    },
+    {
+      "id": 59643,
+      "name": "Протагонистка",
+      "slug": "protagonistka",
+      "language": "eng",
+      "games_count": 7489,
+      "image_background": "https://media.rawg.io/media/games/0ea/0ea86d90ac2e5591b31c516c2dc72e07.jpg"
+    },
+    {
+      "id": 42473,
+      "name": "Immersive Sim",
+      "slug": "immersive-sim-2",
+      "language": "eng",
+      "games_count": 4677,
+      "image_background": "https://media.rawg.io/media/games/f89/f899f0bdeb6bcd7419d9b2281a693ad8.jpg"
+    },
+    {
+      "id": 326,
+      "name": "Investigation",
+      "slug": "investigation",
+      "language": "eng",
+      "games_count": 3222,
+      "image_background": "https://media.rawg.io/media/games/ceb/ceb68aef14fbe54f0610acd8de480f64.jpg"
+    },
+    {
+      "id": 303,
+      "name": "Text-Based",
+      "slug": "text-based",
+      "language": "eng",
+      "games_count": 3399,
+      "image_background": "https://media.rawg.io/media/screenshots/a01/a01896fcc32b154299f187241adad518.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 7364,
+      "name": "Somi",
+      "slug": "somi",
+      "games_count": 4,
+      "image_background": "https://media.rawg.io/media/screenshots/f9f/f9fd255f048e899da8486ee9bb846978.jpg"
+    }
+  ],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "Guilt Trilogy by Somihttps://store.steampowered.com/app/496890/Replica/\nhttps://store.steampowered.com/app/1013750/Legal_Dungeon/\nhttps://store.steampowered.com/app/1311540/The_Wake_Mourning_Father_Mourning_Mother/\nAbout the Game\"I remember how surprised I was when I first saw this case. Everyone involved was lying, for one reason or another.\"\n#No_Case_Should_Remain_Unsolved is a detective game where players uncover and piece together memory fragments to solve a long-forgotten case. Follow former police detective Jeon Gyeong as she acquires clues and testimony relating to the case of a missing girl.\n#No_Case_Should_Remain_UnsolvedFebruary 5, 2012. A little girl named Seowon is reported missing from a playground. Police launch an investigation and question witnesses and suspects, but Seowon's case is never solved.\nTwelve years after Senior Inspector Jeon Gyeong's retirement, she is visited by a young police officer: a woman who pleads with her to reexamine Seowon's case.\nBut with each uncovered memory, only one thing becomes clear: everyone in Seowon's vicinity was lying.\nFeaturesExperience an imaginative reasoning system where players connect memories like pieces of a jigsaw puzzle.\nUncover passcodes, keys, 54 conversations, and two hidden truths.\nOver the course of a 2-3 hour playthrough, players will learn why Seowon's disappearance is the only case Jeon Gyeong has left unsolved.\nAlso featuring an original soundtrack by Seongyi Yi, composer of Legal Dungeon and The Wake!"
+}

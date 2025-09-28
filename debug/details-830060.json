@@ -1,0 +1,125 @@
+{
+  "id": 830060,
+  "slug": "sonic-triple-trouble-16-bit",
+  "name": "Sonic Triple Trouble 16-Bit (NoahNCopeland)",
+  "name_original": "Sonic Triple Trouble 16-Bit (NoahNCopeland)",
+  "description": "<p>What if Sonic Triple Trouble had been originally released on the Sega Genesis/MegaDrive, after Sonic 3 &amp; Knuckles?</p>\n<p>This is a fangame re-imagining of the Game Gear game Sonic Triple Trouble in the style of the Genesis Sonic classics.</p>\n<p>All credit goes to Noah N. Copeland at:<br />\nhttps://twitter.com/NoahNCopeland?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor</p>\n<p>Features:</p>\n<pre><code>- All levels themes from Sonic Triple Trouble recreated in 16-Bit Style  \n- New stage layouts, enemies, and gimmicks!  \n- 3D Special Stages  \n- Sega Genesis accurate Colors &amp;amp; Sound  \n- 360 Sonic Physics  \n- Switch between Sonic and Tails in real-time!  \n- Gamepad Support\n</code></pre>\n<p><strong><em>Sonic Triple Trouble 16-Bit is in no way affiliated with Sega or Sonic Team. This is a non-profit fan project.</em></strong></p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2022-08-02",
+  "tba": false,
+  "updated": "2025-02-13T23:27:58",
+  "background_image": "https://media.rawg.io/media/screenshots/a9c/a9c0a6fb4def5538d39544934bded4b3.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/eeb/eeb7cbbd6a40d6583495dfcca03c85db.jpg",
+  "website": "https://gamejolt.com/games/sonictripletrouble16bit/322794",
+  "rating": 4.83,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 83.33
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 1,
+      "percent": 16.67
+    }
+  ],
+  "reactions": {},
+  "added": 11,
+  "added_by_status": {
+    "owned": 2,
+    "beaten": 7,
+    "toplay": 2
+  },
+  "playtime": 0,
+  "screenshots_count": 6,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 210,
+  "alternative_names": [],
+  "metacritic_url": "",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555607,
+        "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+      },
+      "released_at": "2022-08-02",
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189623,
+      "image_background": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149746,
+      "image_background": "https://media.rawg.io/media/games/58a/58ac7f6569259dcc0b60b921869b19fc.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Indie",
+      "slug": "indie",
+      "games_count": 82888,
+      "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+    },
+    {
+      "id": 83,
+      "name": "Platformer",
+      "slug": "platformer",
+      "games_count": 100898,
+      "image_background": "https://media.rawg.io/media/games/e0f/e0f05a97ff926acf4c8f43e0849b6832.jpg"
+    }
+  ],
+  "tags": [],
+  "publishers": [],
+  "esrb_rating": null,
+  "clip": null,
+  "description_raw": "What if Sonic Triple Trouble had been originally released on the Sega Genesis/MegaDrive, after Sonic 3 & Knuckles?\n\nThis is a fangame re-imagining of the Game Gear game Sonic Triple Trouble in the style of the Genesis Sonic classics.\n\nAll credit goes to Noah N. Copeland at:\nhttps://twitter.com/NoahNCopeland?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor\n\nFeatures:\n\n    - All levels themes from Sonic Triple Trouble recreated in 16-Bit Style\n    - New stage layouts, enemies, and gimmicks!\n    - 3D Special Stages\n    - Sega Genesis accurate Colors & Sound\n    - 360 Sonic Physics\n    - Switch between Sonic and Tails in real-time!\n    - Gamepad Support\n\n***Sonic Triple Trouble 16-Bit is in no way affiliated with Sega or Sonic Team. This is a non-profit fan project.***"
+}

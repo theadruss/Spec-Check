@@ -1,0 +1,445 @@
+{
+  "id": 257255,
+  "slug": "the-witcher-3-game-of-the-year",
+  "name": "The Witcher 3 Wild Hunt - Complete Edition",
+  "name_original": "The Witcher 3 Wild Hunt - Complete Edition",
+  "description": "<p>Play as a Highly Trained Monster Slayer for Hire<br />\nTrained from early childhood and mutated to have superhuman skills, strength, and reflexes, witchers are a socially ostracized counterbalance to the monster-infested world in which they live.<br />\n- Gruesomely destroy foes as a professional monster hunter armed with a range of upgradeable weapons, mutating potions, and combat magic.<br />\n- Hunt down a wide variety of exotic monsters, from savage beasts prowling mountain passes to cunning supernatural predators lurking in the shadowy back alleys of densely populated cities.<br />\n- Invest your rewards to upgrade your weaponry and buy custom armor, or spend them on horse races, card games, fist fighting and other pleasures life brings.</p>\n<p>Track Down the Child of Prophecy in a Morally Ambiguous Fantasy Open World<br />\n- Built for endless adventure, the massive open world of The Witcher sets new standards in terms of size, depth and complexity.<br />\n- Traverse a fantastical open world: explore forgotten ruins, caves and shipwrecks, trade with merchants and dwarven smiths in cities, and hunt across open plains, amidst mountains and at sea.<br />\n- In a time of war, track down the child of prophecy, a living weapon of great power whose coming was foretold in ancient elven legends.<br />\nMake choices that go beyond good and evil and face their far-reaching consequences.</p>\n<p>Game of the Year Edition<br />\nThe Witcher 3: Wild Hunt Game of the Year Edition brings together the base game and all the additional content released to date.<br />\n- Includes the Hearts of Stone and Blood &amp; Wine expansions, which offer a massive 50 hours of additional storytelling as well as new features and new areas that expand the explorable world by over a third!<br />\n- Affords access to all additional content released so far, including weapons, armor, side quests, game modes and new GWENT cards!<br />\n- Features all technical and visual updates as well as a new user interface completely redesigned on the basis of feedback from members of the Witcher Community.</p>",
+  "metacritic": 92,
+  "metacritic_platforms": [
+    {
+      "metascore": 93,
+      "url": "https://www.metacritic.com/game/pc/the-witcher-3-wild-hunt",
+      "platform": {
+        "platform": 4,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "metascore": 92,
+      "url": "https://www.metacritic.com/game/playstation-4/the-witcher-3-wild-hunt",
+      "platform": {
+        "platform": 18,
+        "name": "PlayStation 4",
+        "slug": "playstation4"
+      }
+    },
+    {
+      "metascore": 91,
+      "url": "https://www.metacritic.com/game/xbox-one/the-witcher-3-wild-hunt",
+      "platform": {
+        "platform": 1,
+        "name": "Xbox One",
+        "slug": "xbox-one"
+      }
+    }
+  ],
+  "released": "2016-08-30",
+  "tba": false,
+  "updated": "2025-09-19T21:32:57",
+  "background_image": "https://media.rawg.io/media/games/52b/52be96c19be0d79eeb8664e4ca2aabd5.jpg",
+  "background_image_additional": null,
+  "website": "https://thewitcher.com/en/",
+  "rating": 4.79,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 675,
+      "percent": 85.23
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 91,
+      "percent": 11.49
+    },
+    {
+      "id": 3,
+      "title": "meh",
+      "count": 16,
+      "percent": 2.02
+    },
+    {
+      "id": 1,
+      "title": "skip",
+      "count": 10,
+      "percent": 1.26
+    }
+  ],
+  "reactions": {
+    "1": 10,
+    "3": 5,
+    "4": 2,
+    "7": 1,
+    "10": 3,
+    "11": 2,
+    "12": 5
+  },
+  "added": 1439,
+  "added_by_status": {
+    "yet": 123,
+    "owned": 321,
+    "beaten": 710,
+    "toplay": 101,
+    "dropped": 74,
+    "playing": 110
+  },
+  "playtime": 0,
+  "screenshots_count": 1,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "https://www.reddit.com/r/Witcher3/",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 1001,
+  "twitch_count": 0,
+  "youtube_count": 1000000,
+  "reviews_text_count": 18,
+  "ratings_count": 774,
+  "suggestions_count": 88,
+  "alternative_names": [
+    "The Witcher 3: Game of the Year"
+  ],
+  "metacritic_url": "https://www.metacritic.com/game/playstation-4/the-witcher-3-wild-hunt",
+  "parents_count": 1,
+  "additions_count": 0,
+  "game_series_count": 0,
+  "user_game": null,
+  "reviews_count": 792,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "PC",
+        "slug": "pc"
+      }
+    },
+    {
+      "platform": {
+        "id": 2,
+        "name": "PlayStation",
+        "slug": "playstation"
+      }
+    },
+    {
+      "platform": {
+        "id": 3,
+        "name": "Xbox",
+        "slug": "xbox"
+      }
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 1,
+        "name": "Xbox One",
+        "slug": "xbox-one",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 5706,
+        "image_background": "https://media.rawg.io/media/games/73e/73eecb8909e0c39fb246f457b5d6cbbe.jpg"
+      },
+      "released_at": "2016-08-30",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 186,
+        "name": "Xbox Series S/X",
+        "slug": "xbox-series-x",
+        "image": null,
+        "year_end": null,
+        "year_start": 2020,
+        "games_count": 1150,
+        "image_background": "https://media.rawg.io/media/games/618/618c2031a07bbff6b4f611f10b6bcdbc.jpg"
+      },
+      "released_at": "2016-08-30",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 4,
+        "name": "PC",
+        "slug": "pc",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 555993,
+        "image_background": "https://media.rawg.io/media/games/736/73619bd336c894d6941d926bfd563946.jpg"
+      },
+      "released_at": "2016-08-30",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo Switch",
+        "slug": "nintendo-switch",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 5701,
+        "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+      },
+      "released_at": "2016-08-30",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 18,
+        "name": "PlayStation 4",
+        "slug": "playstation4",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 6939,
+        "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+      },
+      "released_at": "2016-08-30",
+      "requirements": {}
+    },
+    {
+      "platform": {
+        "id": 187,
+        "name": "PlayStation 5",
+        "slug": "playstation5",
+        "image": null,
+        "year_end": null,
+        "year_start": 2020,
+        "games_count": 1336,
+        "image_background": "https://media.rawg.io/media/games/152/152e788b7504aa2753c86dae912fb34c.jpg"
+      },
+      "released_at": "2016-08-30",
+      "requirements": {}
+    }
+  ],
+  "stores": [
+    {
+      "id": 972096,
+      "url": "",
+      "store": {
+        "id": 6,
+        "name": "Nintendo Store",
+        "slug": "nintendo",
+        "domain": "nintendo.com",
+        "games_count": 9140,
+        "image_background": "https://media.rawg.io/media/games/7c4/7c448374df84b607f67ce9182a3a3ca7.jpg"
+      }
+    },
+    {
+      "id": 438097,
+      "url": "",
+      "store": {
+        "id": 11,
+        "name": "Epic Games",
+        "slug": "epic-games",
+        "domain": "epicgames.com",
+        "games_count": 1418,
+        "image_background": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+      }
+    },
+    {
+      "id": 329117,
+      "url": "",
+      "store": {
+        "id": 1,
+        "name": "Steam",
+        "slug": "steam",
+        "domain": "store.steampowered.com",
+        "games_count": 118897,
+        "image_background": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+      }
+    },
+    {
+      "id": 329118,
+      "url": "",
+      "store": {
+        "id": 5,
+        "name": "GOG",
+        "slug": "gog",
+        "domain": "gog.com",
+        "games_count": 6952,
+        "image_background": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg"
+      }
+    },
+    {
+      "id": 329119,
+      "url": "",
+      "store": {
+        "id": 3,
+        "name": "PlayStation Store",
+        "slug": "playstation-store",
+        "domain": "store.playstation.com",
+        "games_count": 8059,
+        "image_background": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+      }
+    },
+    {
+      "id": 329120,
+      "url": "",
+      "store": {
+        "id": 2,
+        "name": "Xbox Store",
+        "slug": "xbox-store",
+        "domain": "microsoft.com",
+        "games_count": 4929,
+        "image_background": "https://media.rawg.io/media/games/f87/f87457e8347484033cb34cde6101d08d.jpg"
+      }
+    }
+  ],
+  "developers": [
+    {
+      "id": 9023,
+      "name": "CD PROJEKT RED",
+      "slug": "cd-projekt-red",
+      "games_count": 24,
+      "image_background": "https://media.rawg.io/media/games/3dc/3dceff39e3e3b5ae75a80e5db75b9451.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 3,
+      "name": "Adventure",
+      "slug": "adventure",
+      "games_count": 149887,
+      "image_background": "https://media.rawg.io/media/games/48c/48cb04ca483be865e3a83119c94e6097.jpg"
+    },
+    {
+      "id": 5,
+      "name": "RPG",
+      "slug": "role-playing-games-rpg",
+      "games_count": 61065,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 64,
+      "name": "Fantasy",
+      "slug": "fantasy",
+      "language": "eng",
+      "games_count": 32185,
+      "image_background": "https://media.rawg.io/media/games/04a/04a7e7e185fb51493bdcbe1693a8b3dc.jpg"
+    },
+    {
+      "id": 70,
+      "name": "War",
+      "slug": "war",
+      "language": "eng",
+      "games_count": 9982,
+      "image_background": "https://media.rawg.io/media/games/410/41033a495ce8f7fd4b0934bdb975f12a.jpg"
+    },
+    {
+      "id": 1465,
+      "name": "combat",
+      "slug": "combat",
+      "language": "eng",
+      "games_count": 15758,
+      "image_background": "https://media.rawg.io/media/games/568/5689c58278e807c1574ceefb8dec026b.jpg"
+    },
+    {
+      "id": 82,
+      "name": "Magic",
+      "slug": "magic",
+      "language": "eng",
+      "games_count": 11062,
+      "image_background": "https://media.rawg.io/media/screenshots/6d3/6d367773c06886535620f2d7fb1cb866.jpg"
+    },
+    {
+      "id": 2326,
+      "name": "explore",
+      "slug": "explore",
+      "language": "eng",
+      "games_count": 3358,
+      "image_background": "https://media.rawg.io/media/games/f87/f87de0e93f02007fd044e4bf04d453d8.jpg"
+    },
+    {
+      "id": 624,
+      "name": "Monsters",
+      "slug": "monsters",
+      "language": "eng",
+      "games_count": 9642,
+      "image_background": "https://media.rawg.io/media/screenshots/732/73215f681f68d6463b78e8ffd6c99927.jpg"
+    },
+    {
+      "id": 3046,
+      "name": "destroy",
+      "slug": "destroy",
+      "language": "eng",
+      "games_count": 4619,
+      "image_background": "https://media.rawg.io/media/games/792/7924eba36daf05ceca74b297a8340343.jpg"
+    },
+    {
+      "id": 2184,
+      "name": "hunt",
+      "slug": "hunt",
+      "language": "eng",
+      "games_count": 2354,
+      "image_background": "https://media.rawg.io/media/screenshots/d86/d860ad3ffad8a9a580067185fc77d093.jpg"
+    },
+    {
+      "id": 1551,
+      "name": "ancient",
+      "slug": "ancient",
+      "language": "eng",
+      "games_count": 1361,
+      "image_background": "https://media.rawg.io/media/screenshots/d6b/d6b6398deece575e85fae62e8c10cd10.jpg"
+    },
+    {
+      "id": 3103,
+      "name": "evil",
+      "slug": "evil",
+      "language": "eng",
+      "games_count": 1316,
+      "image_background": "https://media.rawg.io/media/screenshots/0fa/0fa357fe0160e2b592a6fafff0e6683e.jpg"
+    },
+    {
+      "id": 941,
+      "name": "Mountains",
+      "slug": "mountains",
+      "language": "eng",
+      "games_count": 1368,
+      "image_background": "https://media.rawg.io/media/screenshots/039/03959303c56feef2255725ac16696308.jpg"
+    },
+    {
+      "id": 1605,
+      "name": "horse",
+      "slug": "horse",
+      "language": "eng",
+      "games_count": 886,
+      "image_background": "https://media.rawg.io/media/screenshots/988/9883eb859b780b95219874822733d816.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 7411,
+      "name": "CD PROJEKT RED",
+      "slug": "cd-projekt-red",
+      "games_count": 27,
+      "image_background": "https://media.rawg.io/media/screenshots/602/6029d54b8b920a0c58cb53261acfe3ea.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 4,
+    "name": "Mature",
+    "slug": "mature"
+  },
+  "clip": null,
+  "description_raw": "Play as a Highly Trained Monster Slayer for Hire\r\nTrained from early childhood and mutated to have superhuman skills, strength, and reflexes, witchers are a socially ostracized counterbalance to the monster-infested world in which they live.\r\n- Gruesomely destroy foes as a professional monster hunter armed with a range of upgradeable weapons, mutating potions, and combat magic.\r\n- Hunt down a wide variety of exotic monsters, from savage beasts prowling mountain passes to cunning supernatural predators lurking in the shadowy back alleys of densely populated cities.\r\n- Invest your rewards to upgrade your weaponry and buy custom armor, or spend them on horse races, card games, fist fighting and other pleasures life brings.\r\n\r\nTrack Down the Child of Prophecy in a Morally Ambiguous Fantasy Open World\r\n- Built for endless adventure, the massive open world of The Witcher sets new standards in terms of size, depth and complexity.\r\n- Traverse a fantastical open world: explore forgotten ruins, caves and shipwrecks, trade with merchants and dwarven smiths in cities, and hunt across open plains, amidst mountains and at sea.\r\n- In a time of war, track down the child of prophecy, a living weapon of great power whose coming was foretold in ancient elven legends.\r\nMake choices that go beyond good and evil and face their far-reaching consequences.\r\n\r\nGame of the Year Edition\r\nThe Witcher 3: Wild Hunt Game of the Year Edition brings together the base game and all the additional content released to date.\r\n- Includes the Hearts of Stone and Blood & Wine expansions, which offer a massive 50 hours of additional storytelling as well as new features and new areas that expand the explorable world by over a third!\r\n- Affords access to all additional content released so far, including weapons, armor, side quests, game modes and new GWENT cards!\r\n- Features all technical and visual updates as well as a new user interface completely redesigned on the basis of feedback from members of the Witcher Community."
+}

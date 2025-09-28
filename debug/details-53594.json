@@ -1,0 +1,168 @@
+{
+  "id": 53594,
+  "slug": "super-robot-taisen-original-generation",
+  "name": "Super Robot Taisen: Original Generation",
+  "name_original": "Super Robot Taisen: Original Generation",
+  "description": "<p>Super Robot Taisen: Original Generation (スーパーロボット大戦ORIGINAL GENERATION, Sūpā Robotto Taisen Orijinaru Jenerēshon) is a tactical role-playing game for the Game Boy Advance, developed by Banpresto and published by Atlus (Banpresto in Japan).<br />\nThe game was originally released in Japan on November 22, 2002, and stars various original characters created by Banpresto for their Super Robot Wars series. Like the much earlier Super Robot Wars Gaiden, the game features no licensed mecha or characters at all - instead, it uses only Banpresto&#39;s own creations, in an original story. The games sold well in Japan, and later adapted for a short animated OVA called Super Robot Wars Original Generation: The Animation, which takes place after the second game in the series. A television series, Super Robot Wars Original Generation: Divine Wars, retells the story of the first game. Original Generation was released in the United States on August 8, 2006. It is the first game in the Super Robot Wars series to ever be commercially released overseas, since, unlike the rest of the series, it contains no characters from other media, therefore, no legal entanglements were involved in a foreign release.<br />\nA sequel, Super Robot Taisen: Original Generation 2, was available on February 3, 2005 in Japan and was released in North America on November 21, 2006. On June 27, 2007, Super Robot Wars: Original Generations, an enhanced remake of both Original Generation games, was released in Japan for the PlayStation 2.</p>",
+  "metacritic": null,
+  "metacritic_platforms": [],
+  "released": "2002-11-22",
+  "tba": false,
+  "updated": "2024-07-19T05:18:56",
+  "background_image": "https://media.rawg.io/media/games/d34/d34853b4f14debc1734a74584bc63d20.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/c0e/c0e2d87f7af989c827fd030e4fd9a3bd.jpg",
+  "website": "",
+  "rating": 4.83,
+  "rating_top": 5,
+  "ratings": [
+    {
+      "id": 5,
+      "title": "exceptional",
+      "count": 5,
+      "percent": 83.33
+    },
+    {
+      "id": 4,
+      "title": "recommended",
+      "count": 1,
+      "percent": 16.67
+    }
+  ],
+  "reactions": {},
+  "added": 19,
+  "added_by_status": {
+    "yet": 1,
+    "owned": 2,
+    "beaten": 7,
+    "toplay": 6,
+    "dropped": 2,
+    "playing": 1
+  },
+  "playtime": 0,
+  "screenshots_count": 8,
+  "movies_count": 0,
+  "creators_count": 0,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "",
+  "reddit_name": "",
+  "reddit_description": "",
+  "reddit_logo": "",
+  "reddit_count": 0,
+  "twitch_count": 0,
+  "youtube_count": 0,
+  "reviews_text_count": 0,
+  "ratings_count": 6,
+  "suggestions_count": 257,
+  "alternative_names": [
+    "Super Robot Wars"
+  ],
+  "metacritic_url": "https://www.metacritic.com/game/game-boy-advance/super-robot-taisen-original-generation",
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 27,
+  "user_game": null,
+  "reviews_count": 6,
+  "saturated_color": "0f0f0f",
+  "dominant_color": "0f0f0f",
+  "parent_platforms": [
+    {
+      "platform": {
+        "id": 7,
+        "name": "Nintendo",
+        "slug": "nintendo"
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "platform": {
+        "id": 24,
+        "name": "Game Boy Advance",
+        "slug": "game-boy-advance",
+        "image": null,
+        "year_end": null,
+        "year_start": null,
+        "games_count": 956,
+        "image_background": "https://media.rawg.io/media/screenshots/33c/33c4f185c9f312cfcf5243d496178b11.jpg"
+      },
+      "released_at": "2002-11-22",
+      "requirements": {}
+    }
+  ],
+  "stores": [],
+  "developers": [
+    {
+      "id": 19714,
+      "name": "Banpresto",
+      "slug": "banpresto",
+      "games_count": 46,
+      "image_background": "https://media.rawg.io/media/games/b32/b320ff33165e2ae91da365714b29ee60.jpg"
+    }
+  ],
+  "genres": [
+    {
+      "id": 4,
+      "name": "Action",
+      "slug": "action",
+      "games_count": 189780,
+      "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Strategy",
+      "slug": "strategy",
+      "games_count": 61536,
+      "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+    }
+  ],
+  "tags": [
+    {
+      "id": 31,
+      "name": "Singleplayer",
+      "slug": "singleplayer",
+      "language": "eng",
+      "games_count": 246718,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+    },
+    {
+      "id": 37796,
+      "name": "exclusive",
+      "slug": "exclusive",
+      "language": "eng",
+      "games_count": 4491,
+      "image_background": "https://media.rawg.io/media/games/364/3642d850efb217c58feab80b8affaa89.jpg"
+    },
+    {
+      "id": 37797,
+      "name": "true exclusive",
+      "slug": "true-exclusive",
+      "language": "eng",
+      "games_count": 3980,
+      "image_background": "https://media.rawg.io/media/games/276/2769b1982cd132a60c69dc5d574445fa.jpg"
+    }
+  ],
+  "publishers": [
+    {
+      "id": 243,
+      "name": "505 Games",
+      "slug": "505-games",
+      "games_count": 182,
+      "image_background": "https://media.rawg.io/media/games/2ad/2ad87a4a69b1104f02435c14c5196095.jpg"
+    },
+    {
+      "id": 9065,
+      "name": "Atlus",
+      "slug": "atlus",
+      "games_count": 247,
+      "image_background": "https://media.rawg.io/media/games/9d3/9d3e5f3b9fbe3769e693c93b5b91300a.jpg"
+    }
+  ],
+  "esrb_rating": {
+    "id": 3,
+    "name": "Teen",
+    "slug": "teen"
+  },
+  "clip": null,
+  "description_raw": "Super Robot Taisen: Original Generation (スーパーロボット大戦ORIGINAL GENERATION, Sūpā Robotto Taisen Orijinaru Jenerēshon) is a tactical role-playing game for the Game Boy Advance, developed by Banpresto and published by Atlus (Banpresto in Japan).\nThe game was originally released in Japan on November 22, 2002, and stars various original characters created by Banpresto for their Super Robot Wars series. Like the much earlier Super Robot Wars Gaiden, the game features no licensed mecha or characters at all - instead, it uses only Banpresto's own creations, in an original story. The games sold well in Japan, and later adapted for a short animated OVA called Super Robot Wars Original Generation: The Animation, which takes place after the second game in the series. A television series, Super Robot Wars Original Generation: Divine Wars, retells the story of the first game. Original Generation was released in the United States on August 8, 2006. It is the first game in the Super Robot Wars series to ever be commercially released overseas, since, unlike the rest of the series, it contains no characters from other media, therefore, no legal entanglements were involved in a foreign release.\nA sequel, Super Robot Taisen: Original Generation 2, was available on February 3, 2005 in Japan and was released in North America on November 21, 2006. On June 27, 2007, Super Robot Wars: Original Generations, an enhanced remake of both Original Generation games, was released in Japan for the PlayStation 2."
+}
